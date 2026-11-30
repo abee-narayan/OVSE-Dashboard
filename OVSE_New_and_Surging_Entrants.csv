@@ -1,8 +1,6 @@
 OVSE ID,Classification,Weekly Rank,Weekly Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Lifetime Tx,Weekly Share of Lifetime (%)
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",Surging / High Growth,3,6700,43.16,56.84,17768,37.71
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,Surging / High Growth,7,2419,49.48,50.52,6119,39.53
-"urn:uidai:client:special-branch,-bihar-police:202610163901",Surging / High Growth,22,116,12.07,87.93,137,84.67
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,25,80,86.25,13.75,139,57.55
-urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581,Surging / High Growth,35,26,80.77,19.23,65,40.00
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,45,14,21.43,78.57,30,46.67
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,New Entrant,47,13,46.15,53.85,13,100.00
+surepass,Surging / High Growth,10,1623,47.13,52.87,4270,38.01
+urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,23,126,87.30,12.70,197,63.96
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,New Entrant,46,14,50.00,50.00,14,100.00
+urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,47,12,25.00,75.00,30,40.00
+urn:uidai:client:openquest-tech-private-limited:202611252972,New Entrant,64,4,100.00,0.00,4,100.00
