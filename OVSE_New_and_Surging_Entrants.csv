@@ -1,6 +1,7 @@
 OVSE ID,Classification,Weekly Rank,Weekly Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Lifetime Tx,Weekly Share of Lifetime (%)
-surepass,Surging / High Growth,10,1623,47.13,52.87,4270,38.01
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,23,126,87.30,12.70,197,63.96
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,New Entrant,46,14,50.00,50.00,14,100.00
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,47,12,25.00,75.00,30,40.00
-urn:uidai:client:openquest-tech-private-limited:202611252972,New Entrant,64,4,100.00,0.00,4,100.00
+surepass,Surging / High Growth,7,2537,48.96,51.04,6277,40.42
+urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,19,164,94.51,5.49,317,51.74
+urn:uidai:client:salcare-systems-private-limited:202611064150,New Entrant,27,66,37.88,62.12,66,100.00
+isolve,Surging / High Growth,28,64,93.75,6.25,87,73.56
+urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,37,28,75.00,25.00,58,48.28
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,39,26,34.62,65.38,40,65.00

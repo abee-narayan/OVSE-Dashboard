@@ -1,25 +1,25 @@
 OVSE DATA SHARING CHANNELS - EXECUTIVE ANALYSIS REPORT
-Generated At,"30/11/2026, 11:08:40 am"
+Generated At,"4/12/2026, 6:58:21 pm"
 ,,,,,,
 Channel Code,Channel Description,Weekly Volume,Weekly Share %,Overall Lifetime Volume,Overall Lifetime Share %,Adoption Delta (%)
-APP_INTENT,App-to-App (App Intent),156453,93.26%,7021806,90.88%,+2.38%
-QR_SCAN,Cross-Device QR (QR Scan),5035,3.00%,621380,8.04%,-5.04%
-WEB_INTENT,Web-to-App (Web Intent),6268,3.74%,82927,1.07%,+2.66%
+APP_INTENT,App-to-App (App Intent),152626,93.48%,7121742,90.91%,+2.57%
+QR_SCAN,Cross-Device QR (QR Scan),4715,2.89%,625045,7.98%,-5.09%
+WEB_INTENT,Web-to-App (Web Intent),5930,3.63%,86711,1.11%,+2.53%
 ,,,,,,
 TOP OVSEs BY CHANNEL USAGE (WEEKLY)
 OVSE ID,Total Weekly Tx,App Intent Tx,App Intent Share %,Web Intent Tx,Web Intent Share %,QR Scan Tx,QR Scan Share %
-SelectiveShare,124863,124863,100.0%,0,0.0%,0,0.0%
-urbancompany,11150,11150,100.0%,0,0.0%,0,0.0%
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",6278,5424,86.4%,0,0.0%,854,13.6%
-protean,3551,1,0.0%,3491,98.3%,59,1.7%
-procam,2930,2212,75.5%,0,0.0%,718,24.5%
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2287,1553,67.9%,0,0.0%,734,32.1%
-dexit,2143,1814,84.6%,0,0.0%,329,15.4%
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,2014,516,25.6%,1343,66.7%,155,7.7%
-tnmc,1928,1222,63.4%,0,0.0%,706,36.6%
-surepass,1623,1358,83.7%,0,0.0%,265,16.3%
-gridlines,1485,936,63.0%,432,29.1%,117,7.9%
-urn:uidai:client:instantpay-india-limited:202606250788,1381,1282,92.8%,0,0.0%,99,7.2%
-urn:uidai:client:inferalgo-private-limited:202607177737,1244,1029,82.7%,157,12.6%,58,4.7%
-trustt,1136,403,35.5%,635,55.9%,98,8.6%
-arattai,704,701,99.6%,0,0.0%,3,0.4%
+SelectiveShare,123111,123111,100.0%,0,0.0%,0,0.0%
+urbancompany,11202,11202,100.0%,0,0.0%,0,0.0%
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3342,2945,88.1%,0,0.0%,397,11.9%
+protean,3210,3,0.1%,3140,97.8%,67,2.1%
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2675,1733,64.8%,0,0.0%,942,35.2%
+procam,2624,1994,76.0%,0,0.0%,630,24.0%
+surepass,2537,2047,80.7%,0,0.0%,490,19.3%
+gridlines,2100,1229,58.5%,692,33.0%,179,8.5%
+tnmc,1874,1268,67.7%,0,0.0%,606,32.3%
+dexit,1795,1512,84.2%,0,0.0%,283,15.8%
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,1778,475,26.7%,1169,65.7%,134,7.5%
+urn:uidai:client:instantpay-india-limited:202606250788,1254,1160,92.5%,0,0.0%,94,7.5%
+urn:uidai:client:inferalgo-private-limited:202607177737,1169,958,82.0%,144,12.3%,67,5.7%
+trustt,1125,533,47.4%,501,44.5%,91,8.1%
+arattai,638,638,100.0%,0,0.0%,0,0.0%

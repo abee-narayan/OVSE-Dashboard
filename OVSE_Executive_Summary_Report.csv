@@ -1,33 +1,34 @@
 OVSE TRANSACTION INTELLIGENCE - EXECUTIVE SUMMARY REPORT
-Generated At,"30/11/2026, 11:08:40 am"
-Unified Master Export,query_result_2026-11-30T10_34_10.401113+05_30.csv
-Reporting Window,30 Nov 2026 (Weekly: 24 Nov 2026 to 30 Nov 2026)
+Generated At,"4/12/2026, 6:58:21 pm"
+Unified Master Export,ovse_data_for_public_dashboard_2026-12-04T17_59_43.046957+05_30.csv
+Reporting Window,04 Dec 2026 (Weekly: 28 Nov 2026 to 04 Dec 2026)
 ,,,,
 METRIC CATEGORY,INDICATOR,OVERALL (ALL TIME),LAST 1 WEEK,KEY MANAGEMENT VARIANCE / INSIGHT
-Volume Metrics,Total Transactions,7726113,167756,2.17% of all-time volume
-Volume Metrics,Successful Transactions,5793558,150167,74.99% Overall vs 89.52% Weekly
-Volume Metrics,Failed Transactions,1932555,17589,25.01% Overall vs 10.48% Weekly
-Quality Metrics,Success Rate %,74.99%,89.52%,+14.53% Improvement
-Quality Metrics,Failure Rate %,25.01%,10.48%,-14.53% Reduction in Failure Rate
-Entity Engagement,Active OVSE Entities,161,72,44.7% of registered entities active
+Volume Metrics,Total Transactions,7833498,163271,2.08% of all-time volume
+Volume Metrics,Successful Transactions,5889055,147189,75.18% Overall vs 90.15% Weekly
+Volume Metrics,Failed Transactions,1944443,16082,24.82% Overall vs 9.85% Weekly
+Quality Metrics,Success Rate %,75.18%,90.15%,+14.97% Improvement
+Quality Metrics,Failure Rate %,24.82%,9.85%,-14.97% Reduction in Failure Rate
+Entity Engagement,Active OVSE Entities,163,79,48.5% of registered entities active
 ,,,,
 TOP 5 OVSEs OVERALL,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Overall: SelectiveShare,1,3432789,99.99%,0.01%
-Top 2 Overall: tspolice,2,2248622,28.69%,71.31%
-Top 3 Overall: 000,3,1220112,99.90%,0.10%
-Top 4 Overall: urbancompany,4,338335,57.92%,42.08%
-Top 5 Overall: gridlines,5,62897,54.36%,45.64%
+Top 1 Overall: SelectiveShare,1,3510690,99.99%,0.01%
+Top 2 Overall: tspolice,2,2248624,28.69%,71.31%
+Top 3 Overall: 000,3,1220186,99.89%,0.11%
+Top 4 Overall: urbancompany,4,346847,57.84%,42.16%
+Top 5 Overall: gridlines,5,64857,54.72%,45.28%
 ,,,,
 TOP 5 OVSEs LAST WEEK,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Weekly: SelectiveShare,1,124863,100.00%,0.00%
-Top 2 Weekly: urbancompany,2,11150,55.13%,44.87%
-"Top 3 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3,6278,43.80%,56.20%
-Top 4 Weekly: protean,4,3551,95.92%,4.08%
-Top 5 Weekly: procam,5,2930,69.73%,30.27%
+Top 1 Weekly: SelectiveShare,1,123111,100.00%,0.00%
+Top 2 Weekly: urbancompany,2,11202,53.97%,46.03%
+"Top 3 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3,3342,42.94%,57.06%
+Top 4 Weekly: protean,4,3210,95.67%,4.33%
+Top 5 Weekly: urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,5,2675,48.93%,51.07%
 ,,,,
 NEW & SURGING OVSEs,CLASSIFICATION,WEEKLY TX,WEEKLY SUCCESS %,WEEKLY SHARE OF LIFETIME %
-surepass,Surging / High Growth,1623,47.13%,38.01%
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,126,87.30%,63.96%
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,New Entrant,14,50.00%,100.00%
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,12,25.00%,40.00%
-urn:uidai:client:openquest-tech-private-limited:202611252972,New Entrant,4,100.00%,100.00%
+surepass,Surging / High Growth,2537,48.96%,40.42%
+urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,164,94.51%,51.74%
+urn:uidai:client:salcare-systems-private-limited:202611064150,New Entrant,66,37.88%,100.00%
+isolve,Surging / High Growth,64,93.75%,73.56%
+urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,28,75.00%,48.28%
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,26,34.62%,65.00%
