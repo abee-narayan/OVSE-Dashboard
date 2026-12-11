@@ -1,25 +1,25 @@
 OVSE DATA SHARING CHANNELS - EXECUTIVE ANALYSIS REPORT
-Generated At,"4/12/2026, 6:58:21 pm"
+Generated At,"11/12/2026, 12:02:24 pm"
 ,,,,,,
 Channel Code,Channel Description,Weekly Volume,Weekly Share %,Overall Lifetime Volume,Overall Lifetime Share %,Adoption Delta (%)
-APP_INTENT,App-to-App (App Intent),152626,93.48%,7121742,90.91%,+2.57%
-QR_SCAN,Cross-Device QR (QR Scan),4715,2.89%,625045,7.98%,-5.09%
-WEB_INTENT,Web-to-App (Web Intent),5930,3.63%,86711,1.11%,+2.53%
+APP_INTENT,App-to-App (App Intent),184356,94.90%,7331617,91.02%,+3.88%
+QR_SCAN,Cross-Device QR (QR Scan),4571,2.35%,630615,7.83%,-5.48%
+WEB_INTENT,Web-to-App (Web Intent),5329,2.74%,92817,1.15%,+1.59%
 ,,,,,,
 TOP OVSEs BY CHANNEL USAGE (WEEKLY)
 OVSE ID,Total Weekly Tx,App Intent Tx,App Intent Share %,Web Intent Tx,Web Intent Share %,QR Scan Tx,QR Scan Share %
-SelectiveShare,123111,123111,100.0%,0,0.0%,0,0.0%
-urbancompany,11202,11202,100.0%,0,0.0%,0,0.0%
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3342,2945,88.1%,0,0.0%,397,11.9%
-protean,3210,3,0.1%,3140,97.8%,67,2.1%
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2675,1733,64.8%,0,0.0%,942,35.2%
-procam,2624,1994,76.0%,0,0.0%,630,24.0%
-surepass,2537,2047,80.7%,0,0.0%,490,19.3%
-gridlines,2100,1229,58.5%,692,33.0%,179,8.5%
-tnmc,1874,1268,67.7%,0,0.0%,606,32.3%
-dexit,1795,1512,84.2%,0,0.0%,283,15.8%
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,1778,475,26.7%,1169,65.7%,134,7.5%
-urn:uidai:client:instantpay-india-limited:202606250788,1254,1160,92.5%,0,0.0%,94,7.5%
-urn:uidai:client:inferalgo-private-limited:202607177737,1169,958,82.0%,144,12.3%,67,5.7%
-trustt,1125,533,47.4%,501,44.5%,91,8.1%
-arattai,638,638,100.0%,0,0.0%,0,0.0%
+SelectiveShare,152926,152926,100.0%,0,0.0%,0,0.0%
+urbancompany,11157,11157,100.0%,0,0.0%,0,0.0%
+surepass,4384,3823,87.2%,0,0.0%,561,12.8%
+protean,3128,3,0.1%,3088,98.7%,37,1.2%
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",2697,2353,87.2%,0,0.0%,344,12.8%
+gridlines,2512,1587,63.2%,690,27.5%,235,9.4%
+dexit,2280,1937,85.0%,0,0.0%,343,15.0%
+tnmc,2267,1548,68.3%,0,0.0%,719,31.7%
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2234,1631,73.0%,0,0.0%,603,27.0%
+urn:uidai:client:instantpay-india-limited:202606250788,1474,1317,89.3%,0,0.0%,157,10.7%
+trustt,1245,832,66.8%,269,21.6%,144,11.6%
+procam,1119,760,67.9%,0,0.0%,359,32.1%
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,1109,274,24.7%,739,66.6%,96,8.7%
+arattai,1056,1054,99.8%,0,0.0%,2,0.2%
+truscholar,557,556,99.8%,0,0.0%,1,0.2%

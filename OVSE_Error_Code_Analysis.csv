@@ -1,108 +1,118 @@
 UIDAI OVSE ERROR CODE INTELLIGENCE - EXECUTIVE REPORT
-Generated At,"4/12/2026, 6:58:21 pm"
+Generated At,"11/12/2026, 12:02:24 pm"
 ,,,,,,,
 ORGANISATION-WISE ERROR & ADJUSTED SUCCESS RATE ANALYSIS (WEEKLY)
 Organisation,Total,Success,Failure,Success rate,Success rate without user denial,Success rate without user denial & face auth failure,User denied consent,Face Auth Failed (731),Face Auth Failed (304),Face Auth Failed (737),Invalid JWT,Signature validation failed,Callback network error
-SelectiveShare,123111,123111,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urbancompany,11202,6046,5156,54.0%,80.51,96.60,3692,1122,84,45,132,81,0
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3342,1435,1907,42.9%,53.50,79.11,660,774,45,49,0,85,294
-protean,3210,3071,139,95.7%,97.43,97.52,58,3,0,0,5,61,12
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2675,1309,1366,48.9%,53.69,55.89,237,72,19,5,31,43,959
-procam,2624,1830,794,69.7%,75.75,93.89,208,372,71,24,30,53,36
-surepass,2537,1242,1295,49.0%,55.35,86.49,293,638,149,21,100,54,40
-gridlines,2100,1370,730,65.2%,71.17,81.16,175,193,24,20,50,31,237
-tnmc,1874,1087,787,58.0%,61.14,73.74,96,190,81,33,18,25,344
-dexit,1795,1215,580,67.7%,74.77,83.68,170,155,3,15,164,38,35
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,1778,1055,723,59.3%,72.56,90.02,324,268,5,9,50,34,33
-urn:uidai:client:instantpay-india-limited:202606250788,1254,811,443,64.7%,77.09,92.47,202,169,2,4,15,42,9
-urn:uidai:client:inferalgo-private-limited:202607177737,1169,723,446,61.8%,79.19,94.63,256,122,15,12,8,19,14
-trustt,1125,789,336,70.1%,85.95,92.39,207,58,3,3,24,32,9
-arattai,638,415,223,65.0%,83.17,96.74,139,67,2,1,7,6,1
-urn:uidai:client:hindon-mercantile-limited:202608105382,415,271,144,65.3%,79.94,96.79,76,52,1,6,4,5,0
-urn:uidai:client:punjab-school-educationboard:202608274954,405,239,166,59.0%,71.56,91.92,71,68,1,5,12,8,1
-(Blank / Unknown),245,0,245,0.0%,0.00,0.00,79,9,96,61,0,0,0
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,164,155,9,94.5%,96.88,96.88,4,0,0,0,2,2,1
-urn:uidai:client:dc-office-tawang:202606230797,148,111,37,75.0%,77.08,88.10,4,12,4,2,3,6,6
-urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774,127,67,60,52.8%,61.47,74.44,18,13,3,3,13,6,4
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,100,46,54,46.0%,58.97,88.46,22,22,1,3,5,1,0
-truscholar,99,82,17,82.8%,93.18,93.18,11,0,0,0,6,0,0
-000,88,50,38,56.8%,71.43,75.76,18,4,0,0,4,8,4
-urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,86,63,23,73.3%,76.83,77.78,4,1,0,0,17,0,1
-cisf,72,33,39,45.8%,50.00,68.75,6,13,0,5,8,7,0
-urn:uidai:client:salcare-systems-private-limited:202611064150,66,25,41,37.9%,59.52,59.52,24,0,0,0,17,0,0
-isolve,64,60,4,93.8%,93.75,95.24,0,1,0,0,2,1,0
-urn:uidai:client:aparampaar-finance-private-limited:202605134450,57,19,38,33.3%,40.43,54.29,10,12,0,0,15,0,1
-novelpatterns,52,40,12,76.9%,81.63,90.91,3,5,0,0,4,0,0
-"urn:uidai:client:special-branch,-bihar-police:202610163901",52,7,45,13.5%,14.00,14.89,2,1,0,2,16,21,3
-ooru_digital,50,45,5,90.0%,93.75,97.83,2,1,0,1,0,0,1
-trackwizz,46,20,26,43.5%,52.63,86.96,8,12,1,2,1,0,2
-evaluit,44,34,10,77.3%,89.47,91.89,6,1,0,0,3,0,0
-bel,34,16,18,47.1%,55.17,55.17,5,0,0,0,2,0,11
-rjil,32,31,1,96.9%,96.88,96.88,0,0,0,0,0,1,0
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,28,21,7,75.0%,87.50,95.45,4,2,0,0,0,0,1
-urn:uidai:client:oryggi-technologies-private-limited:202607288031,26,22,4,84.6%,84.62,88.00,0,1,0,0,0,3,0
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,26,9,17,34.6%,47.37,90.00,7,7,2,0,0,0,1
-transaction_analysts,21,19,2,90.5%,90.48,90.48,0,0,0,0,0,2,0
-urn:uidai:client:caratred-technologies-llp:202606040096,21,16,5,76.2%,76.19,80.00,0,0,0,1,0,3,1
-urn:uidai:client:perigeon-software-private-limited:202606041974,20,12,8,60.0%,75.00,100.00,4,4,0,0,0,0,0
-ebitaus,16,8,8,50.0%,50.00,50.00,0,0,0,0,0,0,8
-tspolice,14,5,9,35.7%,35.71,38.46,0,0,1,0,4,4,0
-urn:uidai:client:intuitive-data-solutions-private-limited:202607237962,13,10,3,76.9%,76.92,76.92,0,0,0,0,0,3,0
-urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049,13,11,2,84.6%,91.67,100.00,1,0,0,1,0,0,0
-urn:uidai:client:airpay-payment-services-private-limited:202608145985,13,0,13,0.0%,0.00,0.00,1,0,0,0,6,6,0
-urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,12,11,1,91.7%,91.67,91.67,0,0,0,0,0,1,0
-decentro,11,9,2,81.8%,81.82,100.00,0,2,0,0,0,0,0
-urn:uidai:client:seculogix-innovations-private-limited:202606121537,11,11,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-as4,11,10,1,90.9%,90.91,90.91,0,0,0,0,0,0,1
-urn:uidai:client:sahana-system-limited:202610095399,10,10,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-bioenable,10,10,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-vsign,9,7,2,77.8%,100.00,100.00,2,0,0,0,0,0,0
+SelectiveShare,152926,152842,84,99.9%,99.95,99.95,0,0,0,0,0,0,0
+urbancompany,11157,6298,4859,56.4%,79.66,94.99,3251,1150,72,54,167,165,0
+surepass,4384,2456,1928,56.0%,63.41,90.16,511,1008,91,50,104,115,49
+protean,3128,3040,88,97.2%,98.57,98.64,44,2,0,0,17,18,7
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",2697,1117,1580,41.4%,51.59,77.68,532,655,27,45,0,26,295
+gridlines,2512,1477,1035,58.8%,65.07,75.43,242,243,35,34,51,66,364
+dexit,2280,1446,834,63.4%,69.65,81.28,204,276,13,8,184,84,65
+tnmc,2267,1385,882,61.1%,64.57,79.87,122,250,133,28,12,59,278
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2234,1018,1216,45.6%,50.35,51.49,212,34,7,4,12,24,923
+urn:uidai:client:instantpay-india-limited:202606250788,1474,926,548,62.8%,76.53,94.20,264,194,11,22,16,29,12
+trustt,1245,966,279,77.6%,85.26,91.05,112,62,5,5,30,51,14
+procam,1119,764,355,68.3%,72.49,92.94,65,146,62,24,15,17,26
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,1109,719,390,64.8%,76.33,91.71,167,156,1,1,47,17,1
+arattai,1056,624,432,59.1%,73.41,96.74,206,197,4,4,17,4,0
+truscholar,557,426,131,76.5%,89.50,91.22,81,9,0,0,17,23,1
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,473,227,246,48.0%,60.53,85.34,98,100,1,8,33,2,4
+urn:uidai:client:hindon-mercantile-limited:202608105382,465,283,182,60.9%,76.28,96.92,94,75,0,4,8,1,0
+urn:uidai:client:punjab-school-educationboard:202608274954,430,267,163,62.1%,74.17,88.70,70,43,6,10,15,8,11
+urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774,389,170,219,43.7%,50.00,69.11,49,55,20,19,4,12,60
+cisf,276,139,137,50.4%,57.20,78.98,33,58,4,5,3,26,8
+(Blank / Unknown),233,0,233,0.0%,0.00,0.00,76,14,91,45,7,0,0
+urn:uidai:client:inferalgo-private-limited:202607177737,212,141,71,66.5%,81.98,95.27,40,23,0,1,0,1,6
+urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,151,135,16,89.4%,95.74,96.43,10,1,0,0,5,0,0
+transaction_analysts,108,101,7,93.5%,93.52,97.12,0,4,0,0,0,3,0
+urn:uidai:client:dc-office-tawang:202606230797,101,81,20,80.2%,81.82,90.00,2,5,2,2,0,6,3
+isolve,89,82,7,92.1%,95.35,97.62,3,2,0,0,0,2,0
+urn:uidai:client:airpay-payment-services-private-limited:202608145985,70,36,34,51.4%,69.23,81.82,18,8,0,0,2,0,6
+urn:uidai:client:jharkhand-police:202611264416,57,24,33,42.1%,42.86,42.86,1,0,0,0,5,4,23
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,54,26,28,48.1%,50.00,63.41,2,2,2,7,9,4,2
+ooru_digital,53,37,16,69.8%,78.72,82.22,6,0,1,1,5,3,0
+dreamcast,49,44,5,89.8%,93.62,93.62,2,0,0,0,0,0,3
+000,47,37,10,78.7%,78.72,84.09,0,3,0,0,0,4,3
+urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,45,18,27,40.0%,40.00,90.00,0,3,4,18,0,0,2
+urn:uidai:client:paynearby:08092026,43,21,22,48.8%,72.41,100.00,14,8,0,0,0,0,0
+sber,42,30,12,71.4%,75.00,75.00,2,0,0,0,4,5,1
+signzytech,39,23,16,59.0%,100.00,100.00,16,0,0,0,0,0,0
+urn:uidai:client:bses-rajdhani-power-limited:202609164125,38,19,19,50.0%,54.29,82.61,3,2,0,10,0,0,4
+tspolice,33,6,27,18.2%,20.69,20.69,4,0,0,0,18,5,0
+urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,33,0,33,0.0%,0.00,0.00,0,0,1,0,9,12,11
+entityiq,32,25,7,78.1%,78.13,86.21,0,0,1,2,0,0,4
+bioenable,32,32,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:payinstacard-private-limited:202610269296,32,13,19,40.6%,43.33,43.33,2,0,0,0,17,0,0
+urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,27,13,14,48.1%,68.42,68.42,8,0,0,0,1,0,5
+urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,27,10,17,37.0%,47.62,52.63,6,2,0,0,9,0,0
+urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581,25,10,15,40.0%,40.00,40.00,0,0,0,0,14,0,1
+urn:uidai:client:aparampaar-finance-private-limited:202605134450,24,16,8,66.7%,66.67,80.00,0,4,0,0,2,1,1
+urn:uidai:client:dhanrise-finance-private-limited:202609176227,24,7,17,29.2%,29.17,30.43,0,0,1,0,13,2,1
+urn:uidai:client:inverix-innovations-private-limited:202607131364,23,12,11,52.2%,52.17,60.00,0,1,0,2,0,2,6
+urn:uidai:client:hp-marketing-board:202611045503,23,17,6,73.9%,73.91,73.91,0,0,0,0,0,0,6
+bfhl,18,15,3,83.3%,83.33,88.24,0,1,0,0,0,1,1
+evaluit,17,2,15,11.8%,28.57,100.00,10,5,0,0,0,0,0
+novelpatterns,17,15,2,88.2%,88.24,88.24,0,0,0,0,2,0,0
+urn:uidai:client:bharat-sanyasi-board:202612109555,15,3,12,20.0%,20.00,20.00,0,0,0,0,0,9,3
+urn:uidai:client:adecco-india-private-limited:202612095298,14,0,14,0.0%,0.00,0.00,0,0,0,0,3,0,11
+urn:uidai:client:centre-for-good-governance:202609037683,13,5,8,38.5%,38.46,45.45,0,2,0,0,6,0,0
+urn:uidai:client:intuitive-data-solutions-private-limited:202607237962,12,7,5,58.3%,87.50,87.50,4,0,0,0,0,1,0
+urn:uidai:client:caratred-technologies-llp:202606040096,12,12,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+nict,12,11,1,91.7%,91.67,100.00,0,1,0,0,0,0,0
+apiclub,11,8,3,72.7%,88.89,100.00,2,1,0,0,0,0,0
+decentro,10,3,7,30.0%,30.00,30.00,0,0,0,0,0,2,5
 mantra,9,9,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:openquest-tech-private-limited:202611252972,9,2,7,22.2%,28.57,28.57,2,0,0,0,0,0,5
-urn:uidai:client:dhanrise-finance-private-limited:202609176227,8,1,7,12.5%,12.50,12.50,0,0,0,0,7,0,0
-urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,8,5,3,62.5%,100.00,100.00,3,0,0,0,0,0,0
-urn:uidai:client:bses-rajdhani-power-limited:202609164125,6,6,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-nict,6,2,4,33.3%,100.00,100.00,4,0,0,0,0,0,0
-apiclub,5,4,1,80.0%,80.00,80.00,0,0,0,0,1,0,0
-urn:uidai:client:kolkata-police:202608142816,5,5,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139,5,2,3,40.0%,40.00,40.00,0,0,0,0,0,0,3
-urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204,4,1,3,25.0%,25.00,100.00,0,0,3,0,0,0,0
-urn:uidai:client:qboid-iotech-private-limited:202606172076,4,2,2,50.0%,100.00,100.00,2,0,0,0,0,0,0
-urn:uidai:client:sarthak-rana:202606021191,4,3,1,75.0%,75.00,100.00,0,0,0,1,0,0,0
-urn:uidai:client:codetantra-tech-solutions-private-limited:202606124082,3,3,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:samtechnova-private-limited:202611030176,3,3,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:prabodh-technologies-llp:202610158333,3,0,3,0.0%,0.00,0.00,0,0,2,0,0,0,1
-urn:uidai:client:mahalaxmi-parivahan-private-limited:202608108563,3,1,2,33.3%,33.33,33.33,0,0,0,0,1,0,1
-digio,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:directorate-of-land-records:202607304388,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-fastkyc,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:3i-consulting-private-limited:202608031319,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-CONFIGURE_ENTITY_CODE,2,0,2,0.0%,0.00,0.00,0,0,0,0,2,0,0
-signzytech,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-perfios,1,0,1,0.0%,0.00,0.00,0,0,1,0,0,0,0
-pinelabs,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-oneStack,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:centre-for-good-governance:202609037683,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:doklink-services-private-limited:202609249932,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-bfhl,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-sedax,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-urn:uidai:client:rurtech-for-arayans-llp:202611039670,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
-x509_san_dns:pehchaanstage.uidai.gov.in,1,0,1,0.0%,0.00,0.00,1,0,0,0,0,0,0
-205824121652,1,0,1,0.0%,0.00,0.00,0,0,0,0,1,0,0
-Grand Total,163271,147189,16082,90.2%,94.26,97.64,7121,4446,619,334,790,692,2080
+urn:uidai:client:oryggi-technologies-private-limited:202607288031,9,9,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+digio,9,9,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:sahana-system-limited:202610095399,9,4,5,44.4%,44.44,100.00,0,0,4,1,0,0,0
+urn:uidai:client:salcare-systems-private-limited:202611064150,8,2,6,25.0%,25.00,50.00,0,2,0,2,2,0,0
+urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139,8,0,8,0.0%,0.00,0.00,0,0,0,0,0,0,8
+urn:uidai:client:sarmar-infotech-private-limited:202610163615,8,7,1,87.5%,87.50,87.50,0,0,0,0,1,0,0
+coreshield-technologies-private-limited:202607226544,8,0,8,0.0%,0.00,0.00,0,0,0,0,8,0,0
+fastkyc,7,7,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+vsign,6,4,2,66.7%,66.67,66.67,0,0,0,0,0,0,2
+pathikgp,6,6,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+authbridge,6,3,3,50.0%,50.00,100.00,0,0,3,0,0,0,0
+urn:uidai:client:coreshield-technologies-private-limited:202607226544,6,0,6,0.0%,0.00,0.00,0,0,0,0,4,2,0
+rjil,5,5,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:assam-police:202606026852,5,5,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:nec-corporation-india-private-limited:202612029863,5,0,5,0.0%,0.00,0.00,2,0,0,0,1,1,1
+trackwizz,4,4,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204,4,2,2,50.0%,50.00,50.00,0,0,0,0,2,0,0
+"urn:uidai:client:special-branch,-bihar-police:202610163901",4,2,2,50.0%,50.00,50.00,0,0,0,0,0,0,2
+urn:uidai:client:alynn-technologies-private-limited:202610262068,4,2,2,50.0%,50.00,100.00,0,0,2,0,0,0,0
+perfios,3,2,1,66.7%,66.67,100.00,0,1,0,0,0,0,0
+urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049,3,2,1,66.7%,66.67,66.67,0,0,0,0,0,1,0
+ebitaus,3,3,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:doklink-services-private-limited:202609249932,3,2,1,66.7%,66.67,100.00,0,1,0,0,0,0,0
+urn:uidai:client:authzen-intelligence-private-limited:202606041024,3,2,1,66.7%,66.67,100.00,0,0,0,1,0,0,0
+urn:uidai:client:perigeon-software-private-limited:202606041974,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:sarthak-rana:202606021191,2,1,1,50.0%,50.00,100.00,0,1,0,0,0,0,0
+urn:uidai:client:seed-data-systems:202606048001,2,2,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:syncro1-private-limited:202611175462,2,0,2,0.0%,0.00,0.00,0,0,0,0,2,0,0
+OR43496460,2,0,2,0.0%,0.00,0.00,0,0,0,0,2,0,0
+oneStack,1,0,1,0.0%,0.00,0.00,1,0,0,0,0,0,0
+urn:uidai:client:commissioner-esd-meeseva-telangana:202609174748,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:bansal-hotels-and-resorts-private-limited:202608122685,1,1,0,100.0%,100.00,100.00,0,0,0,0,0,0,0
+urn:uidai:client:quagga-tech-private-limited:202609242445,1,0,1,0.0%,0.00,0.00,0,0,0,0,0,0,1
+ΟR0598559,1,0,1,0.0%,0.00,0.00,0,0,0,0,1,0,0
+Ο R 0 5 9 8 5 5 9 1,1,0,1,0.0%,0.00,0.00,0,0,0,0,0,1,0
+Grand Total,194256,177785,16471,91.5%,94.74,97.77,6591,4810,604,417,906,819,2240
 ,,,,,,,
 Error Code,Category,Description / Meaning,Weekly Failures,Weekly Failure Share %,Lifetime Failures,Lifetime Failure Share %,Trend Delta (%)
-SDJWT_USER_DENIED_CONSENT,User Consent Denial,Citizen actively declined or cancelled the consent prompt on mAadhaar app.,7121,44.27%,367541,16.74%,+27.53%
-SDJWT_FACEAUTH_FAILED_731,Biometric Face Auth Failure,"Face authentication match failed (Threshold score not met, code 731).",4446,27.64%,370320,16.86%,+10.78%
-SDJWT_CALLBACK_NETWORK_ERROR,Network / Connectivity Timeout,Network timeout or connection drop during callback reporting to OVSE backend.,2080,12.93%,634757,28.90%,-15.97%
-INVALID_JWT,Cryptographic / Security Error,"Malformed, invalid token payload, or expired token during handshake.",790,4.91%,412595,18.79%,-13.88%
-SDJWT_SIGN_VALIDATION_FAILED,Cryptographic / Security Error,Cryptographic signature validation failure between OVSE and UIDAI.,692,4.30%,64555,2.94%,+1.36%
-SDJWT_FACEAUTH_FAILED_304,Biometric Face Auth Failure,Face capture / lighting / sensor error during camera acquisition.,619,3.85%,54879,2.50%,+1.35%
-SDJWT_FACEAUTH_FAILED_737,Biometric Face Auth Failure,Low biometric confidence / quality score during facial matching.,334,2.08%,20932,0.95%,+1.12%
-0,Generic Timeout / Client Drop,"Generic connection reset, client drop, or unspecified timeout error.",5,0.03%,251772,11.46%,-11.43%
+SDJWT_USER_DENIED_CONSENT,User Consent Denial,Citizen actively declined or cancelled the consent prompt on mAadhaar app.,6591,40.00%,375317,16.94%,+23.06%
+SDJWT_FACEAUTH_FAILED_731,Biometric Face Auth Failure,"Face authentication match failed (Threshold score not met, code 731).",4810,29.19%,375903,16.97%,+12.23%
+SDJWT_CALLBACK_NETWORK_ERROR,Network / Connectivity Timeout,Network timeout or connection drop during callback reporting to OVSE backend.,2240,13.60%,637355,28.77%,-15.17%
+INVALID_JWT,Cryptographic / Security Error,"Malformed, invalid token payload, or expired token during handshake.",906,5.50%,413657,18.67%,-13.17%
+SDJWT_SIGN_VALIDATION_FAILED,Cryptographic / Security Error,Cryptographic signature validation failure between OVSE and UIDAI.,819,4.97%,65445,2.95%,+2.02%
+SDJWT_FACEAUTH_FAILED_304,Biometric Face Auth Failure,Face capture / lighting / sensor error during camera acquisition.,604,3.67%,55627,2.51%,+1.16%
+SDJWT_FACEAUTH_FAILED_737,Biometric Face Auth Failure,Low biometric confidence / quality score during facial matching.,417,2.53%,21453,0.97%,+1.56%
+SDJWT_ZIP_CREATION_FAILED,System / Payload Processing,Failure during local credential zip extraction or compression.,84,0.51%,659,0.03%,+0.48%
+0,Generic Timeout / Client Drop,"Generic connection reset, client drop, or unspecified timeout error.",5,0.03%,251778,11.36%,-11.33%
 731,Biometric Face Auth Failure,Biometric verification threshold score not achieved (Code 731).,0,0.00%,14104,0.64%,-0.64%
 SDJWT_FACEAUTH_FAILED,Biometric Face Auth Failure,General facial authentication failure.,0,0.00%,3593,0.16%,-0.16%
-SDJWT_ZIP_CREATION_FAILED,System / Payload Processing,Failure during local credential zip extraction or compression.,0,0.00%,575,0.03%,-0.03%
 737,Other System Errors,UIDAI error code 737,0,0.00%,569,0.03%,-0.03%
 undefined,Other System Errors,UIDAI error code undefined,0,0.00%,11,0.00%,-0.00%
 Unauthorized access,Other System Errors,UIDAI error code Unauthorized access,0,0.00%,6,0.00%,-0.00%
@@ -114,18 +124,18 @@ Request failed: The resource could not be loaded because the App Transport Secur
 ,,,,,,,
 TOP IMPACTED OVSE ENTITIES BY ERROR COUNT (WEEKLY)
 OVSE ID,Total Weekly Failures,Dominant Error Code,Dominant Error Count,Dominant Error Share %
-urbancompany,5156,SDJWT_USER_DENIED_CONSENT,3692,71.6%
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",1907,SDJWT_FACEAUTH_FAILED_731,774,40.6%
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,1366,SDJWT_CALLBACK_NETWORK_ERROR,959,70.2%
-surepass,1295,SDJWT_FACEAUTH_FAILED_731,638,49.3%
-procam,794,SDJWT_FACEAUTH_FAILED_731,372,46.9%
-tnmc,787,SDJWT_CALLBACK_NETWORK_ERROR,344,43.7%
-gridlines,730,SDJWT_CALLBACK_NETWORK_ERROR,237,32.5%
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,723,SDJWT_USER_DENIED_CONSENT,324,44.8%
-dexit,580,SDJWT_USER_DENIED_CONSENT,170,29.3%
-urn:uidai:client:inferalgo-private-limited:202607177737,446,SDJWT_USER_DENIED_CONSENT,256,57.4%
-urn:uidai:client:instantpay-india-limited:202606250788,443,SDJWT_USER_DENIED_CONSENT,202,45.6%
-trustt,336,SDJWT_USER_DENIED_CONSENT,207,61.6%
-(Blank / Unknown),245,SDJWT_FACEAUTH_FAILED_304,96,39.2%
-arattai,223,SDJWT_USER_DENIED_CONSENT,139,62.3%
-urn:uidai:client:punjab-school-educationboard:202608274954,166,SDJWT_USER_DENIED_CONSENT,71,42.8%
+urbancompany,4859,SDJWT_USER_DENIED_CONSENT,3251,66.9%
+surepass,1928,SDJWT_FACEAUTH_FAILED_731,1008,52.3%
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",1580,SDJWT_FACEAUTH_FAILED_731,655,41.5%
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,1216,SDJWT_CALLBACK_NETWORK_ERROR,923,75.9%
+gridlines,1035,SDJWT_CALLBACK_NETWORK_ERROR,364,35.2%
+tnmc,882,SDJWT_CALLBACK_NETWORK_ERROR,278,31.5%
+dexit,834,SDJWT_FACEAUTH_FAILED_731,276,33.1%
+urn:uidai:client:instantpay-india-limited:202606250788,548,SDJWT_USER_DENIED_CONSENT,264,48.2%
+arattai,432,SDJWT_USER_DENIED_CONSENT,206,47.7%
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,390,SDJWT_USER_DENIED_CONSENT,167,42.8%
+procam,355,SDJWT_FACEAUTH_FAILED_731,146,41.1%
+trustt,279,SDJWT_USER_DENIED_CONSENT,112,40.1%
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,246,SDJWT_FACEAUTH_FAILED_731,100,40.7%
+(Blank / Unknown),233,SDJWT_FACEAUTH_FAILED_304,91,39.1%
+urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774,219,SDJWT_CALLBACK_NETWORK_ERROR,60,27.4%

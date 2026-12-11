@@ -1,34 +1,39 @@
 OVSE TRANSACTION INTELLIGENCE - EXECUTIVE SUMMARY REPORT
-Generated At,"4/12/2026, 6:58:21 pm"
-Unified Master Export,ovse_data_for_public_dashboard_2026-12-04T17_59_43.046957+05_30.csv
-Reporting Window,04 Dec 2026 (Weekly: 28 Nov 2026 to 04 Dec 2026)
+Generated At,"11/12/2026, 12:02:24 pm"
+Unified Master Export,query_result_2026-12-11T10_07_48.730926+05_30.csv
+Reporting Window,11 Dec 2026 (Weekly: 05 Dec 2026 to 11 Dec 2026)
 ,,,,
 METRIC CATEGORY,INDICATOR,OVERALL (ALL TIME),LAST 1 WEEK,KEY MANAGEMENT VARIANCE / INSIGHT
-Volume Metrics,Total Transactions,7833498,163271,2.08% of all-time volume
-Volume Metrics,Successful Transactions,5889055,147189,75.18% Overall vs 90.15% Weekly
-Volume Metrics,Failed Transactions,1944443,16082,24.82% Overall vs 9.85% Weekly
-Quality Metrics,Success Rate %,75.18%,90.15%,+14.97% Improvement
-Quality Metrics,Failure Rate %,24.82%,9.85%,-14.97% Reduction in Failure Rate
-Entity Engagement,Active OVSE Entities,163,79,48.5% of registered entities active
+Volume Metrics,Total Transactions,8055049,194256,2.41% of all-time volume
+Volume Metrics,Successful Transactions,6091344,177785,75.62% Overall vs 91.52% Weekly
+Volume Metrics,Failed Transactions,1963705,16471,24.38% Overall vs 8.48% Weekly
+Quality Metrics,Success Rate %,75.62%,91.52%,+15.90% Improvement
+Quality Metrics,Failure Rate %,24.38%,8.48%,-15.90% Reduction in Failure Rate
+Entity Engagement,Active OVSE Entities,170,83,48.8% of registered entities active
 ,,,,
 TOP 5 OVSEs OVERALL,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Overall: SelectiveShare,1,3510690,99.99%,0.01%
-Top 2 Overall: tspolice,2,2248624,28.69%,71.31%
-Top 3 Overall: 000,3,1220186,99.89%,0.11%
-Top 4 Overall: urbancompany,4,346847,57.84%,42.16%
-Top 5 Overall: gridlines,5,64857,54.72%,45.28%
+Top 1 Overall: SelectiveShare,1,3684102,99.99%,0.01%
+Top 2 Overall: tspolice,2,2248658,28.69%,71.31%
+Top 3 Overall: 000,3,1220240,99.89%,0.11%
+Top 4 Overall: urbancompany,4,359945,57.77%,42.23%
+Top 5 Overall: gridlines,5,67639,54.92%,45.08%
 ,,,,
 TOP 5 OVSEs LAST WEEK,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Weekly: SelectiveShare,1,123111,100.00%,0.00%
-Top 2 Weekly: urbancompany,2,11202,53.97%,46.03%
-"Top 3 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3,3342,42.94%,57.06%
-Top 4 Weekly: protean,4,3210,95.67%,4.33%
-Top 5 Weekly: urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,5,2675,48.93%,51.07%
+Top 1 Weekly: SelectiveShare,1,152926,99.95%,0.05%
+Top 2 Weekly: urbancompany,2,11157,56.45%,43.55%
+Top 3 Weekly: surepass,3,4384,56.02%,43.98%
+Top 4 Weekly: protean,4,3128,97.19%,2.81%
+"Top 5 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",5,2697,41.42%,58.58%
 ,,,,
 NEW & SURGING OVSEs,CLASSIFICATION,WEEKLY TX,WEEKLY SUCCESS %,WEEKLY SHARE OF LIFETIME %
-surepass,Surging / High Growth,2537,48.96%,40.42%
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Surging / High Growth,164,94.51%,51.74%
-urn:uidai:client:salcare-systems-private-limited:202611064150,New Entrant,66,37.88%,100.00%
-isolve,Surging / High Growth,64,93.75%,73.56%
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Surging / High Growth,28,75.00%,48.28%
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,26,34.62%,65.00%
+surepass,Surging / High Growth,4384,56.02%,39.06%
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,473,47.99%,46.42%
+isolve,Surging / High Growth,89,92.13%,47.34%
+urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,70,51.43%,83.33%
+urn:uidai:client:jharkhand-police:202611264416,New Entrant,57,42.11%,100.00%
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,54,48.15%,57.45%
+urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,Surging / High Growth,45,40.00%,37.19%
+urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,Surging / High Growth,27,37.04%,47.37%
+urn:uidai:client:hp-marketing-board:202611045503,Surging / High Growth,23,73.91%,48.94%
+urn:uidai:client:bharat-sanyasi-board:202612109555,New Entrant,15,20.00%,100.00%
+urn:uidai:client:sarmar-infotech-private-limited:202610163615,New Entrant,8,87.50%,100.00%
