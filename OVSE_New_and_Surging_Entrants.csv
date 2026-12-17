@@ -1,12 +1,8 @@
 OVSE ID,Classification,Weekly Rank,Weekly Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Lifetime Tx,Weekly Share of Lifetime (%)
-surepass,Surging / High Growth,3,4384,56.02,43.98,11225,39.06
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,16,473,47.99,52.01,1019,46.42
-isolve,Surging / High Growth,26,89,92.13,7.87,188,47.34
-urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,27,70,51.43,48.57,84,83.33
-urn:uidai:client:jharkhand-police:202611264416,New Entrant,28,57,42.11,57.89,57,100.00
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,29,54,48.15,51.85,94,57.45
-urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,Surging / High Growth,33,45,40.00,60.00,121,37.19
-urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,Surging / High Growth,44,27,37.04,62.96,57,47.37
-urn:uidai:client:hp-marketing-board:202611045503,Surging / High Growth,48,23,73.91,26.09,47,48.94
-urn:uidai:client:bharat-sanyasi-board:202612109555,New Entrant,53,15,20.00,80.00,15,100.00
-urn:uidai:client:sarmar-infotech-private-limited:202610163615,New Entrant,66,8,87.50,12.50,8,100.00
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,3,4809,36.79,63.21,5817,82.67
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,21,255,49.41,50.59,343,74.34
+urn:uidai:client:jharkhand-police:202611264416,Surging / High Growth,23,121,42.15,57.85,166,72.89
+urn:uidai:client:centre-for-good-governance:202609037683,Surging / High Growth,29,75,53.33,46.67,136,55.15
+urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,31,68,39.71,60.29,139,48.92
+urn:uidai:client:salcare-systems-private-limited:202611064150,Surging / High Growth,35,48,35.42,64.58,135,35.56
+urn:uidai:client:enougher-apply-wizz-private-limited:202612109596,New Entrant,42,30,6.67,93.33,30,100.00

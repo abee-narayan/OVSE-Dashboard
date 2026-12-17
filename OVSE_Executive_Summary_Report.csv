@@ -1,39 +1,35 @@
 OVSE TRANSACTION INTELLIGENCE - EXECUTIVE SUMMARY REPORT
-Generated At,"11/12/2026, 12:02:24 pm"
-Unified Master Export,query_result_2026-12-11T10_07_48.730926+05_30.csv
-Reporting Window,11 Dec 2026 (Weekly: 05 Dec 2026 to 11 Dec 2026)
+Generated At,"17/12/2026, 5:31:01 pm"
+Unified Master Export,ovse_data_for_public_dashboard_2026-12-17T15_42_07.783139+05_30.csv
+Reporting Window,17 Dec 2026 (Weekly: 11 Dec 2026 to 17 Dec 2026)
 ,,,,
 METRIC CATEGORY,INDICATOR,OVERALL (ALL TIME),LAST 1 WEEK,KEY MANAGEMENT VARIANCE / INSIGHT
-Volume Metrics,Total Transactions,8055049,194256,2.41% of all-time volume
-Volume Metrics,Successful Transactions,6091344,177785,75.62% Overall vs 91.52% Weekly
-Volume Metrics,Failed Transactions,1963705,16471,24.38% Overall vs 8.48% Weekly
-Quality Metrics,Success Rate %,75.62%,91.52%,+15.90% Improvement
-Quality Metrics,Failure Rate %,24.38%,8.48%,-15.90% Reduction in Failure Rate
-Entity Engagement,Active OVSE Entities,170,83,48.8% of registered entities active
+Volume Metrics,Total Transactions,8315318,272756,3.28% of all-time volume
+Volume Metrics,Successful Transactions,6329720,250092,76.12% Overall vs 91.69% Weekly
+Volume Metrics,Failed Transactions,1985598,22664,23.88% Overall vs 8.31% Weekly
+Quality Metrics,Success Rate %,76.12%,91.69%,+15.57% Improvement
+Quality Metrics,Failure Rate %,23.88%,8.31%,-15.57% Reduction in Failure Rate
+Entity Engagement,Active OVSE Entities,172,81,47.1% of registered entities active
 ,,,,
 TOP 5 OVSEs OVERALL,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Overall: SelectiveShare,1,3684102,99.99%,0.01%
-Top 2 Overall: tspolice,2,2248658,28.69%,71.31%
-Top 3 Overall: 000,3,1220240,99.89%,0.11%
-Top 4 Overall: urbancompany,4,359945,57.77%,42.23%
-Top 5 Overall: gridlines,5,67639,54.92%,45.08%
+Top 1 Overall: SelectiveShare,1,3896944,99.99%,0.01%
+Top 2 Overall: tspolice,2,2248682,28.69%,71.31%
+Top 3 Overall: 000,3,1220276,99.89%,0.11%
+Top 4 Overall: urbancompany,4,372813,57.57%,42.43%
+Top 5 Overall: gridlines,5,70986,54.78%,45.22%
 ,,,,
 TOP 5 OVSEs LAST WEEK,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Weekly: SelectiveShare,1,152926,99.95%,0.05%
-Top 2 Weekly: urbancompany,2,11157,56.45%,43.55%
-Top 3 Weekly: surepass,3,4384,56.02%,43.98%
-Top 4 Weekly: protean,4,3128,97.19%,2.81%
-"Top 5 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",5,2697,41.42%,58.58%
+Top 1 Weekly: SelectiveShare,1,223491,99.98%,0.02%
+Top 2 Weekly: urbancompany,2,13261,51.74%,48.26%
+Top 3 Weekly: urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,3,4809,36.79%,63.21%
+"Top 4 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",4,3507,43.48%,56.52%
+Top 5 Weekly: gridlines,5,3401,51.72%,48.28%
 ,,,,
 NEW & SURGING OVSEs,CLASSIFICATION,WEEKLY TX,WEEKLY SUCCESS %,WEEKLY SHARE OF LIFETIME %
-surepass,Surging / High Growth,4384,56.02%,39.06%
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,473,47.99%,46.42%
-isolve,Surging / High Growth,89,92.13%,47.34%
-urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,70,51.43%,83.33%
-urn:uidai:client:jharkhand-police:202611264416,New Entrant,57,42.11%,100.00%
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,54,48.15%,57.45%
-urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,Surging / High Growth,45,40.00%,37.19%
-urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,Surging / High Growth,27,37.04%,47.37%
-urn:uidai:client:hp-marketing-board:202611045503,Surging / High Growth,23,73.91%,48.94%
-urn:uidai:client:bharat-sanyasi-board:202612109555,New Entrant,15,20.00%,100.00%
-urn:uidai:client:sarmar-infotech-private-limited:202610163615,New Entrant,8,87.50%,100.00%
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,4809,36.79%,82.67%
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,255,49.41%,74.34%
+urn:uidai:client:jharkhand-police:202611264416,Surging / High Growth,121,42.15%,72.89%
+urn:uidai:client:centre-for-good-governance:202609037683,Surging / High Growth,75,53.33%,55.15%
+urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,68,39.71%,48.92%
+urn:uidai:client:salcare-systems-private-limited:202611064150,Surging / High Growth,48,35.42%,35.56%
+urn:uidai:client:enougher-apply-wizz-private-limited:202612109596,New Entrant,30,6.67%,100.00%

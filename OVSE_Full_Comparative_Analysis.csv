@@ -1,301 +1,306 @@
 OVSE ID,Status / Category,Weekly Rank,Weekly Total Tx,Weekly Success Tx,Weekly Failure Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Rank,Overall Total Tx,Overall Success Tx,Overall Failure Tx,Overall Success Rate (%),Overall Failure Rate (%),Weekly Volume Share of All-Time (%)
-SelectiveShare,Standard,1,152926,152842,84,99.95,0.05,1,3684102,3683633,469,99.99,0.01,4.15
-urbancompany,Standard,2,11157,6298,4859,56.45,43.55,4,359945,207935,152010,57.77,42.23,3.10
-surepass,Surging / High Growth,3,4384,2456,1928,56.02,43.98,19,11225,6042,5183,53.83,46.17,39.06
-protean,Standard,4,3128,3040,88,97.19,2.81,8,40160,37582,2578,93.58,6.42,7.79
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",Standard,5,2697,1117,1580,41.42,58.58,14,25724,10212,15512,39.70,60.30,10.48
-gridlines,Standard,6,2512,1477,1035,58.80,41.20,5,67639,37147,30492,54.92,45.08,3.71
-dexit,Standard,7,2280,1446,834,63.42,36.58,13,27035,15270,11765,56.48,43.52,8.43
-tnmc,Standard,8,2267,1385,882,61.09,38.91,6,65723,45619,20104,69.41,30.59,3.45
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,Standard,9,2234,1018,1216,45.57,54.43,18,11932,5753,6179,48.21,51.79,18.72
-urn:uidai:client:instantpay-india-limited:202606250788,Standard,10,1474,926,548,62.82,37.18,17,12681,8299,4382,65.44,34.56,11.62
-trustt,Standard,11,1245,966,279,77.59,22.41,15,17809,11868,5941,66.64,33.36,6.99
-procam,Standard,12,1119,764,355,68.28,31.72,7,58752,43455,15297,73.96,26.04,1.90
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,Standard,13,1109,719,390,64.83,35.17,10,30057,16422,13635,54.64,45.36,3.69
-arattai,Standard,14,1056,624,432,59.09,40.91,9,37638,25576,12062,67.95,32.05,2.81
-truscholar,Standard,15,557,426,131,76.48,23.52,21,6254,5047,1207,80.70,19.30,8.91
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,16,473,227,246,47.99,52.01,30,1019,514,505,50.44,49.56,46.42
-urn:uidai:client:hindon-mercantile-limited:202608105382,Standard,17,465,283,182,60.86,39.14,22,6074,3473,2601,57.18,42.82,7.66
-urn:uidai:client:punjab-school-educationboard:202608274954,Standard,18,430,267,163,62.09,37.91,23,5464,2922,2542,53.48,46.52,7.87
-urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774,Standard,19,389,170,219,43.70,56.30,27,1874,1059,815,56.51,43.49,20.76
-cisf,Standard,20,276,139,137,50.36,49.64,20,7487,3105,4382,41.47,58.53,3.69
-(Blank / Unknown),Inactive This Week,21,233,0,233,0.00,100.00,12,27412,13929,13483,50.81,49.19,0.85
-urn:uidai:client:inferalgo-private-limited:202607177737,Standard,22,212,141,71,66.51,33.49,11,28022,15924,12098,56.83,43.17,0.76
-urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Standard,23,151,135,16,89.40,10.60,41,488,390,98,79.92,20.08,30.94
-transaction_analysts,Standard,24,108,101,7,93.52,6.48,33,841,686,155,81.57,18.43,12.84
-urn:uidai:client:dc-office-tawang:202606230797,Standard,25,101,81,20,80.20,19.80,26,2989,1901,1088,63.60,36.40,3.38
-isolve,Surging / High Growth,26,89,82,7,92.13,7.87,67,188,169,19,89.89,10.11,47.34
-urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,27,70,36,34,51.43,48.57,106,84,37,47,44.05,55.95,83.33
-urn:uidai:client:jharkhand-police:202611264416,New Entrant,28,57,24,33,42.11,57.89,122,57,24,33,42.11,57.89,100.00
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,29,54,26,28,48.15,51.85,98,94,42,52,44.68,55.32,57.45
-ooru_digital,Standard,30,53,37,16,69.81,30.19,24,3284,2569,715,78.23,21.77,1.61
-dreamcast,Standard,31,49,44,5,89.80,10.20,32,903,668,235,73.98,26.02,5.43
-000,Standard,32,47,37,10,78.72,21.28,3,1220240,1218939,1301,99.89,0.11,0.00
-urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,Surging / High Growth,33,45,18,27,40.00,60.00,88,121,70,51,57.85,42.15,37.19
-urn:uidai:client:paynearby:08092026,Standard,34,43,21,22,48.84,51.16,83,134,59,75,44.03,55.97,32.09
-sber,Standard,35,42,30,12,71.43,28.57,60,203,56,147,27.59,72.41,20.69
-signzytech,Standard,36,39,23,16,58.97,41.03,34,676,286,390,42.31,57.69,5.77
-urn:uidai:client:bses-rajdhani-power-limited:202609164125,Standard,37,38,19,19,50.00,50.00,77,152,104,48,68.42,31.58,25.00
-tspolice,Standard,38,33,6,27,18.18,81.82,2,2248658,645210,1603448,28.69,71.31,0.00
-urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,Inactive This Week,39,33,0,33,0.00,100.00,127,54,0,54,0.00,100.00,61.11
-entityiq,Standard,41,32,25,7,78.13,21.88,29,1331,1052,279,79.04,20.96,2.40
-bioenable,Standard,40,32,32,0,100.00,0.00,68,182,137,45,75.27,24.73,17.58
-urn:uidai:client:payinstacard-private-limited:202610269296,Standard,42,32,13,19,40.63,59.38,81,135,15,120,11.11,88.89,23.70
-urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,Standard,43,27,13,14,48.15,51.85,36,605,389,216,64.30,35.70,4.46
-urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,Surging / High Growth,44,27,10,17,37.04,62.96,121,57,28,29,49.12,50.88,47.37
-urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581,Standard,45,25,10,15,40.00,60.00,99,90,62,28,68.89,31.11,27.78
-urn:uidai:client:aparampaar-finance-private-limited:202605134450,Standard,46,24,16,8,66.67,33.33,40,501,291,210,58.08,41.92,4.79
-urn:uidai:client:dhanrise-finance-private-limited:202609176227,Standard,47,24,7,17,29.17,70.83,89,120,47,73,39.17,60.83,20.00
-urn:uidai:client:inverix-innovations-private-limited:202607131364,Standard,49,23,12,11,52.17,47.83,54,273,84,189,30.77,69.23,8.42
-urn:uidai:client:hp-marketing-board:202611045503,Surging / High Growth,48,23,17,6,73.91,26.09,133,47,17,30,36.17,63.83,48.94
-bfhl,Standard,50,18,15,3,83.33,16.67,120,57,45,12,78.95,21.05,31.58
-evaluit,Standard,51,17,2,15,11.76,88.24,39,515,366,149,71.07,28.93,3.30
-novelpatterns,Standard,52,17,15,2,88.24,11.76,49,375,237,138,63.20,36.80,4.53
-urn:uidai:client:bharat-sanyasi-board:202612109555,New Entrant,53,15,3,12,20.00,80.00,176,15,3,12,20.00,80.00,100.00
-urn:uidai:client:adecco-india-private-limited:202612095298,Inactive This Week,54,14,0,14,0.00,100.00,185,14,0,14,0.00,100.00,100.00
-urn:uidai:client:centre-for-good-governance:202609037683,Standard,55,13,5,8,38.46,61.54,115,61,30,31,49.18,50.82,21.31
-urn:uidai:client:intuitive-data-solutions-private-limited:202607237962,Standard,56,12,7,5,58.33,41.67,48,384,186,198,48.44,51.56,3.13
-urn:uidai:client:caratred-technologies-llp:202606040096,Standard,58,12,12,0,100.00,0.00,66,190,143,47,75.26,24.74,6.32
-nict,Standard,57,12,11,1,91.67,8.33,118,57,31,26,54.39,45.61,21.05
-apiclub,Standard,59,11,8,3,72.73,27.27,59,209,117,92,55.98,44.02,5.26
-decentro,Standard,60,10,3,7,30.00,70.00,56,251,84,167,33.47,66.53,3.98
-mantra,Standard,62,9,9,0,100.00,0.00,35,651,537,114,82.49,17.51,1.38
-urn:uidai:client:oryggi-technologies-private-limited:202607288031,Standard,63,9,9,0,100.00,0.00,37,591,439,152,74.28,25.72,1.52
-digio,Standard,61,9,9,0,100.00,0.00,47,403,278,125,68.98,31.02,2.23
-urn:uidai:client:sahana-system-limited:202610095399,Standard,64,9,4,5,44.44,55.56,76,157,79,78,50.32,49.68,5.73
-urn:uidai:client:salcare-systems-private-limited:202611064150,Standard,65,8,2,6,25.00,75.00,102,87,36,51,41.38,58.62,9.20
-urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139,Inactive This Week,68,8,0,8,0.00,100.00,125,54,4,50,7.41,92.59,14.81
-urn:uidai:client:sarmar-infotech-private-limited:202610163615,New Entrant,66,8,7,1,87.50,12.50,209,8,7,1,87.50,12.50,100.00
-coreshield-technologies-private-limited:202607226544,Inactive This Week,67,8,0,8,0.00,100.00,211,8,0,8,0.00,100.00,100.00
-fastkyc,Standard,69,7,7,0,100.00,0.00,92,112,43,69,38.39,61.61,6.25
-vsign,Standard,71,6,4,2,66.67,33.33,28,1355,1044,311,77.05,22.95,0.44
-pathikgp,Standard,70,6,6,0,100.00,0.00,51,322,234,88,72.67,27.33,1.86
-authbridge,Standard,72,6,3,3,50.00,50.00,129,52,25,27,48.08,51.92,11.54
-urn:uidai:client:coreshield-technologies-private-limited:202607226544,Inactive This Week,73,6,0,6,0.00,100.00,223,6,0,6,0.00,100.00,100.00
-rjil,Standard,74,5,5,0,100.00,0.00,31,973,847,126,87.05,12.95,0.51
-urn:uidai:client:assam-police:202606026852,Standard,75,5,5,0,100.00,0.00,69,181,119,62,65.75,34.25,2.76
-urn:uidai:client:nec-corporation-india-private-limited:202612029863,Inactive This Week,76,5,0,5,0.00,100.00,230,5,0,5,0.00,100.00,100.00
-trackwizz,Standard,77,4,4,0,100.00,0.00,25,3187,1788,1399,56.10,43.90,0.13
-urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204,Standard,80,4,2,2,50.00,50.00,57,241,116,125,48.13,51.87,1.66
-"urn:uidai:client:special-branch,-bihar-police:202610163901",Standard,78,4,2,2,50.00,50.00,64,194,23,171,11.86,88.14,2.06
-urn:uidai:client:alynn-technologies-private-limited:202610262068,Standard,79,4,2,2,50.00,50.00,113,63,19,44,30.16,69.84,6.35
-perfios,Standard,84,3,2,1,66.67,33.33,38,590,402,188,68.14,31.86,0.51
-urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049,Standard,82,3,2,1,66.67,33.33,79,140,72,68,51.43,48.57,2.14
-ebitaus,Standard,81,3,3,0,100.00,0.00,85,130,14,116,10.77,89.23,2.31
-urn:uidai:client:doklink-services-private-limited:202609249932,Standard,83,3,2,1,66.67,33.33,131,49,38,11,77.55,22.45,6.12
-urn:uidai:client:authzen-intelligence-private-limited:202606041024,Standard,85,3,2,1,66.67,33.33,163,22,18,4,81.82,18.18,13.64
-urn:uidai:client:perigeon-software-private-limited:202606041974,Standard,86,2,2,0,100.00,0.00,52,291,208,83,71.48,28.52,0.69
-urn:uidai:client:sarthak-rana:202606021191,Standard,88,2,1,1,50.00,50.00,90,117,80,37,68.38,31.62,1.71
-urn:uidai:client:seed-data-systems:202606048001,Standard,87,2,2,0,100.00,0.00,101,87,51,36,58.62,41.38,2.30
-urn:uidai:client:syncro1-private-limited:202611175462,Inactive This Week,89,2,0,2,0.00,100.00,238,4,0,4,0.00,100.00,50.00
-OR43496460,Inactive This Week,90,2,0,2,0.00,100.00,264,2,0,2,0.00,100.00,100.00
-oneStack,Inactive This Week,96,1,0,1,0.00,100.00,100,88,31,57,35.23,64.77,1.14
-urn:uidai:client:commissioner-esd-meeseva-telangana:202609174748,Standard,91,1,1,0,100.00,0.00,112,63,11,52,17.46,82.54,1.59
-urn:uidai:client:bansal-hotels-and-resorts-private-limited:202608122685,Standard,92,1,1,0,100.00,0.00,140,43,24,19,55.81,44.19,2.33
-urn:uidai:client:quagga-tech-private-limited:202609242445,Inactive This Week,94,1,0,1,0.00,100.00,198,10,3,7,30.00,70.00,10.00
-ΟR0598559,Inactive This Week,93,1,0,1,0.00,100.00,293,1,0,1,0.00,100.00,100.00
-Ο R 0 5 9 8 5 5 9 1,Inactive This Week,95,1,0,1,0.00,100.00,300,1,0,1,0.00,100.00,100.00
+SelectiveShare,Standard,1,223491,223447,44,99.98,0.02,1,3896944,3896431,513,99.99,0.01,5.74
+urbancompany,Standard,2,13261,6861,6400,51.74,48.26,4,372813,214613,158200,57.57,42.43,3.56
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,3,4809,1769,3040,36.79,63.21,24,5817,2278,3539,39.16,60.84,82.67
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",Standard,4,3507,1525,1982,43.48,56.52,11,29198,11724,17474,40.15,59.85,12.01
+gridlines,Standard,5,3401,1759,1642,51.72,48.28,5,70986,38886,32100,54.78,45.22,4.79
+surepass,Standard,6,3275,1744,1531,53.25,46.75,18,14345,7693,6652,53.63,46.37,22.83
+protean,Standard,7,3231,2883,348,89.23,10.77,8,43126,40204,2922,93.22,6.78,7.49
+tnmc,Standard,8,2948,1562,1386,52.99,47.01,6,68563,47120,21443,68.73,31.27,4.30
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,Standard,9,2415,1107,1308,45.84,54.16,19,14244,6830,7414,47.95,52.05,16.95
+arattai,Standard,10,2074,1284,790,61.91,38.09,9,39457,26710,12747,67.69,32.31,5.26
+dexit,Standard,11,1902,1000,902,52.58,47.42,12,28746,16208,12538,56.38,43.62,6.62
+urn:uidai:client:instantpay-india-limited:202606250788,Standard,12,1715,1123,592,65.48,34.52,17,14348,9382,4966,65.39,34.61,11.95
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,Standard,13,1228,752,476,61.24,38.76,10,31257,17156,14101,54.89,45.11,3.93
+trustt,Standard,14,831,620,211,74.61,25.39,15,18625,12482,6143,67.02,32.98,4.46
+urn:uidai:client:punjab-school-educationboard:202608274954,Standard,15,700,344,356,49.14,50.86,23,6151,3256,2895,52.93,47.07,11.38
+urn:uidai:client:hindon-mercantile-limited:202608105382,Standard,16,602,344,258,57.14,42.86,21,6639,3792,2847,57.12,42.88,9.07
+procam,Standard,17,498,333,165,66.87,33.13,7,59223,43768,15455,73.90,26.10,0.84
+urn:uidai:client:inferalgo-private-limited:202607177737,Standard,18,297,208,89,70.03,29.97,13,28311,16130,12181,56.97,43.03,1.05
+urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888,Standard,19,258,209,49,81.01,18.99,34,738,591,147,80.08,19.92,34.96
+(Blank / Unknown),Inactive This Week,20,256,0,256,0.00,100.00,14,27665,13929,13736,50.35,49.65,0.93
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,21,255,126,129,49.41,50.59,51,343,164,179,47.81,52.19,74.34
+truscholar,Standard,22,123,93,30,75.61,24.39,22,6375,5138,1237,80.60,19.40,1.93
+urn:uidai:client:jharkhand-police:202611264416,Surging / High Growth,23,121,51,70,42.15,57.85,75,166,65,101,39.16,60.84,72.89
+urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774,Standard,24,117,70,47,59.83,40.17,28,1991,1129,862,56.71,43.29,5.88
+urn:uidai:client:dc-office-tawang:202606230797,Standard,25,113,68,45,60.18,39.82,27,3092,1964,1128,63.52,36.48,3.65
+ooru_digital,Standard,26,102,71,31,69.61,30.39,25,3379,2633,746,77.92,22.08,3.02
+isolve,Standard,27,99,80,19,80.81,19.19,55,287,249,38,86.76,13.24,34.49
+sber,Standard,28,82,62,20,75.61,24.39,56,285,118,167,41.40,58.60,28.77
+urn:uidai:client:centre-for-good-governance:202609037683,Surging / High Growth,29,75,40,35,53.33,46.67,90,136,70,66,51.47,48.53,55.15
+urn:uidai:client:nec-corporation-india-private-limited:202612029863,Inactive This Week,30,71,0,71,0.00,100.00,111,76,0,76,0.00,100.00,93.42
+urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,31,68,27,41,39.71,60.29,87,139,55,84,39.57,60.43,48.92
+urn:uidai:client:paynearby:08092026,Standard,32,58,43,15,74.14,25.86,68,192,102,90,53.13,46.88,30.21
+vsign,Standard,33,53,37,16,69.81,30.19,29,1408,1081,327,76.78,23.22,3.76
+entityiq,Standard,34,51,33,18,64.71,35.29,30,1382,1085,297,78.51,21.49,3.69
+urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,Standard,36,48,39,9,81.25,18.75,37,653,428,225,65.54,34.46,7.35
+urn:uidai:client:salcare-systems-private-limited:202611064150,Surging / High Growth,35,48,17,31,35.42,64.58,92,135,53,82,39.26,60.74,35.56
+000,Standard,38,39,31,8,79.49,20.51,3,1220276,1218967,1309,99.89,0.11,0.00
+transaction_analysts,Standard,37,39,38,1,97.44,2.56,33,869,713,156,82.05,17.95,4.49
+dreamcast,Standard,39,37,31,6,83.78,16.22,32,940,699,241,74.36,25.64,3.94
+tspolice,Standard,40,32,2,30,6.25,93.75,2,2248682,645212,1603470,28.69,71.31,0.00
+urn:uidai:client:oryggi-technologies-private-limited:202607288031,Standard,41,31,24,7,77.42,22.58,38,622,463,159,74.44,25.56,4.98
+urn:uidai:client:enougher-apply-wizz-private-limited:202612109596,New Entrant,42,30,2,28,6.67,93.33,158,30,2,28,6.67,93.33,100.00
+urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376,Standard,43,27,16,11,59.26,40.74,109,81,41,40,50.62,49.38,33.33
+cisf,Standard,44,25,20,5,80.00,20.00,20,7512,3125,4387,41.60,58.40,0.33
+urn:uidai:client:aparampaar-finance-private-limited:202605134450,Standard,45,24,21,3,87.50,12.50,40,525,312,213,59.43,40.57,4.57
+urn:uidai:client:payinstacard-private-limited:202610269296,Standard,48,20,13,7,65.00,35.00,81,155,28,127,18.06,81.94,12.90
+urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233,Standard,47,20,17,3,85.00,15.00,83,141,87,54,61.70,38.30,14.18
+urn:uidai:client:dhanrise-finance-private-limited:202609176227,Standard,46,20,1,19,5.00,95.00,85,140,48,92,34.29,65.71,14.29
+secureedge,Standard,49,18,10,8,55.56,44.44,91,135,38,97,28.15,71.85,13.33
+urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Standard,50,16,2,14,12.50,87.50,112,75,27,48,36.00,64.00,21.33
+bioenable,Standard,51,15,12,3,80.00,20.00,64,197,149,48,75.63,24.37,7.61
+urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,Standard,52,14,3,11,21.43,78.57,116,68,3,65,4.41,95.59,20.59
+urn:uidai:client:finanalyz-technologies-private-limited:202606306133,Standard,53,13,8,5,61.54,38.46,96,119,20,99,16.81,83.19,10.92
+bel,Standard,54,12,7,5,58.33,41.67,44,431,314,117,72.85,27.15,2.78
+urn:uidai:client:hp-marketing-board:202611045503,Standard,55,11,3,8,27.27,72.73,121,58,20,38,34.48,65.52,18.97
+as4,Standard,56,10,8,2,80.00,20.00,86,140,103,37,73.57,26.43,7.14
+mantra,Standard,58,9,9,0,100.00,0.00,36,659,545,114,82.70,17.30,1.37
+urn:uidai:client:access-computech-limited:202610269618,Standard,57,9,6,3,66.67,33.33,135,46,22,24,47.83,52.17,19.57
+digio,Standard,61,8,8,0,100.00,0.00,47,410,285,125,69.51,30.49,1.95
+urn:uidai:client:assam-police:202606026852,Standard,60,8,8,0,100.00,0.00,71,189,127,62,67.20,32.80,4.23
+urn:uidai:client:openquest-tech-private-limited:202611252972,Standard,59,8,8,0,100.00,0.00,159,30,22,8,73.33,26.67,26.67
+urn:uidai:client:bses-rajdhani-power-limited:202609164125,Standard,63,7,3,4,42.86,57.14,80,156,106,50,67.95,32.05,4.49
+ebitaus,Standard,62,7,7,0,100.00,0.00,89,137,21,116,15.33,84.67,5.11
+urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049,Standard,64,6,6,0,100.00,0.00,82,146,78,68,53.42,46.58,4.11
+urn:uidai:client:intuitive-data-solutions-private-limited:202607237962,Standard,66,5,5,0,100.00,0.00,48,389,191,198,49.10,50.90,1.29
+urn:uidai:client:enougher-apply-wizz-private-limited:2026121XXXXX,Inactive This Week,65,5,0,5,0.00,100.00,229,5,0,5,0.00,100.00,100.00
+decentro,Standard,67,4,4,0,100.00,0.00,59,255,88,167,34.51,65.49,1.57
+apiclub,Standard,68,4,4,0,100.00,0.00,62,213,121,92,56.81,43.19,1.88
+perfios,Standard,69,3,1,2,33.33,66.67,39,593,403,190,67.96,32.04,0.51
+authbridge,Standard,70,3,2,1,66.67,33.33,129,55,27,28,49.09,50.91,5.45
+signzytech,Standard,83,2,2,0,100.00,0.00,35,678,288,390,42.48,57.52,0.29
+urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204,Standard,78,2,2,0,100.00,0.00,60,243,118,125,48.56,51.44,0.82
+sandboxuidai,Standard,79,2,2,0,100.00,0.00,63,203,122,81,60.10,39.90,0.99
+urn:uidai:client:sahana-system-limited:202610095399,Standard,76,2,2,0,100.00,0.00,79,157,79,78,50.32,49.68,1.27
+urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139,Inactive This Week,71,2,0,2,0.00,100.00,127,56,4,52,7.14,92.86,3.57
+urn:uidai:client:authzen-intelligence-private-limited:202606041024,Standard,82,2,1,1,50.00,50.00,164,24,19,5,79.17,20.83,8.33
+urn:uidai:client:rurtech-for-arayans-llp:202611039670,Standard,77,2,2,0,100.00,0.00,172,18,14,4,77.78,22.22,11.11
+urn:uidai:client:quagga-tech-private-limited:202609242445,Standard,75,2,2,0,100.00,0.00,194,12,5,7,41.67,58.33,16.67
+urn:uidai:client:sarmar-infotech-private-limited:202610163615,Standard,80,2,2,0,100.00,0.00,202,10,9,1,90.00,10.00,20.00
+urn:uidai:client:coreshield-technologies-private-limited:202607226544,Inactive This Week,81,2,0,2,0.00,100.00,214,8,0,8,0.00,100.00,25.00
+urn:uidai:client:carelane-health-private-limited:202612095127,Inactive This Week,72,2,0,2,0.00,100.00,270,2,0,2,0.00,100.00,100.00
+"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Inactive This Week,73,2,0,2,0.00,100.00,271,2,0,2,0.00,100.00,100.00
+202611261268,Inactive This Week,74,2,0,2,0.00,100.00,272,2,0,2,0.00,100.00,100.00
+evaluit,Standard,89,1,1,0,100.00,0.00,41,516,367,149,71.12,28.88,0.19
+urn:uidai:client:perigeon-software-private-limited:202606041974,Standard,88,1,1,0,100.00,0.00,53,292,209,83,71.58,28.42,0.34
+urn:uidai:client:inverix-innovations-private-limited:202607131364,Standard,90,1,1,0,100.00,0.00,57,274,85,189,31.02,68.98,0.36
+signcare,Standard,91,1,1,0,100.00,0.00,101,101,74,27,73.27,26.73,0.99
+nict,Standard,87,1,1,0,100.00,0.00,122,58,32,26,55.17,44.83,1.72
+1a2f,Inactive This Week,84,1,0,1,0.00,100.00,128,55,0,55,0.00,100.00,1.82
+urn:uidai:client:doklink-services-private-limited:202609249932,Standard,86,1,1,0,100.00,0.00,134,49,38,11,77.55,22.45,2.04
+CONFIGURE_ENTITY_CODE,Inactive This Week,85,1,0,1,0.00,100.00,225,6,0,6,0.00,100.00,16.67
 0,Inactive This Week,N/A,0,0,0,0.00,0.00,16,16671,5032,11639,30.18,69.82,0.00
+trackwizz,Inactive This Week,N/A,0,0,0,0.00,0.00,26,3187,1788,1399,56.10,43.90,0.00
+rjil,Inactive This Week,N/A,0,0,0,0.00,0.00,31,973,847,126,87.05,12.95,0.00
 frslabs,Inactive This Week,N/A,0,0,0,0.00,0.00,42,460,273,187,59.35,40.65,0.00
 eastcs,Inactive This Week,N/A,0,0,0,0.00,0.00,43,439,288,151,65.60,34.40,0.00
-ayanworks,Inactive This Week,N/A,0,0,0,0.00,0.00,44,423,268,155,63.36,36.64,0.00
-bel,Inactive This Week,N/A,0,0,0,0.00,0.00,45,419,307,112,73.27,26.73,0.00
+ayanworks,Inactive This Week,N/A,0,0,0,0.00,0.00,45,423,268,155,63.36,36.64,0.00
 urn:uidai:client:chandigarh-housing-board:202609023966,Inactive This Week,N/A,0,0,0,0.00,0.00,46,410,101,309,24.63,75.37,0.00
+novelpatterns,Inactive This Week,N/A,0,0,0,0.00,0.00,49,375,237,138,63.20,36.80,0.00
 urn:uidai:client:evolute-fintech-innovations-private-limited:202608271911,Inactive This Week,N/A,0,0,0,0.00,0.00,50,343,249,94,72.59,27.41,0.00
-digitapai,Inactive This Week,N/A,0,0,0,0.00,0.00,53,290,201,89,69.31,30.69,0.00
-urn:uidai:client:shri-trimbakeshwar-devasthan-trust:202607072068,Inactive This Week,N/A,0,0,0,0.00,0.00,55,269,110,159,40.89,59.11,0.00
-urn:uidai:client:virendrabadrinath-buildcon-enterprises-private-limited:202605131058,Inactive This Week,N/A,0,0,0,0.00,0.00,58,214,132,82,61.68,38.32,0.00
-sandboxuidai,Inactive This Week,N/A,0,0,0,0.00,0.00,61,201,120,81,59.70,40.30,0.00
-urn:uidai:client:kolkata-police:202608142816,Inactive This Week,N/A,0,0,0,0.00,0.00,62,196,76,120,38.78,61.22,0.00
-urn:uidai:client:directorate-of-land-records:202607304388,Inactive This Week,N/A,0,0,0,0.00,0.00,63,195,84,111,43.08,56.92,0.00
-baldortpl,Inactive This Week,N/A,0,0,0,0.00,0.00,65,191,98,93,51.31,48.69,0.00
-urn:uidai:client:crystal-screening-services-private-limited:202605184362,Inactive This Week,N/A,0,0,0,0.00,0.00,70,181,54,127,29.83,70.17,0.00
-pratiraksha,Inactive This Week,N/A,0,0,0,0.00,0.00,71,170,120,50,70.59,29.41,0.00
-urn:uidai:client:codetantra-tech-solutions-private-limited:202606124082,Inactive This Week,N/A,0,0,0,0.00,0.00,72,168,99,69,58.93,41.07,0.00
-pinelabs,Inactive This Week,N/A,0,0,0,0.00,0.00,73,161,61,100,37.89,62.11,0.00
-urn:uidai:client:qboid-iotech-private-limited:202606172076,Inactive This Week,N/A,0,0,0,0.00,0.00,74,159,106,53,66.67,33.33,0.00
-bureauid,Inactive This Week,N/A,0,0,0,0.00,0.00,75,157,22,135,14.01,85.99,0.00
-BankuIndialtd:05102026,Inactive This Week,N/A,0,0,0,0.00,0.00,78,141,9,132,6.38,93.62,0.00
-urn:uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,80,137,0,137,0.00,100.00,0.00
-urn:uidai:client:seculogix-innovations-private-limited:202606121537,Inactive This Week,N/A,0,0,0,0.00,0.00,82,134,122,12,91.04,8.96,0.00
-as4,Inactive This Week,N/A,0,0,0,0.00,0.00,84,130,95,35,73.08,26.92,0.00
-dhiway,Inactive This Week,N/A,0,0,0,0.00,0.00,86,128,93,35,72.66,27.34,0.00
-evolvecortex,Inactive This Week,N/A,0,0,0,0.00,0.00,87,126,78,48,61.90,38.10,0.00
-secureedge,Inactive This Week,N/A,0,0,0,0.00,0.00,91,117,28,89,23.93,76.07,0.00
-urn:uidai:client:finanalyz-technologies-private-limited:202606306133,Inactive This Week,N/A,0,0,0,0.00,0.00,93,106,12,94,11.32,88.68,0.00
-tartanhq,Inactive This Week,N/A,0,0,0,0.00,0.00,94,102,42,60,41.18,58.82,0.00
-any2paytpl,Inactive This Week,N/A,0,0,0,0.00,0.00,95,101,55,46,54.46,45.54,0.00
-signcare,Inactive This Week,N/A,0,0,0,0.00,0.00,96,100,73,27,73.00,27.00,0.00
-digigo,Inactive This Week,N/A,0,0,0,0.00,0.00,97,98,42,56,42.86,57.14,0.00
-ainxt,Inactive This Week,N/A,0,0,0,0.00,0.00,103,85,17,68,20.00,80.00,0.00
-finahub,Inactive This Week,N/A,0,0,0,0.00,0.00,104,85,56,29,65.88,34.12,0.00
-scoreme,Inactive This Week,N/A,0,0,0,0.00,0.00,105,84,43,41,51.19,48.81,0.00
-urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435,Inactive This Week,N/A,0,0,0,0.00,0.00,107,79,28,51,35.44,64.56,0.00
-urn:uidai:client:nagaland-police:202610092803,Inactive This Week,N/A,0,0,0,0.00,0.00,108,72,31,41,43.06,56.94,0.00
-diovse,Inactive This Week,N/A,0,0,0,0.00,0.00,109,69,53,16,76.81,23.19,0.00
-documint,Inactive This Week,N/A,0,0,0,0.00,0.00,110,68,65,3,95.59,4.41,0.00
-urn:uidai:client:3i-consulting-private-limited:202608031319,Inactive This Week,N/A,0,0,0,0.00,0.00,111,66,25,41,37.88,62.12,0.00
-idigicloud,Inactive This Week,N/A,0,0,0,0.00,0.00,114,61,31,30,50.82,49.18,0.00
-urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596,Inactive This Week,N/A,0,0,0,0.00,0.00,116,59,25,34,42.37,57.63,0.00
-kwikid,Inactive This Week,N/A,0,0,0,0.00,0.00,117,58,20,38,34.48,65.52,0.00
-aespl,Inactive This Week,N/A,0,0,0,0.00,0.00,119,57,12,45,21.05,78.95,0.00
-urn:uidai:client:msqube-technology-solutions-private-limited:202611061651,Inactive This Week,N/A,0,0,0,0.00,0.00,123,56,0,56,0.00,100.00,0.00
-urn:uidai:client:yars-enterprises-private-limited:202608051108,Inactive This Week,N/A,0,0,0,0.00,0.00,124,54,43,11,79.63,20.37,0.00
-1a2f,Inactive This Week,N/A,0,0,0,0.00,0.00,126,54,0,54,0.00,100.00,0.00
-OR67091845,Inactive This Week,N/A,0,0,0,0.00,0.00,128,53,0,53,0.00,100.00,0.00
-ddp,Inactive This Week,N/A,0,0,0,0.00,0.00,130,51,0,51,0.00,100.00,0.00
-urn:uidai:client:padmasree-hotels-private-limited:202610094326,Inactive This Week,N/A,0,0,0,0.00,0.00,132,49,4,45,8.16,91.84,0.00
-urn:uidai:client:accura-technolabs-private-limited:202609240826,Inactive This Week,N/A,0,0,0,0.00,0.00,134,46,19,27,41.30,58.70,0.00
-veriguard,Inactive This Week,N/A,0,0,0,0.00,0.00,135,44,33,11,75.00,25.00,0.00
-urn:uidai:client:atmik-bharat-industries-private-limited:202608127258,Inactive This Week,N/A,0,0,0,0.00,0.00,136,44,24,20,54.55,45.45,0.00
+pathikgp,Inactive This Week,N/A,0,0,0,0.00,0.00,52,322,234,88,72.67,27.33,0.00
+digitapai,Inactive This Week,N/A,0,0,0,0.00,0.00,54,290,201,89,69.31,30.69,0.00
+urn:uidai:client:shri-trimbakeshwar-devasthan-trust:202607072068,Inactive This Week,N/A,0,0,0,0.00,0.00,58,269,110,159,40.89,59.11,0.00
+urn:uidai:client:virendrabadrinath-buildcon-enterprises-private-limited:202605131058,Inactive This Week,N/A,0,0,0,0.00,0.00,61,214,132,82,61.68,38.32,0.00
+urn:uidai:client:kolkata-police:202608142816,Inactive This Week,N/A,0,0,0,0.00,0.00,65,196,76,120,38.78,61.22,0.00
+urn:uidai:client:directorate-of-land-records:202607304388,Inactive This Week,N/A,0,0,0,0.00,0.00,66,195,84,111,43.08,56.92,0.00
+"urn:uidai:client:special-branch,-bihar-police:202610163901",Inactive This Week,N/A,0,0,0,0.00,0.00,67,194,23,171,11.86,88.14,0.00
+baldortpl,Inactive This Week,N/A,0,0,0,0.00,0.00,69,191,98,93,51.31,48.69,0.00
+urn:uidai:client:caratred-technologies-llp:202606040096,Inactive This Week,N/A,0,0,0,0.00,0.00,70,190,143,47,75.26,24.74,0.00
+urn:uidai:client:crystal-screening-services-private-limited:202605184362,Inactive This Week,N/A,0,0,0,0.00,0.00,72,181,54,127,29.83,70.17,0.00
+pratiraksha,Inactive This Week,N/A,0,0,0,0.00,0.00,73,170,120,50,70.59,29.41,0.00
+urn:uidai:client:codetantra-tech-solutions-private-limited:202606124082,Inactive This Week,N/A,0,0,0,0.00,0.00,74,168,99,69,58.93,41.07,0.00
+pinelabs,Inactive This Week,N/A,0,0,0,0.00,0.00,76,161,61,100,37.89,62.11,0.00
+urn:uidai:client:qboid-iotech-private-limited:202606172076,Inactive This Week,N/A,0,0,0,0.00,0.00,77,159,106,53,66.67,33.33,0.00
+bureauid,Inactive This Week,N/A,0,0,0,0.00,0.00,78,157,22,135,14.01,85.99,0.00
+BankuIndialtd:05102026,Inactive This Week,N/A,0,0,0,0.00,0.00,84,141,9,132,6.38,93.62,0.00
+urn:uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,88,137,0,137,0.00,100.00,0.00
+urn:uidai:client:seculogix-innovations-private-limited:202606121537,Inactive This Week,N/A,0,0,0,0.00,0.00,93,134,122,12,91.04,8.96,0.00
+dhiway,Inactive This Week,N/A,0,0,0,0.00,0.00,94,128,93,35,72.66,27.34,0.00
+evolvecortex,Inactive This Week,N/A,0,0,0,0.00,0.00,95,126,78,48,61.90,38.10,0.00
+urn:uidai:client:sarthak-rana:202606021191,Inactive This Week,N/A,0,0,0,0.00,0.00,97,117,80,37,68.38,31.62,0.00
+fastkyc,Inactive This Week,N/A,0,0,0,0.00,0.00,98,112,43,69,38.39,61.61,0.00
+tartanhq,Inactive This Week,N/A,0,0,0,0.00,0.00,99,102,42,60,41.18,58.82,0.00
+any2paytpl,Inactive This Week,N/A,0,0,0,0.00,0.00,100,101,55,46,54.46,45.54,0.00
+digigo,Inactive This Week,N/A,0,0,0,0.00,0.00,102,98,42,56,42.86,57.14,0.00
+urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581,Inactive This Week,N/A,0,0,0,0.00,0.00,103,90,62,28,68.89,31.11,0.00
+oneStack,Inactive This Week,N/A,0,0,0,0.00,0.00,104,88,31,57,35.23,64.77,0.00
+urn:uidai:client:seed-data-systems:202606048001,Inactive This Week,N/A,0,0,0,0.00,0.00,105,87,51,36,58.62,41.38,0.00
+ainxt,Inactive This Week,N/A,0,0,0,0.00,0.00,106,85,17,68,20.00,80.00,0.00
+finahub,Inactive This Week,N/A,0,0,0,0.00,0.00,107,85,56,29,65.88,34.12,0.00
+scoreme,Inactive This Week,N/A,0,0,0,0.00,0.00,108,84,43,41,51.19,48.81,0.00
+urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435,Inactive This Week,N/A,0,0,0,0.00,0.00,110,79,28,51,35.44,64.56,0.00
+urn:uidai:client:nagaland-police:202610092803,Inactive This Week,N/A,0,0,0,0.00,0.00,113,72,31,41,43.06,56.94,0.00
+diovse,Inactive This Week,N/A,0,0,0,0.00,0.00,114,69,53,16,76.81,23.19,0.00
+documint,Inactive This Week,N/A,0,0,0,0.00,0.00,115,68,65,3,95.59,4.41,0.00
+urn:uidai:client:3i-consulting-private-limited:202608031319,Inactive This Week,N/A,0,0,0,0.00,0.00,117,66,25,41,37.88,62.12,0.00
+urn:uidai:client:commissioner-esd-meeseva-telangana:202609174748,Inactive This Week,N/A,0,0,0,0.00,0.00,118,63,11,52,17.46,82.54,0.00
+urn:uidai:client:alynn-technologies-private-limited:202610262068,Inactive This Week,N/A,0,0,0,0.00,0.00,119,63,19,44,30.16,69.84,0.00
+idigicloud,Inactive This Week,N/A,0,0,0,0.00,0.00,120,61,31,30,50.82,49.18,0.00
+kwikid,Inactive This Week,N/A,0,0,0,0.00,0.00,123,58,20,38,34.48,65.52,0.00
+bfhl,Inactive This Week,N/A,0,0,0,0.00,0.00,124,57,45,12,78.95,21.05,0.00
+aespl,Inactive This Week,N/A,0,0,0,0.00,0.00,125,57,12,45,21.05,78.95,0.00
+urn:uidai:client:msqube-technology-solutions-private-limited:202611061651,Inactive This Week,N/A,0,0,0,0.00,0.00,126,56,0,56,0.00,100.00,0.00
+urn:uidai:client:yars-enterprises-private-limited:202608051108,Inactive This Week,N/A,0,0,0,0.00,0.00,130,54,43,11,79.63,20.37,0.00
+OR67091845,Inactive This Week,N/A,0,0,0,0.00,0.00,131,53,0,53,0.00,100.00,0.00
+ddp,Inactive This Week,N/A,0,0,0,0.00,0.00,132,51,0,51,0.00,100.00,0.00
+urn:uidai:client:padmasree-hotels-private-limited:202610094326,Inactive This Week,N/A,0,0,0,0.00,0.00,133,49,4,45,8.16,91.84,0.00
+urn:uidai:client:accura-technolabs-private-limited:202609240826,Inactive This Week,N/A,0,0,0,0.00,0.00,136,46,19,27,41.30,58.70,0.00
 urn:uidai:client:mizoram-police:202610168520,Inactive This Week,N/A,0,0,0,0.00,0.00,137,44,19,25,43.18,56.82,0.00
-urn:uidai:client:earnest-data-analytics-private-limited:202609247533,Inactive This Week,N/A,0,0,0,0.00,0.00,138,44,35,9,79.55,20.45,0.00
+urn:uidai:client:atmik-bharat-industries-private-limited:202608127258,Inactive This Week,N/A,0,0,0,0.00,0.00,138,44,24,20,54.55,45.45,0.00
 urn:uidai:client:samtechnova-private-limited:202611030176,Inactive This Week,N/A,0,0,0,0.00,0.00,139,44,28,16,63.64,36.36,0.00
-urn:uidai:client:prabodh-technologies-llp:202610158333,Inactive This Week,N/A,0,0,0,0.00,0.00,141,41,21,20,51.22,48.78,0.00
-urn:uidai:client:ican-bpo-private-limited:202608272078,Inactive This Week,N/A,0,0,0,0.00,0.00,142,41,0,41,0.00,100.00,0.00
-urn:uidai:client:magic-bus-india-foundation:202610147311,Inactive This Week,N/A,0,0,0,0.00,0.00,143,40,24,16,60.00,40.00,0.00
-urn:uidai:client:rollnumber-technologies-private-limited:202606113283,Inactive This Week,N/A,0,0,0,0.00,0.00,144,40,0,40,0.00,100.00,0.00
-cgg,Inactive This Week,N/A,0,0,0,0.00,0.00,145,39,12,27,30.77,69.23,0.00
-urn:uidai:client:nxfin-technologies-private-limited:202608186786,Inactive This Week,N/A,0,0,0,0.00,0.00,146,37,26,11,70.27,29.73,0.00
-urn:uidai:client:access-computech-limited:202610269618,Inactive This Week,N/A,0,0,0,0.00,0.00,147,37,16,21,43.24,56.76,0.00
-vibex,Inactive This Week,N/A,0,0,0,0.00,0.00,148,36,6,30,16.67,83.33,0.00
-realtimebiometrics,Inactive This Week,N/A,0,0,0,0.00,0.00,149,36,16,20,44.44,55.56,0.00
-vexil,Inactive This Week,N/A,0,0,0,0.00,0.00,150,35,3,32,8.57,91.43,0.00
-urn:uidai:client:wml-it-solutions-private-limited:202609246367,Inactive This Week,N/A,0,0,0,0.00,0.00,151,33,15,18,45.45,54.55,0.00
-sedax,Inactive This Week,N/A,0,0,0,0.00,0.00,152,33,15,18,45.45,54.55,0.00
-urn:uidai:client:mahalaxmi-parivahan-private-limited:202608108563,Inactive This Week,N/A,0,0,0,0.00,0.00,153,32,9,23,28.13,71.88,0.00
-urn:uidai:client:naatchaal-(opc)-private-limited:202607289115,Inactive This Week,N/A,0,0,0,0.00,0.00,154,31,1,30,3.23,96.77,0.00
-urn:uidai:client:kiauth-digitech-private-limited:202608274002,Inactive This Week,N/A,0,0,0,0.00,0.00,155,31,14,17,45.16,54.84,0.00
-urn:uidai:client:u-turn:202605143353,Inactive This Week,N/A,0,0,0,0.00,0.00,156,30,4,26,13.33,86.67,0.00
-urn:uidai:client:sashastra-seema-bal:202606103721,Inactive This Week,N/A,0,0,0,0.00,0.00,157,30,26,4,86.67,13.33,0.00
-urn:uidai:client:internet-and-mobile-association-of-india:202608053256,Inactive This Week,N/A,0,0,0,0.00,0.00,158,27,21,6,77.78,22.22,0.00
-urn:uidai:client:rmso-services-private-limited:202605187324,Inactive This Week,N/A,0,0,0,0.00,0.00,159,27,0,27,0.00,100.00,0.00
-urn:uidai:client:miscot-systems-private-limited:202608031067,Inactive This Week,N/A,0,0,0,0.00,0.00,160,24,5,19,20.83,79.17,0.00
-urn:uidai:client:travdigi-(opc)-private-limited:202609039462,Inactive This Week,N/A,0,0,0,0.00,0.00,161,23,13,10,56.52,43.48,0.00
-ltfs,Inactive This Week,N/A,0,0,0,0.00,0.00,162,23,2,21,8.70,91.30,0.00
-urn:uidai:client:openquest-tech-private-limited:202611252972,Inactive This Week,N/A,0,0,0,0.00,0.00,164,22,14,8,63.64,36.36,0.00
-urn:uidai:client:mist-it-services-private-limited:202607236224,Inactive This Week,N/A,0,0,0,0.00,0.00,165,21,7,14,33.33,66.67,0.00
-maxhealthcare,Inactive This Week,N/A,0,0,0,0.00,0.00,166,19,11,8,57.89,42.11,0.00
-AF87538431,Inactive This Week,N/A,0,0,0,0.00,0.00,167,19,0,19,0.00,100.00,0.00
-AF73081876,Inactive This Week,N/A,0,0,0,0.00,0.00,168,19,0,19,0.00,100.00,0.00
-OR74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,169,18,0,18,0.00,100.00,0.00
-urn:uidai:client:zongovita-tech-private-limited:202605220440,Inactive This Week,N/A,0,0,0,0.00,0.00,170,17,0,17,0.00,100.00,0.00
-golucky,Inactive This Week,N/A,0,0,0,0.00,0.00,171,16,14,2,87.50,12.50,0.00
-urn:uidai:client:rurtech-for-arayans-llp:202611039670,Inactive This Week,N/A,0,0,0,0.00,0.00,172,16,12,4,75.00,25.00,0.00
-navadhan,Inactive This Week,N/A,0,0,0,0.00,0.00,173,16,0,16,0.00,100.00,0.00
-AF98028480,Inactive This Week,N/A,0,0,0,0.00,0.00,174,16,0,16,0.00,100.00,0.00
-urn:uidai:client:utkarsh-khare:202610265264,Inactive This Week,N/A,0,0,0,0.00,0.00,175,16,0,16,0.00,100.00,0.00
-202606041974,Inactive This Week,N/A,0,0,0,0.00,0.00,177,15,0,15,0.00,100.00,0.00
-public,Inactive This Week,N/A,0,0,0,0.00,0.00,178,15,0,15,0.00,100.00,0.00
-202609036112,Inactive This Week,N/A,0,0,0,0.00,0.00,179,15,0,15,0.00,100.00,0.00
-urn:uidai:client:uidai:202603304905,Inactive This Week,N/A,0,0,0,0.00,0.00,180,14,0,14,0.00,100.00,0.00
-AF30151403,Inactive This Week,N/A,0,0,0,0.00,0.00,181,14,0,14,0.00,100.00,0.00
-urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113,Inactive This Week,N/A,0,0,0,0.00,0.00,182,14,0,14,0.00,100.00,0.00
-AF74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,183,14,0,14,0.00,100.00,0.00
-202609177828,Inactive This Week,N/A,0,0,0,0.00,0.00,184,14,0,14,0.00,100.00,0.00
-urn:uidai:client:state-crime-records-bureau:202609141512,Inactive This Week,N/A,0,0,0,0.00,0.00,186,14,0,14,0.00,100.00,0.00
-AR74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,187,14,0,14,0.00,100.00,0.00
-DEMO-CLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,188,13,0,13,0.00,100.00,0.00
-AF88835766,Inactive This Week,N/A,0,0,0,0.00,0.00,189,13,0,13,0.00,100.00,0.00
-urn:uidai:client:fr8-india-private-limited:202609177281,Inactive This Week,N/A,0,0,0,0.00,0.00,190,12,8,4,66.67,33.33,0.00
-urn:uidai:client:flix-solutions-private-limited:202608140865,Inactive This Week,N/A,0,0,0,0.00,0.00,191,12,0,12,0.00,100.00,0.00
-urn:uidai:client:intellilabs-techno-solutions-private-limited:202610019646,Inactive This Week,N/A,0,0,0,0.00,0.00,192,12,0,12,0.00,100.00,0.00
-avigma,Inactive This Week,N/A,0,0,0,0.00,0.00,193,11,1,10,9.09,90.91,0.00
-urn:uidai:client:biometrik-systems-private-limited:202608124806,Inactive This Week,N/A,0,0,0,0.00,0.00,194,11,0,11,0.00,100.00,0.00
-AF27680312,Inactive This Week,N/A,0,0,0,0.00,0.00,195,11,0,11,0.00,100.00,0.00
-seculogix,Inactive This Week,N/A,0,0,0,0.00,0.00,196,11,0,11,0.00,100.00,0.00
-urn:uidai:client:neeyamo-enterprise-solutions-private-limited:202608036512,Inactive This Week,N/A,0,0,0,0.00,0.00,197,10,2,8,20.00,80.00,0.00
-makspay,Inactive This Week,N/A,0,0,0,0.00,0.00,199,10,6,4,60.00,40.00,0.00
+veriguard,Inactive This Week,N/A,0,0,0,0.00,0.00,140,44,33,11,75.00,25.00,0.00
+urn:uidai:client:earnest-data-analytics-private-limited:202609247533,Inactive This Week,N/A,0,0,0,0.00,0.00,141,44,35,9,79.55,20.45,0.00
+urn:uidai:client:bansal-hotels-and-resorts-private-limited:202608122685,Inactive This Week,N/A,0,0,0,0.00,0.00,142,43,24,19,55.81,44.19,0.00
+urn:uidai:client:ican-bpo-private-limited:202608272078,Inactive This Week,N/A,0,0,0,0.00,0.00,143,41,0,41,0.00,100.00,0.00
+urn:uidai:client:prabodh-technologies-llp:202610158333,Inactive This Week,N/A,0,0,0,0.00,0.00,144,41,21,20,51.22,48.78,0.00
+urn:uidai:client:rollnumber-technologies-private-limited:202606113283,Inactive This Week,N/A,0,0,0,0.00,0.00,145,40,0,40,0.00,100.00,0.00
+urn:uidai:client:magic-bus-india-foundation:202610147311,Inactive This Week,N/A,0,0,0,0.00,0.00,146,40,24,16,60.00,40.00,0.00
+cgg,Inactive This Week,N/A,0,0,0,0.00,0.00,147,39,12,27,30.77,69.23,0.00
+urn:uidai:client:nxfin-technologies-private-limited:202608186786,Inactive This Week,N/A,0,0,0,0.00,0.00,148,37,26,11,70.27,29.73,0.00
+vibex,Inactive This Week,N/A,0,0,0,0.00,0.00,149,36,6,30,16.67,83.33,0.00
+realtimebiometrics,Inactive This Week,N/A,0,0,0,0.00,0.00,150,36,16,20,44.44,55.56,0.00
+vexil,Inactive This Week,N/A,0,0,0,0.00,0.00,151,35,3,32,8.57,91.43,0.00
+urn:uidai:client:wml-it-solutions-private-limited:202609246367,Inactive This Week,N/A,0,0,0,0.00,0.00,152,33,15,18,45.45,54.55,0.00
+sedax,Inactive This Week,N/A,0,0,0,0.00,0.00,153,33,15,18,45.45,54.55,0.00
+urn:uidai:client:mahalaxmi-parivahan-private-limited:202608108563,Inactive This Week,N/A,0,0,0,0.00,0.00,154,32,9,23,28.13,71.88,0.00
+urn:uidai:client:naatchaal-(opc)-private-limited:202607289115,Inactive This Week,N/A,0,0,0,0.00,0.00,155,31,1,30,3.23,96.77,0.00
+urn:uidai:client:kiauth-digitech-private-limited:202608274002,Inactive This Week,N/A,0,0,0,0.00,0.00,156,31,14,17,45.16,54.84,0.00
+urn:uidai:client:u-turn:202605143353,Inactive This Week,N/A,0,0,0,0.00,0.00,157,30,4,26,13.33,86.67,0.00
+urn:uidai:client:sashastra-seema-bal:202606103721,Inactive This Week,N/A,0,0,0,0.00,0.00,160,30,26,4,86.67,13.33,0.00
+urn:uidai:client:rmso-services-private-limited:202605187324,Inactive This Week,N/A,0,0,0,0.00,0.00,161,27,0,27,0.00,100.00,0.00
+urn:uidai:client:internet-and-mobile-association-of-india:202608053256,Inactive This Week,N/A,0,0,0,0.00,0.00,162,27,21,6,77.78,22.22,0.00
+urn:uidai:client:miscot-systems-private-limited:202608031067,Inactive This Week,N/A,0,0,0,0.00,0.00,163,24,5,19,20.83,79.17,0.00
+ltfs,Inactive This Week,N/A,0,0,0,0.00,0.00,165,23,2,21,8.70,91.30,0.00
+urn:uidai:client:travdigi-(opc)-private-limited:202609039462,Inactive This Week,N/A,0,0,0,0.00,0.00,166,23,13,10,56.52,43.48,0.00
+urn:uidai:client:mist-it-services-private-limited:202607236224,Inactive This Week,N/A,0,0,0,0.00,0.00,167,21,7,14,33.33,66.67,0.00
+AF87538431,Inactive This Week,N/A,0,0,0,0.00,0.00,168,19,0,19,0.00,100.00,0.00
+AF73081876,Inactive This Week,N/A,0,0,0,0.00,0.00,169,19,0,19,0.00,100.00,0.00
+maxhealthcare,Inactive This Week,N/A,0,0,0,0.00,0.00,170,19,11,8,57.89,42.11,0.00
+OR74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,171,18,0,18,0.00,100.00,0.00
+urn:uidai:client:zongovita-tech-private-limited:202605220440,Inactive This Week,N/A,0,0,0,0.00,0.00,173,17,0,17,0.00,100.00,0.00
+urn:uidai:client:utkarsh-khare:202610265264,Inactive This Week,N/A,0,0,0,0.00,0.00,174,16,0,16,0.00,100.00,0.00
+navadhan,Inactive This Week,N/A,0,0,0,0.00,0.00,175,16,0,16,0.00,100.00,0.00
+AF98028480,Inactive This Week,N/A,0,0,0,0.00,0.00,176,16,0,16,0.00,100.00,0.00
+golucky,Inactive This Week,N/A,0,0,0,0.00,0.00,177,16,14,2,87.50,12.50,0.00
+202606041974,Inactive This Week,N/A,0,0,0,0.00,0.00,178,15,0,15,0.00,100.00,0.00
+urn:uidai:client:bharat-sanyasi-board:202612109555,Inactive This Week,N/A,0,0,0,0.00,0.00,179,15,3,12,20.00,80.00,0.00
+202609036112,Inactive This Week,N/A,0,0,0,0.00,0.00,180,15,0,15,0.00,100.00,0.00
+public,Inactive This Week,N/A,0,0,0,0.00,0.00,181,15,0,15,0.00,100.00,0.00
+AR74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,182,14,0,14,0.00,100.00,0.00
+urn:uidai:client:adecco-india-private-limited:202612095298,Inactive This Week,N/A,0,0,0,0.00,0.00,183,14,0,14,0.00,100.00,0.00
+AF74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,184,14,0,14,0.00,100.00,0.00
+urn:uidai:client:state-crime-records-bureau:202609141512,Inactive This Week,N/A,0,0,0,0.00,0.00,185,14,0,14,0.00,100.00,0.00
+202609177828,Inactive This Week,N/A,0,0,0,0.00,0.00,186,14,0,14,0.00,100.00,0.00
+AF30151403,Inactive This Week,N/A,0,0,0,0.00,0.00,187,14,0,14,0.00,100.00,0.00
+urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113,Inactive This Week,N/A,0,0,0,0.00,0.00,188,14,0,14,0.00,100.00,0.00
+urn:uidai:client:uidai:202603304905,Inactive This Week,N/A,0,0,0,0.00,0.00,189,14,0,14,0.00,100.00,0.00
+DEMO-CLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,190,13,0,13,0.00,100.00,0.00
+AF88835766,Inactive This Week,N/A,0,0,0,0.00,0.00,191,13,0,13,0.00,100.00,0.00
+urn:uidai:client:flix-solutions-private-limited:202608140865,Inactive This Week,N/A,0,0,0,0.00,0.00,192,12,0,12,0.00,100.00,0.00
+urn:uidai:client:intellilabs-techno-solutions-private-limited:202610019646,Inactive This Week,N/A,0,0,0,0.00,0.00,193,12,0,12,0.00,100.00,0.00
+urn:uidai:client:fr8-india-private-limited:202609177281,Inactive This Week,N/A,0,0,0,0.00,0.00,195,12,8,4,66.67,33.33,0.00
+AF27680312,Inactive This Week,N/A,0,0,0,0.00,0.00,196,11,0,11,0.00,100.00,0.00
+urn:uidai:client:biometrik-systems-private-limited:202608124806,Inactive This Week,N/A,0,0,0,0.00,0.00,197,11,0,11,0.00,100.00,0.00
+seculogix,Inactive This Week,N/A,0,0,0,0.00,0.00,198,11,0,11,0.00,100.00,0.00
+avigma,Inactive This Week,N/A,0,0,0,0.00,0.00,199,11,1,10,9.09,90.91,0.00
 urn:uidai:client:swastik-enterprises:202610153599,Inactive This Week,N/A,0,0,0,0.00,0.00,200,10,0,10,0.00,100.00,0.00
 719436497430,Inactive This Week,N/A,0,0,0,0.00,0.00,201,10,0,10,0.00,100.00,0.00
-securex,Inactive This Week,N/A,0,0,0,0.00,0.00,202,9,0,9,0.00,100.00,0.00
-mccia,Inactive This Week,N/A,0,0,0,0.00,0.00,203,9,0,9,0.00,100.00,0.00
-202608105382,Inactive This Week,N/A,0,0,0,0.00,0.00,204,9,0,9,0.00,100.00,0.00
-urn:uidai:client:lilac-professional-services-(opc)-private-limited:202609172802,Inactive This Week,N/A,0,0,0,0.00,0.00,205,9,0,9,0.00,100.00,0.00
-202611177252,Inactive This Week,N/A,0,0,0,0.00,0.00,206,9,0,9,0.00,100.00,0.00
-2610163901,Inactive This Week,N/A,0,0,0,0.00,0.00,207,9,0,9,0.00,100.00,0.00
-urn:uidai:client:eventshook-private-limited:202608108045,Inactive This Week,N/A,0,0,0,0.00,0.00,208,8,2,6,25.00,75.00,0.00
-268894069799,Inactive This Week,N/A,0,0,0,0.00,0.00,210,8,0,8,0.00,100.00,0.00
-OR37482910,Inactive This Week,N/A,0,0,0,0.00,0.00,212,7,0,7,0.00,100.00,0.00
-202607131364,Inactive This Week,N/A,0,0,0,0.00,0.00,213,7,0,7,0.00,100.00,0.00
-202606306133,Inactive This Week,N/A,0,0,0,0.00,0.00,214,7,0,7,0.00,100.00,0.00
-MSQUBE_DEMO_CLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,215,7,0,7,0.00,100.00,0.00
-OR41267593,Inactive This Week,N/A,0,0,0,0.00,0.00,216,7,0,7,0.00,100.00,0.00
+urn:uidai:client:neeyamo-enterprise-solutions-private-limited:202608036512,Inactive This Week,N/A,0,0,0,0.00,0.00,203,10,2,8,20.00,80.00,0.00
+makspay,Inactive This Week,N/A,0,0,0,0.00,0.00,204,10,6,4,60.00,40.00,0.00
+202608105382,Inactive This Week,N/A,0,0,0,0.00,0.00,205,9,0,9,0.00,100.00,0.00
+2610163901,Inactive This Week,N/A,0,0,0,0.00,0.00,206,9,0,9,0.00,100.00,0.00
+202611177252,Inactive This Week,N/A,0,0,0,0.00,0.00,207,9,0,9,0.00,100.00,0.00
+urn:uidai:client:lilac-professional-services-(opc)-private-limited:202609172802,Inactive This Week,N/A,0,0,0,0.00,0.00,208,9,0,9,0.00,100.00,0.00
+mccia,Inactive This Week,N/A,0,0,0,0.00,0.00,209,9,0,9,0.00,100.00,0.00
+securex,Inactive This Week,N/A,0,0,0,0.00,0.00,210,9,0,9,0.00,100.00,0.00
+268894069799,Inactive This Week,N/A,0,0,0,0.00,0.00,211,8,0,8,0.00,100.00,0.00
+coreshield-technologies-private-limited:202607226544,Inactive This Week,N/A,0,0,0,0.00,0.00,212,8,0,8,0.00,100.00,0.00
+urn:uidai:client:eventshook-private-limited:202608108045,Inactive This Week,N/A,0,0,0,0.00,0.00,213,8,2,6,25.00,75.00,0.00
+OR41267593,Inactive This Week,N/A,0,0,0,0.00,0.00,215,7,0,7,0.00,100.00,0.00
+OR37482910,Inactive This Week,N/A,0,0,0,0.00,0.00,216,7,0,7,0.00,100.00,0.00
 POC-AC-VALUE,Inactive This Week,N/A,0,0,0,0.00,0.00,217,7,0,7,0.00,100.00,0.00
-urn:uidai:client:nativegems-private-limited:202611043910,Inactive This Week,N/A,0,0,0,0.00,0.00,218,7,0,7,0.00,100.00,0.00
-urn:uidai:client:surety-telco-private-limited:202606224542,Inactive This Week,N/A,0,0,0,0.00,0.00,219,6,2,4,33.33,66.67,0.00
-urn:uidai:client:maxworth-electronic-systems-private-limited:202608256362,Inactive This Week,N/A,0,0,0,0.00,0.00,220,6,3,3,50.00,50.00,0.00
-urn:uidai:client:perfect-finsec-private-limited:202610166102,Inactive This Week,N/A,0,0,0,0.00,0.00,221,6,2,4,33.33,66.67,0.00
+MSQUBE_DEMO_CLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,218,7,0,7,0.00,100.00,0.00
+urn:uidai:client:nativegems-private-limited:202611043910,Inactive This Week,N/A,0,0,0,0.00,0.00,219,7,0,7,0.00,100.00,0.00
+202607131364,Inactive This Week,N/A,0,0,0,0.00,0.00,220,7,0,7,0.00,100.00,0.00
+202606306133,Inactive This Week,N/A,0,0,0,0.00,0.00,221,7,0,7,0.00,100.00,0.00
 karza,Inactive This Week,N/A,0,0,0,0.00,0.00,222,6,0,6,0.00,100.00,0.00
-Hyperverge,Inactive This Week,N/A,0,0,0,0.00,0.00,224,6,0,6,0.00,100.00,0.00
-commissioner-esd-meeseva-telangana:202609174748,Inactive This Week,N/A,0,0,0,0.00,0.00,225,5,0,5,0.00,100.00,0.00
-uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,226,5,0,5,0.00,100.00,0.00
-393862529910,Inactive This Week,N/A,0,0,0,0.00,0.00,227,5,0,5,0.00,100.00,0.00
-hi,Inactive This Week,N/A,0,0,0,0.00,0.00,228,5,0,5,0.00,100.00,0.00
-CONFIGURE_ENTITY_CODE,Inactive This Week,N/A,0,0,0,0.00,0.00,229,5,0,5,0.00,100.00,0.00
-TESTCLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,231,5,0,5,0.00,100.00,0.00
-dexit_AC,Inactive This Week,N/A,0,0,0,0.00,0.00,232,4,0,4,0.00,100.00,0.00
-000urn:uidai:client:assam-police:202606026852,Inactive This Week,N/A,0,0,0,0.00,0.00,233,4,0,4,0.00,100.00,0.00
-YOUR_OVSE_CLIENT_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,234,4,0,4,0.00,100.00,0.00
-veetechnologies,Inactive This Week,N/A,0,0,0,0.00,0.00,235,4,0,4,0.00,100.00,0.00
-urn:uidai:client:mock-dev:000000000000,Inactive This Week,N/A,0,0,0,0.00,0.00,236,4,0,4,0.00,100.00,0.00
-hindon-mercantile-limited:202608105382,Inactive This Week,N/A,0,0,0,0.00,0.00,237,4,0,4,0.00,100.00,0.00
-MOCK-OVSE-001,Inactive This Week,N/A,0,0,0,0.00,0.00,239,4,0,4,0.00,100.00,0.00
-dexit_ac,Inactive This Week,N/A,0,0,0,0.00,0.00,240,3,0,3,0.00,100.00,0.00
-your_client_id,Inactive This Week,N/A,0,0,0,0.00,0.00,241,3,0,3,0.00,100.00,0.00
-urn:uidai:client:assam-police:202606,Inactive This Week,N/A,0,0,0,0.00,0.00,242,3,0,3,0.00,100.00,0.00
-demo-client-id,Inactive This Week,N/A,0,0,0,0.00,0.00,243,3,0,3,0.00,100.00,0.00
-AF61962134,Inactive This Week,N/A,0,0,0,0.00,0.00,244,3,0,3,0.00,100.00,0.00
-AF49129919,Inactive This Week,N/A,0,0,0,0.00,0.00,245,3,0,3,0.00,100.00,0.00
-202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,246,3,0,3,0.00,100.00,0.00
-AF85418916,Inactive This Week,N/A,0,0,0,0.00,0.00,247,3,0,3,0.00,100.00,0.00
-urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846,Inactive This Week,N/A,0,0,0,0.00,0.00,248,3,0,3,0.00,100.00,0.00
-OVSE_CLIENT_ID_PLACEHOLDER,Inactive This Week,N/A,0,0,0,0.00,0.00,249,3,0,3,0.00,100.00,0.00
-urn:uidai:client:yuvaan-infotech:202608148688,Inactive This Week,N/A,0,0,0,0.00,0.00,250,3,0,3,0.00,100.00,0.00
-dummy_ac,Inactive This Week,N/A,0,0,0,0.00,0.00,251,2,0,2,0.00,100.00,0.00
-xxx,Inactive This Week,N/A,0,0,0,0.00,0.00,252,2,0,2,0.00,100.00,0.00
-AF34073304,Inactive This Week,N/A,0,0,0,0.00,0.00,253,2,0,2,0.00,100.00,0.00
-demo,Inactive This Week,N/A,0,0,0,0.00,0.00,254,2,0,2,0.00,100.00,0.00
-dev-ac,Inactive This Week,N/A,0,0,0,0.00,0.00,255,2,0,2,0.00,100.00,0.00
-null,Inactive This Week,N/A,0,0,0,0.00,0.00,256,2,0,2,0.00,100.00,0.00
-OR11274063,Inactive This Week,N/A,0,0,0,0.00,0.00,257,2,0,2,0.00,100.00,0.00
-finanalyz-technologies-private-limited:202606306133,Inactive This Week,N/A,0,0,0,0.00,0.00,258,2,0,2,0.00,100.00,0.00
-UNREGISTEREDTEST,Inactive This Week,N/A,0,0,0,0.00,0.00,259,2,0,2,0.00,100.00,0.00
-559930556683,Inactive This Week,N/A,0,0,0,0.00,0.00,260,2,0,2,0.00,100.00,0.00
-<your ac>,Inactive This Week,N/A,0,0,0,0.00,0.00,261,2,0,2,0.00,100.00,0.00
-urn:uidai:client:appexigo-technologies-private-limited:202606106113,Inactive This Week,N/A,0,0,0,0.00,0.00,262,2,0,2,0.00,100.00,0.00
-123456789,Inactive This Week,N/A,0,0,0,0.00,0.00,263,2,0,2,0.00,100.00,0.00
-vvv,Inactive This Week,N/A,0,0,0,0.00,0.00,265,2,0,2,0.00,100.00,0.00
-202608031067,Inactive This Week,N/A,0,0,0,0.00,0.00,266,2,0,2,0.00,100.00,0.00
-TOPA,Inactive This Week,N/A,0,0,0,0.00,0.00,267,2,0,2,0.00,100.00,0.00
-POC-AC-V1,Inactive This Week,N/A,0,0,0,0.00,0.00,268,2,0,2,0.00,100.00,0.00
-x509_san_dns:pehchaanstage.uidai.gov.in,Inactive This Week,N/A,0,0,0,0.00,0.00,269,2,0,2,0.00,100.00,0.00
-idfy,Inactive This Week,N/A,0,0,0,0.00,0.00,270,1,0,1,0.00,100.00,0.00
-test_client,Inactive This Week,N/A,0,0,0,0.00,0.00,271,1,0,1,0.00,100.00,0.00
-202606036260,Inactive This Week,N/A,0,0,0,0.00,0.00,272,1,0,1,0.00,100.00,0.00
-urn:uidai:client:life-insurance-corporation-of-india,Inactive This Week,N/A,0,0,0,0.00,0.00,273,1,0,1,0.00,100.00,0.00
-dhiway            # UIDAI-issued client ID,Inactive This Week,N/A,0,0,0,0.00,0.00,274,1,0,1,0.00,100.00,0.00
-OR61962134,Inactive This Week,N/A,0,0,0,0.00,0.00,275,1,0,1,0.00,100.00,0.00
-POC1,Inactive This Week,N/A,0,0,0,0.00,0.00,276,1,0,1,0.00,100.00,0.00
-biometrik-systems-private-limited:202608124806,Inactive This Week,N/A,0,0,0,0.00,0.00,277,1,0,1,0.00,100.00,0.00
-123,Inactive This Week,N/A,0,0,0,0.00,0.00,278,1,0,1,0.00,100.00,0.00
-perfios_karza,Inactive This Week,N/A,0,0,0,0.00,0.00,279,1,0,1,0.00,100.00,0.00
-202609174748,Inactive This Week,N/A,0,0,0,0.00,0.00,280,1,0,1,0.00,100.00,0.00
-OR85418916,Inactive This Week,N/A,0,0,0,0.00,0.00,281,1,0,1,0.00,100.00,0.00
-urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE,Inactive This Week,N/A,0,0,0,0.00,0.00,282,1,0,1,0.00,100.00,0.00
-POC-AC-V5,Inactive This Week,N/A,0,0,0,0.00,0.00,283,1,0,1,0.00,100.00,0.00
-202609176227,Inactive This Week,N/A,0,0,0,0.00,0.00,284,1,0,1,0.00,100.00,0.00
-AF34083698,Inactive This Week,N/A,0,0,0,0.00,0.00,285,1,0,1,0.00,100.00,0.00
-urn::client::igrmaharashtra.gov.in::202609036112,Inactive This Week,N/A,0,0,0,0.00,0.00,286,1,0,1,0.00,100.00,0.00
-urn::client::igrmaharashtra.gov.in::6112,Inactive This Week,N/A,0,0,0,0.00,0.00,287,1,0,1,0.00,100.00,0.00
-TESTAC,Inactive This Week,N/A,0,0,0,0.00,0.00,288,1,0,1,0.00,100.00,0.00
-urn:uidai:client:local:ovse-qr-portal,Inactive This Week,N/A,0,0,0,0.00,0.00,289,1,0,1,0.00,100.00,0.00
-SIMULATOR,Inactive This Week,N/A,0,0,0,0.00,0.00,290,1,0,1,0.00,100.00,0.00
-202611061651,Inactive This Week,N/A,0,0,0,0.00,0.00,291,1,0,1,0.00,100.00,0.00
-205824121652,Inactive This Week,N/A,0,0,0,0.00,0.00,292,1,0,1,0.00,100.00,0.00
-AF53818386,Inactive This Week,N/A,0,0,0,0.00,0.00,294,1,0,1,0.00,100.00,0.00
-inverix-innovations-private-limited:202607131364,Inactive This Week,N/A,0,0,0,0.00,0.00,295,1,0,1,0.00,100.00,0.00
-74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,296,1,0,1,0.00,100.00,0.00
-REPLACE_WITH_YOUR_OVSE_CLIENT_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,297,1,0,1,0.00,100.00,0.00
-OvseConfig.OVSE_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,298,1,0,1,0.00,100.00,0.00
-0000,Inactive This Week,N/A,0,0,0,0.00,0.00,299,1,0,1,0.00,100.00,0.00
+urn:uidai:client:perfect-finsec-private-limited:202610166102,Inactive This Week,N/A,0,0,0,0.00,0.00,223,6,2,4,33.33,66.67,0.00
+urn:uidai:client:surety-telco-private-limited:202606224542,Inactive This Week,N/A,0,0,0,0.00,0.00,224,6,2,4,33.33,66.67,0.00
+urn:uidai:client:maxworth-electronic-systems-private-limited:202608256362,Inactive This Week,N/A,0,0,0,0.00,0.00,226,6,3,3,50.00,50.00,0.00
+Hyperverge,Inactive This Week,N/A,0,0,0,0.00,0.00,227,6,0,6,0.00,100.00,0.00
+393862529910,Inactive This Week,N/A,0,0,0,0.00,0.00,228,5,0,5,0.00,100.00,0.00
+TESTCLIENT,Inactive This Week,N/A,0,0,0,0.00,0.00,230,5,0,5,0.00,100.00,0.00
+commissioner-esd-meeseva-telangana:202609174748,Inactive This Week,N/A,0,0,0,0.00,0.00,231,5,0,5,0.00,100.00,0.00
+hi,Inactive This Week,N/A,0,0,0,0.00,0.00,232,5,0,5,0.00,100.00,0.00
+uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,233,5,0,5,0.00,100.00,0.00
+dexit_AC,Inactive This Week,N/A,0,0,0,0.00,0.00,234,4,0,4,0.00,100.00,0.00
+000urn:uidai:client:assam-police:202606026852,Inactive This Week,N/A,0,0,0,0.00,0.00,235,4,0,4,0.00,100.00,0.00
+hindon-mercantile-limited:202608105382,Inactive This Week,N/A,0,0,0,0.00,0.00,236,4,0,4,0.00,100.00,0.00
+urn:uidai:client:mock-dev:000000000000,Inactive This Week,N/A,0,0,0,0.00,0.00,237,4,0,4,0.00,100.00,0.00
+MOCK-OVSE-001,Inactive This Week,N/A,0,0,0,0.00,0.00,238,4,0,4,0.00,100.00,0.00
+YOUR_OVSE_CLIENT_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,239,4,0,4,0.00,100.00,0.00
+veetechnologies,Inactive This Week,N/A,0,0,0,0.00,0.00,240,4,0,4,0.00,100.00,0.00
+urn:uidai:client:syncro1-private-limited:202611175462,Inactive This Week,N/A,0,0,0,0.00,0.00,241,4,0,4,0.00,100.00,0.00
+dexit_ac,Inactive This Week,N/A,0,0,0,0.00,0.00,242,3,0,3,0.00,100.00,0.00
+your_client_id,Inactive This Week,N/A,0,0,0,0.00,0.00,243,3,0,3,0.00,100.00,0.00
+urn:uidai:client:assam-police:202606,Inactive This Week,N/A,0,0,0,0.00,0.00,244,3,0,3,0.00,100.00,0.00
+OVSE_CLIENT_ID_PLACEHOLDER,Inactive This Week,N/A,0,0,0,0.00,0.00,245,3,0,3,0.00,100.00,0.00
+AF61962134,Inactive This Week,N/A,0,0,0,0.00,0.00,246,3,0,3,0.00,100.00,0.00
+202607233586,Inactive This Week,N/A,0,0,0,0.00,0.00,247,3,0,3,0.00,100.00,0.00
+AF85418916,Inactive This Week,N/A,0,0,0,0.00,0.00,248,3,0,3,0.00,100.00,0.00
+urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846,Inactive This Week,N/A,0,0,0,0.00,0.00,249,3,0,3,0.00,100.00,0.00
+demo-client-id,Inactive This Week,N/A,0,0,0,0.00,0.00,250,3,0,3,0.00,100.00,0.00
+AF49129919,Inactive This Week,N/A,0,0,0,0.00,0.00,251,3,0,3,0.00,100.00,0.00
+urn:uidai:client:yuvaan-infotech:202608148688,Inactive This Week,N/A,0,0,0,0.00,0.00,252,3,0,3,0.00,100.00,0.00
+dummy_ac,Inactive This Week,N/A,0,0,0,0.00,0.00,253,2,0,2,0.00,100.00,0.00
+vvv,Inactive This Week,N/A,0,0,0,0.00,0.00,254,2,0,2,0.00,100.00,0.00
+xxx,Inactive This Week,N/A,0,0,0,0.00,0.00,255,2,0,2,0.00,100.00,0.00
+AF34073304,Inactive This Week,N/A,0,0,0,0.00,0.00,256,2,0,2,0.00,100.00,0.00
+demo,Inactive This Week,N/A,0,0,0,0.00,0.00,257,2,0,2,0.00,100.00,0.00
+dev-ac,Inactive This Week,N/A,0,0,0,0.00,0.00,258,2,0,2,0.00,100.00,0.00
+202608031067,Inactive This Week,N/A,0,0,0,0.00,0.00,259,2,0,2,0.00,100.00,0.00
+TOPA,Inactive This Week,N/A,0,0,0,0.00,0.00,260,2,0,2,0.00,100.00,0.00
+null,Inactive This Week,N/A,0,0,0,0.00,0.00,261,2,0,2,0.00,100.00,0.00
+OR11274063,Inactive This Week,N/A,0,0,0,0.00,0.00,262,2,0,2,0.00,100.00,0.00
+finanalyz-technologies-private-limited:202606306133,Inactive This Week,N/A,0,0,0,0.00,0.00,263,2,0,2,0.00,100.00,0.00
+UNREGISTEREDTEST,Inactive This Week,N/A,0,0,0,0.00,0.00,264,2,0,2,0.00,100.00,0.00
+559930556683,Inactive This Week,N/A,0,0,0,0.00,0.00,265,2,0,2,0.00,100.00,0.00
+<your ac>,Inactive This Week,N/A,0,0,0,0.00,0.00,266,2,0,2,0.00,100.00,0.00
+urn:uidai:client:appexigo-technologies-private-limited:202606106113,Inactive This Week,N/A,0,0,0,0.00,0.00,267,2,0,2,0.00,100.00,0.00
+123456789,Inactive This Week,N/A,0,0,0,0.00,0.00,268,2,0,2,0.00,100.00,0.00
+OR43496460,Inactive This Week,N/A,0,0,0,0.00,0.00,269,2,0,2,0.00,100.00,0.00
+POC-AC-V1,Inactive This Week,N/A,0,0,0,0.00,0.00,273,2,0,2,0.00,100.00,0.00
+x509_san_dns:pehchaanstage.uidai.gov.in,Inactive This Week,N/A,0,0,0,0.00,0.00,274,2,0,2,0.00,100.00,0.00
+idfy,Inactive This Week,N/A,0,0,0,0.00,0.00,275,1,0,1,0.00,100.00,0.00
+test_client,Inactive This Week,N/A,0,0,0,0.00,0.00,276,1,0,1,0.00,100.00,0.00
+202606036260,Inactive This Week,N/A,0,0,0,0.00,0.00,277,1,0,1,0.00,100.00,0.00
+urn:uidai:client:life-insurance-corporation-of-india,Inactive This Week,N/A,0,0,0,0.00,0.00,278,1,0,1,0.00,100.00,0.00
+AF53818386,Inactive This Week,N/A,0,0,0,0.00,0.00,279,1,0,1,0.00,100.00,0.00
+dhiway            # UIDAI-issued client ID,Inactive This Week,N/A,0,0,0,0.00,0.00,280,1,0,1,0.00,100.00,0.00
+inverix-innovations-private-limited:202607131364,Inactive This Week,N/A,0,0,0,0.00,0.00,281,1,0,1,0.00,100.00,0.00
+74531879,Inactive This Week,N/A,0,0,0,0.00,0.00,282,1,0,1,0.00,100.00,0.00
+OR61962134,Inactive This Week,N/A,0,0,0,0.00,0.00,283,1,0,1,0.00,100.00,0.00
+POC1,Inactive This Week,N/A,0,0,0,0.00,0.00,284,1,0,1,0.00,100.00,0.00
+biometrik-systems-private-limited:202608124806,Inactive This Week,N/A,0,0,0,0.00,0.00,285,1,0,1,0.00,100.00,0.00
+REPLACE_WITH_YOUR_OVSE_CLIENT_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,286,1,0,1,0.00,100.00,0.00
+123,Inactive This Week,N/A,0,0,0,0.00,0.00,287,1,0,1,0.00,100.00,0.00
+OvseConfig.OVSE_ID,Inactive This Week,N/A,0,0,0,0.00,0.00,288,1,0,1,0.00,100.00,0.00
+perfios_karza,Inactive This Week,N/A,0,0,0,0.00,0.00,289,1,0,1,0.00,100.00,0.00
+0000,Inactive This Week,N/A,0,0,0,0.00,0.00,290,1,0,1,0.00,100.00,0.00
+202609174748,Inactive This Week,N/A,0,0,0,0.00,0.00,291,1,0,1,0.00,100.00,0.00
+OR85418916,Inactive This Week,N/A,0,0,0,0.00,0.00,292,1,0,1,0.00,100.00,0.00
+urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE,Inactive This Week,N/A,0,0,0,0.00,0.00,293,1,0,1,0.00,100.00,0.00
+POC-AC-V5,Inactive This Week,N/A,0,0,0,0.00,0.00,294,1,0,1,0.00,100.00,0.00
+202609176227,Inactive This Week,N/A,0,0,0,0.00,0.00,295,1,0,1,0.00,100.00,0.00
+AF34083698,Inactive This Week,N/A,0,0,0,0.00,0.00,296,1,0,1,0.00,100.00,0.00
+urn::client::igrmaharashtra.gov.in::202609036112,Inactive This Week,N/A,0,0,0,0.00,0.00,297,1,0,1,0.00,100.00,0.00
+urn::client::igrmaharashtra.gov.in::6112,Inactive This Week,N/A,0,0,0,0.00,0.00,298,1,0,1,0.00,100.00,0.00
+TESTAC,Inactive This Week,N/A,0,0,0,0.00,0.00,299,1,0,1,0.00,100.00,0.00
+urn:uidai:client:local:ovse-qr-portal,Inactive This Week,N/A,0,0,0,0.00,0.00,300,1,0,1,0.00,100.00,0.00
+SIMULATOR,Inactive This Week,N/A,0,0,0,0.00,0.00,301,1,0,1,0.00,100.00,0.00
+202611061651,Inactive This Week,N/A,0,0,0,0.00,0.00,302,1,0,1,0.00,100.00,0.00
+205824121652,Inactive This Week,N/A,0,0,0,0.00,0.00,303,1,0,1,0.00,100.00,0.00
+Ο R 0 5 9 8 5 5 9 1,Inactive This Week,N/A,0,0,0,0.00,0.00,304,1,0,1,0.00,100.00,0.00
+ΟR0598559,Inactive This Week,N/A,0,0,0,0.00,0.00,305,1,0,1,0.00,100.00,0.00
