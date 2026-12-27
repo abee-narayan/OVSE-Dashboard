@@ -1,25 +1,25 @@
 OVSE DATA SHARING CHANNELS - EXECUTIVE ANALYSIS REPORT
-Generated At,"17/12/2026, 5:31:01 pm"
+Generated At,"27/12/2026, 8:08:58 am"
 ,,,,,,
 Channel Code,Channel Description,Weekly Volume,Weekly Share %,Overall Lifetime Volume,Overall Lifetime Share %,Adoption Delta (%)
-APP_INTENT,App-to-App (App Intent),258445,94.75%,7578080,91.13%,+3.62%
-QR_SCAN,Cross-Device QR (QR Scan),7442,2.73%,637881,7.67%,-4.94%
-WEB_INTENT,Web-to-App (Web Intent),6869,2.52%,99357,1.19%,+1.32%
+APP_INTENT,App-to-App (App Intent),482478,97.58%,8292401,91.60%,+5.98%
+QR_SCAN,Cross-Device QR (QR Scan),6323,1.28%,652050,7.20%,-5.92%
+WEB_INTENT,Web-to-App (Web Intent),5643,1.14%,108290,1.20%,-0.05%
 ,,,,,,
 TOP OVSEs BY CHANNEL USAGE (WEEKLY)
 OVSE ID,Total Weekly Tx,App Intent Tx,App Intent Share %,Web Intent Tx,Web Intent Share %,QR Scan Tx,QR Scan Share %
-SelectiveShare,223491,223491,100.0%,0,0.0%,0,0.0%
-urbancompany,13261,13261,100.0%,0,0.0%,0,0.0%
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,4809,1721,35.8%,2181,45.4%,907,18.9%
-"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",3507,2808,80.1%,0,0.0%,699,19.9%
-gridlines,3401,2070,60.9%,702,20.6%,629,18.5%
-surepass,3275,2644,80.7%,1,0.0%,630,19.2%
-protean,3231,1,0.0%,2930,90.7%,300,9.3%
-tnmc,2948,1643,55.7%,0,0.0%,1305,44.3%
-urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,2415,1647,68.2%,0,0.0%,768,31.8%
-arattai,2074,2051,98.9%,0,0.0%,23,1.1%
-dexit,1902,1469,77.2%,0,0.0%,433,22.8%
-urn:uidai:client:instantpay-india-limited:202606250788,1715,1512,88.2%,0,0.0%,203,11.8%
-urn:uidai:client:life-insurance-corporation-of-india:202606036260,1228,378,30.8%,701,57.1%,149,12.1%
-trustt,831,667,80.3%,11,1.3%,153,18.4%
-urn:uidai:client:punjab-school-educationboard:202608274954,700,540,77.1%,0,0.0%,160,22.9%
+SelectiveShare,450938,450938,100.0%,0,0.0%,0,0.0%
+urbancompany,12736,12736,100.0%,0,0.0%,0,0.0%
+urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,4288,1601,37.3%,1591,37.1%,1096,25.6%
+gridlines,3002,1665,55.5%,806,26.8%,531,17.7%
+"urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",2832,2393,84.5%,0,0.0%,439,15.5%
+surepass,2533,1874,74.0%,1,0.0%,658,26.0%
+protean,2202,0,0.0%,2156,97.9%,46,2.1%
+tnmc,2180,1272,58.3%,0,0.0%,908,41.7%
+dexit,1967,1582,80.4%,0,0.0%,385,19.6%
+urn:uidai:client:instantpay-india-limited:202606250788,1956,1768,90.4%,0,0.0%,188,9.6%
+arattai,1839,1831,99.6%,0,0.0%,8,0.4%
+urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107,1837,1267,69.0%,0,0.0%,570,31.0%
+urn:uidai:client:life-insurance-corporation-of-india:202606036260,1030,272,26.4%,675,65.5%,83,8.1%
+vsign,813,653,80.3%,0,0.0%,160,19.7%
+urn:uidai:client:hindon-mercantile-limited:202608105382,523,522,99.8%,0,0.0%,1,0.2%

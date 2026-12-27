@@ -1,8 +1,12 @@
 OVSE ID,Classification,Weekly Rank,Weekly Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Lifetime Tx,Weekly Share of Lifetime (%)
-urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,Surging / High Growth,3,4809,36.79,63.21,5817,82.67
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,21,255,49.41,50.59,343,74.34
-urn:uidai:client:jharkhand-police:202611264416,Surging / High Growth,23,121,42.15,57.85,166,72.89
-urn:uidai:client:centre-for-good-governance:202609037683,Surging / High Growth,29,75,53.33,46.67,136,55.15
-urn:uidai:client:airpay-payment-services-private-limited:202608145985,Surging / High Growth,31,68,39.71,60.29,139,48.92
-urn:uidai:client:salcare-systems-private-limited:202611064150,Surging / High Growth,35,48,35.42,64.58,135,35.56
-urn:uidai:client:enougher-apply-wizz-private-limited:202612109596,New Entrant,42,30,6.67,93.33,30,100.00
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,18,343,46.36,53.64,888,38.63
+urn:uidai:client:nec-corporation-india-private-limited:202612029863,Surging / High Growth,27,86,50.00,50.00,222,38.74
+urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,Surging / High Growth,34,43,25.58,74.42,111,38.74
+navadhan,Surging / High Growth,38,38,18.42,81.58,66,57.58
+urn:uidai:client:vahi-technologies-private-limited:202610309233,Surging / High Growth,39,27,3.70,96.30,49,55.10
+urn:uidai:client:v-p-software-private-limited:202611103659,New Entrant,41,23,82.61,17.39,23,100.00
+"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Surging / High Growth,49,14,50.00,50.00,22,63.64
+urn:uidai:client:kreon-finnancial-services-ltd:202611177252,New Entrant,48,14,78.57,21.43,14,100.00
+urn:uidai:client:trinav-spacetech-private-limited:202612181213,New Entrant,53,11,72.73,27.27,11,100.00
+urn:uidai:client:quagga-tech-private-limited:202609242445,Surging / High Growth,54,10,80.00,20.00,22,45.45
+urn:uidai:client:foxbase-technologies-private-limited:202612215011,New Entrant,83,3,33.33,66.67,3,100.00
