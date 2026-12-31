@@ -1,12 +1,12 @@
 OVSE ID,Classification,Weekly Rank,Weekly Tx,Weekly Success Rate (%),Weekly Failure Rate (%),Overall Lifetime Tx,Weekly Share of Lifetime (%)
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,18,343,46.36,53.64,888,38.63
-urn:uidai:client:nec-corporation-india-private-limited:202612029863,Surging / High Growth,27,86,50.00,50.00,222,38.74
-urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,Surging / High Growth,34,43,25.58,74.42,111,38.74
-navadhan,Surging / High Growth,38,38,18.42,81.58,66,57.58
-urn:uidai:client:vahi-technologies-private-limited:202610309233,Surging / High Growth,39,27,3.70,96.30,49,55.10
-urn:uidai:client:v-p-software-private-limited:202611103659,New Entrant,41,23,82.61,17.39,23,100.00
-"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Surging / High Growth,49,14,50.00,50.00,22,63.64
-urn:uidai:client:kreon-finnancial-services-ltd:202611177252,New Entrant,48,14,78.57,21.43,14,100.00
-urn:uidai:client:trinav-spacetech-private-limited:202612181213,New Entrant,53,11,72.73,27.27,11,100.00
-urn:uidai:client:quagga-tech-private-limited:202609242445,Surging / High Growth,54,10,80.00,20.00,22,45.45
-urn:uidai:client:foxbase-technologies-private-limited:202612215011,New Entrant,83,3,33.33,66.67,3,100.00
+novelpatterns,Surging / High Growth,5,2397,36.42,63.58,3244,73.89
+urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,Surging / High Growth,12,1948,62.83,37.17,2608,74.69
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,18,438,50.00,50.00,1199,36.53
+urn:uidai:client:kreon-finnancial-services-ltd:202611177252,Surging / High Growth,23,265,62.64,37.36,278,95.32
+urn:uidai:client:rocketry-box-private-limited:202612227832,New Entrant,29,78,70.51,29.49,78,100.00
+"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Surging / High Growth,35,47,38.30,61.70,69,68.12
+urn:uidai:client:quagga-tech-private-limited:202609242445,Surging / High Growth,36,47,38.30,61.70,69,68.12
+urn:uidai:client:v-p-software-private-limited:202611103659,New Entrant,40,23,82.61,17.39,23,100.00
+urn:uidai:client:moneyview-limited:202611261357,New Entrant,49,14,42.86,57.14,14,100.00
+urn:uidai:client:verismart:202612218516,New Entrant,50,13,30.77,69.23,13,100.00
+urn:uidai:client:foxbase-technologies-private-limited:202612215011,New Entrant,66,4,25.00,75.00,4,100.00

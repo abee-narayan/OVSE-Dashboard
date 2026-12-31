@@ -1,39 +1,39 @@
 OVSE TRANSACTION INTELLIGENCE - EXECUTIVE SUMMARY REPORT
-Generated At,"27/12/2026, 8:08:58 am"
-Unified Master Export,ovse_data_for_public_dashboard_2026-12-26T22_20_36.232852+05_30.csv
-Reporting Window,27 Dec 2026 (Weekly: 21 Dec 2026 to 27 Dec 2026)
+Generated At,"31/12/2026, 4:23:21 pm"
+Unified Master Export,ovse_data_for_public_dashboard_2026-12-31T16_08_41.303337+05_30.csv
+Reporting Window,31 Dec 2026 (Weekly: 25 Dec 2026 to 31 Dec 2026)
 ,,,,
 METRIC CATEGORY,INDICATOR,OVERALL (ALL TIME),LAST 1 WEEK,KEY MANAGEMENT VARIANCE / INSIGHT
-Volume Metrics,Total Transactions,9052741,494444,5.46% of all-time volume
-Volume Metrics,Successful Transactions,7033071,475449,77.69% Overall vs 96.16% Weekly
-Volume Metrics,Failed Transactions,2019670,18995,22.31% Overall vs 3.84% Weekly
-Quality Metrics,Success Rate %,77.69%,96.16%,+18.47% Improvement
-Quality Metrics,Failure Rate %,22.31%,3.84%,-18.47% Reduction in Failure Rate
-Entity Engagement,Active OVSE Entities,181,84,46.4% of registered entities active
+Volume Metrics,Total Transactions,9484183,589861,6.22% of all-time volume
+Volume Metrics,Successful Transactions,7447594,568979,78.53% Overall vs 96.46% Weekly
+Volume Metrics,Failed Transactions,2036589,20882,21.47% Overall vs 3.54% Weekly
+Quality Metrics,Success Rate %,78.53%,96.46%,+17.93% Improvement
+Quality Metrics,Failure Rate %,21.47%,3.54%,-17.93% Reduction in Failure Rate
+Entity Engagement,Active OVSE Entities,184,83,45.1% of registered entities active
 ,,,,
 TOP 5 OVSEs OVERALL,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Overall: SelectiveShare,1,4564331,99.99%,0.01%
-Top 2 Overall: tspolice,2,2248711,28.69%,71.31%
-Top 3 Overall: 000,3,1220346,99.89%,0.11%
-Top 4 Overall: urbancompany,4,392040,57.16%,42.84%
-Top 5 Overall: gridlines,5,75927,54.12%,45.88%
+Top 1 Overall: SelectiveShare,1,4958568,99.99%,0.01%
+Top 2 Overall: tspolice,2,2248720,28.69%,71.31%
+Top 3 Overall: 000,3,1220472,99.88%,0.12%
+Top 4 Overall: urbancompany,4,401384,56.97%,43.03%
+Top 5 Overall: gridlines,5,77923,54.04%,45.96%
 ,,,,
 TOP 5 OVSEs LAST WEEK,RANK,TOTAL TX,SUCCESS RATE %,FAILURE RATE %
-Top 1 Weekly: SelectiveShare,1,450938,100.00%,0.00%
-Top 2 Weekly: urbancompany,2,12736,52.69%,47.31%
-Top 3 Weekly: urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,3,4288,40.97%,59.03%
-Top 4 Weekly: gridlines,4,3002,53.03%,46.97%
-"Top 5 Weekly: urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",5,2832,48.09%,51.91%
+Top 1 Weekly: SelectiveShare,1,542808,100.00%,0.00%
+Top 2 Weekly: urbancompany,2,12236,50.22%,49.78%
+Top 3 Weekly: urn:uidai:client:ummeed-housing-finance-private-limited:202609177828,3,3986,44.53%,55.47%
+Top 4 Weekly: gridlines,4,2595,52.29%,47.71%
+Top 5 Weekly: novelpatterns,5,2397,36.42%,63.58%
 ,,,,
 NEW & SURGING OVSEs,CLASSIFICATION,WEEKLY TX,WEEKLY SUCCESS %,WEEKLY SHARE OF LIFETIME %
-urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,343,46.36%,38.63%
-urn:uidai:client:nec-corporation-india-private-limited:202612029863,Surging / High Growth,86,50.00%,38.74%
-urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026,Surging / High Growth,43,25.58%,38.74%
-navadhan,Surging / High Growth,38,18.42%,57.58%
-urn:uidai:client:vahi-technologies-private-limited:202610309233,Surging / High Growth,27,3.70%,55.10%
+novelpatterns,Surging / High Growth,2397,36.42%,73.89%
+urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023,Surging / High Growth,1948,62.83%,74.69%
+urn:uidai:client:sai-roshni-capital-private-limited:202610275530,Surging / High Growth,438,50.00%,36.53%
+urn:uidai:client:kreon-finnancial-services-ltd:202611177252,Surging / High Growth,265,62.64%,95.32%
+urn:uidai:client:rocketry-box-private-limited:202612227832,New Entrant,78,70.51%,100.00%
+"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Surging / High Growth,47,38.30%,68.12%
+urn:uidai:client:quagga-tech-private-limited:202609242445,Surging / High Growth,47,38.30%,68.12%
 urn:uidai:client:v-p-software-private-limited:202611103659,New Entrant,23,82.61%,100.00%
-"urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",Surging / High Growth,14,50.00%,63.64%
-urn:uidai:client:kreon-finnancial-services-ltd:202611177252,New Entrant,14,78.57%,100.00%
-urn:uidai:client:trinav-spacetech-private-limited:202612181213,New Entrant,11,72.73%,100.00%
-urn:uidai:client:quagga-tech-private-limited:202609242445,Surging / High Growth,10,80.00%,45.45%
-urn:uidai:client:foxbase-technologies-private-limited:202612215011,New Entrant,3,33.33%,100.00%
+urn:uidai:client:moneyview-limited:202611261357,New Entrant,14,42.86%,100.00%
+urn:uidai:client:verismart:202612218516,New Entrant,13,30.77%,100.00%
+urn:uidai:client:foxbase-technologies-private-limited:202612215011,New Entrant,4,25.00%,100.00%

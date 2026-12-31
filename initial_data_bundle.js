@@ -1,140 +1,140 @@
 // Auto-generated baseline master data for OVSE Executive Dashboard
 const BUNDLED_DATA = {
   "metadata": {
-    "generatedAt": "2026-12-27T02:38:58.575Z",
-    "dataLastUpdated": "26 DEC 2026, 10:20 PM IST",
-    "sourceFile": "ovse_data_for_public_dashboard_2026-12-26T22_20_36.232852+05_30.csv",
-    "reportingCutoff": "27 Dec 2026 (Weekly: 21 Dec 2026 to 27 Dec 2026)",
+    "generatedAt": "2026-12-31T10:53:21.755Z",
+    "dataLastUpdated": "31 DEC 2026, 04:08 PM IST",
+    "sourceFile": "ovse_data_for_public_dashboard_2026-12-31T16_08_41.303337+05_30.csv",
+    "reportingCutoff": "31 Dec 2026 (Weekly: 25 Dec 2026 to 31 Dec 2026)",
     "dateBounds": {
       "minDate": "2026-01-12",
-      "maxDate": "2026-12-27",
+      "maxDate": "2026-12-31",
       "minFormatted": "12 Jan 2026",
-      "maxFormatted": "27 Dec 2026"
+      "maxFormatted": "31 Dec 2026"
     },
     "weeklyWindow": {
-      "start": "2026-12-20T18:30:00.000Z",
-      "end": "2026-12-27T18:29:59.999Z",
-      "startFormatted": "21 Dec 2026",
-      "endFormatted": "27 Dec 2026",
+      "start": "2026-12-24T18:30:00.000Z",
+      "end": "2026-12-31T18:29:59.999Z",
+      "startFormatted": "25 Dec 2026",
+      "endFormatted": "31 Dec 2026",
       "days": 7
     },
     "isUnifiedMaster": true
   },
   "overall": {
-    "totalTx": 9052741,
-    "totalSuccess": 7033071,
-    "totalFailure": 2019670,
-    "successRate": 77.68996152656969,
-    "failureRate": 22.310038473430314,
-    "uniqueCount": 181,
-    "registeredCount": 329,
+    "totalTx": 9484183,
+    "totalSuccess": 7447594,
+    "totalFailure": 2036589,
+    "successRate": 78.52646875329167,
+    "failureRate": 21.473531246708337,
+    "uniqueCount": 184,
+    "registeredCount": 334,
     "list": [
       {
         "ovseId": "SelectiveShare",
-        "success": 4563817,
-        "failure": 514,
-        "total": 4564331,
-        "successRate": 99.98873876587828,
-        "failureRate": 0.011261234121714661,
+        "success": 4958036,
+        "failure": 532,
+        "total": 4958568,
+        "successRate": 99.98927109600999,
+        "failureRate": 0.010728903990022926,
         "rank": 1
       },
       {
         "ovseId": "tspolice",
-        "success": 645218,
-        "failure": 1603493,
-        "total": 2248711,
-        "successRate": 28.69279333805011,
-        "failureRate": 71.30720666194989,
+        "success": 645220,
+        "failure": 1603500,
+        "total": 2248720,
+        "successRate": 28.692767441033123,
+        "failureRate": 71.30723255896689,
         "rank": 2
       },
       {
         "ovseId": "000",
-        "success": 1219015,
-        "failure": 1331,
-        "total": 1220346,
-        "successRate": 99.89093257158216,
-        "failureRate": 0.10906742841784214,
+        "success": 1219054,
+        "failure": 1418,
+        "total": 1220472,
+        "successRate": 99.88381544189461,
+        "failureRate": 0.11618455810538875,
         "rank": 3
       },
       {
         "ovseId": "urbancompany",
-        "success": 224093,
-        "failure": 167947,
-        "total": 392040,
-        "successRate": 57.16074890317314,
-        "failureRate": 42.83925109682685,
+        "success": 228679,
+        "failure": 172705,
+        "total": 401384,
+        "successRate": 56.97262471847407,
+        "failureRate": 43.02737528152592,
         "rank": 4
       },
       {
         "ovseId": "gridlines",
-        "success": 41093,
-        "failure": 34834,
-        "total": 75927,
-        "successRate": 54.1217221805155,
-        "failureRate": 45.8782778194845,
+        "success": 42113,
+        "failure": 35810,
+        "total": 77923,
+        "successRate": 54.04437714153716,
+        "failureRate": 45.95562285846284,
         "rank": 5
       },
       {
         "ovseId": "tnmc",
-        "success": 49111,
-        "failure": 23396,
-        "total": 72507,
-        "successRate": 67.73277062904272,
-        "failureRate": 32.26722937095728,
+        "success": 50049,
+        "failure": 24012,
+        "total": 74061,
+        "successRate": 67.57807753068417,
+        "failureRate": 32.42192246931583,
         "rank": 6
       },
       {
         "ovseId": "procam",
-        "success": 43996,
-        "failure": 15567,
-        "total": 59563,
-        "successRate": 73.86464751607542,
-        "failureRate": 26.135352483924585,
+        "success": 44043,
+        "failure": 15597,
+        "total": 59640,
+        "successRate": 73.84808853118713,
+        "failureRate": 26.151911468812877,
         "rank": 7
       },
       {
         "ovseId": "protean",
-        "success": 43598,
-        "failure": 3096,
-        "total": 46694,
-        "successRate": 93.36959780699875,
-        "failureRate": 6.630402193001242,
+        "success": 45292,
+        "failure": 3178,
+        "total": 48470,
+        "successRate": 93.44336703115329,
+        "failureRate": 6.55663296884671,
         "rank": 8
       },
       {
         "ovseId": "arattai",
-        "success": 28333,
-        "failure": 13926,
-        "total": 42259,
-        "successRate": 67.04607302586432,
-        "failureRate": 32.95392697413569,
+        "success": 28983,
+        "failure": 14293,
+        "total": 43276,
+        "successRate": 66.9724558646825,
+        "failureRate": 33.0275441353175,
         "rank": 9
       },
       {
         "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-        "success": 13643,
-        "failure": 19677,
-        "total": 33320,
-        "successRate": 40.945378151260506,
-        "failureRate": 59.054621848739494,
+        "success": 14706,
+        "failure": 20906,
+        "total": 35612,
+        "successRate": 41.29506907783893,
+        "failureRate": 58.70493092216107,
         "rank": 10
       },
       {
         "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-        "success": 18092,
-        "failure": 14781,
-        "total": 32873,
-        "successRate": 55.03604782039972,
-        "failureRate": 44.963952179600284,
+        "success": 19039,
+        "failure": 15411,
+        "total": 34450,
+        "successRate": 55.2656023222061,
+        "failureRate": 44.7343976777939,
         "rank": 11
       },
       {
         "ovseId": "dexit",
-        "success": 17932,
-        "failure": 14135,
-        "total": 32067,
-        "successRate": 55.92041662768579,
-        "failureRate": 44.07958337231422,
+        "success": 18760,
+        "failure": 14733,
+        "total": 33493,
+        "successRate": 56.01170393813633,
+        "failureRate": 43.98829606186367,
         "rank": 12
       },
       {
@@ -149,47 +149,56 @@ const BUNDLED_DATA = {
       {
         "ovseId": "(Blank / Unknown)",
         "success": 13929,
-        "failure": 14080,
-        "total": 28009,
-        "successRate": 49.73044378592596,
-        "failureRate": 50.26955621407405,
+        "failure": 14317,
+        "total": 28246,
+        "successRate": 49.313177087021174,
+        "failureRate": 50.686822912978826,
         "rank": 14
       },
       {
-        "ovseId": "trustt",
-        "success": 12990,
-        "failure": 6304,
-        "total": 19294,
-        "successRate": 67.32663004042708,
-        "failureRate": 32.67336995957292,
+        "ovseId": "surepass",
+        "success": 10564,
+        "failure": 10026,
+        "total": 20590,
+        "successRate": 51.30645944633317,
+        "failureRate": 48.69354055366683,
         "rank": 15
       },
       {
-        "ovseId": "surepass",
-        "success": 9632,
-        "failure": 9244,
-        "total": 18876,
-        "successRate": 51.02776011866921,
-        "failureRate": 48.97223988133079,
+        "ovseId": "trustt",
+        "success": 13211,
+        "failure": 6350,
+        "total": 19561,
+        "successRate": 67.53744696078932,
+        "failureRate": 32.462553039210675,
         "rank": 16
       },
       {
-        "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-        "success": 11310,
-        "failure": 6242,
-        "total": 17552,
-        "successRate": 64.43710118505014,
-        "failureRate": 35.56289881494986,
+        "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+        "success": 9570,
+        "failure": 9570,
+        "total": 19140,
+        "successRate": 50,
+        "failureRate": 50,
         "rank": 17
       },
       {
-        "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-        "success": 8528,
-        "failure": 8758,
-        "total": 17286,
-        "successRate": 49.33472174013653,
-        "failureRate": 50.66527825986348,
+        "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
+        "success": 12160,
+        "failure": 6772,
+        "total": 18932,
+        "successRate": 64.22987534333404,
+        "failureRate": 35.77012465666596,
         "rank": 18
+      },
+      {
+        "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+        "success": 6298,
+        "failure": 10634,
+        "total": 16932,
+        "successRate": 37.195842192298606,
+        "failureRate": 62.80415780770139,
+        "rank": 19
       },
       {
         "ovseId": "0",
@@ -198,213 +207,204 @@ const BUNDLED_DATA = {
         "total": 16671,
         "successRate": 30.184152120448683,
         "failureRate": 69.81584787955131,
-        "rank": 19
-      },
-      {
-        "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-        "success": 4991,
-        "failure": 8922,
-        "total": 13913,
-        "successRate": 35.872924602889384,
-        "failureRate": 64.12707539711062,
         "rank": 20
       },
       {
-        "ovseId": "cisf",
-        "success": 3204,
-        "failure": 4418,
-        "total": 7622,
-        "successRate": 42.036210968249804,
-        "failureRate": 57.9637890317502,
+        "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
+        "success": 4447,
+        "failure": 3403,
+        "total": 7850,
+        "successRate": 56.64968152866242,
+        "failureRate": 43.35031847133758,
         "rank": 21
       },
       {
-        "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-        "success": 4215,
-        "failure": 3202,
-        "total": 7417,
-        "successRate": 56.82890656599704,
-        "failureRate": 43.17109343400297,
+        "ovseId": "cisf",
+        "success": 3263,
+        "failure": 4476,
+        "total": 7739,
+        "successRate": 42.163070164103885,
+        "failureRate": 57.836929835896115,
         "rank": 22
       },
       {
         "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-        "success": 3619,
-        "failure": 3295,
-        "total": 6914,
-        "successRate": 52.34307202776974,
-        "failureRate": 47.65692797223026,
+        "success": 3777,
+        "failure": 3422,
+        "total": 7199,
+        "successRate": 52.46562022503125,
+        "failureRate": 47.53437977496874,
         "rank": 23
       },
       {
         "ovseId": "truscholar",
-        "success": 5256,
-        "failure": 1283,
-        "total": 6539,
-        "successRate": 80.37926288423306,
-        "failureRate": 19.620737115766936,
+        "success": 5294,
+        "failure": 1290,
+        "total": 6584,
+        "successRate": 80.40704738760633,
+        "failureRate": 19.59295261239368,
         "rank": 24
       },
       {
-        "ovseId": "ooru_digital",
-        "success": 2691,
-        "failure": 754,
-        "total": 3445,
-        "successRate": 78.11320754716982,
-        "failureRate": 21.88679245283019,
+        "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+        "success": 2263,
+        "failure": 1296,
+        "total": 3559,
+        "successRate": 63.58527676313571,
+        "failureRate": 36.41472323686429,
         "rank": 25
       },
       {
-        "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-        "success": 2170,
-        "failure": 1259,
-        "total": 3429,
-        "successRate": 63.283756197142026,
-        "failureRate": 36.71624380285798,
+        "ovseId": "ooru_digital",
+        "success": 2721,
+        "failure": 755,
+        "total": 3476,
+        "successRate": 78.27963176064442,
+        "failureRate": 21.72036823935558,
         "rank": 26
       },
       {
-        "ovseId": "trackwizz",
-        "success": 1790,
-        "failure": 1399,
-        "total": 3189,
-        "successRate": 56.13044841643149,
-        "failureRate": 43.869551583568516,
+        "ovseId": "novelpatterns",
+        "success": 1394,
+        "failure": 1850,
+        "total": 3244,
+        "successRate": 42.971639950678174,
+        "failureRate": 57.028360049321826,
         "rank": 27
       },
       {
-        "ovseId": "vsign",
-        "success": 1916,
-        "failure": 423,
-        "total": 2339,
-        "successRate": 81.91534843950407,
-        "failureRate": 18.08465156049594,
+        "ovseId": "trackwizz",
+        "success": 1792,
+        "failure": 1399,
+        "total": 3191,
+        "successRate": 56.15794421811344,
+        "failureRate": 43.84205578188656,
         "rank": 28
       },
       {
-        "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-        "success": 1154,
-        "failure": 891,
-        "total": 2045,
-        "successRate": 56.43031784841076,
-        "failureRate": 43.56968215158924,
+        "ovseId": "vsign",
+        "success": 2391,
+        "failure": 487,
+        "total": 2878,
+        "successRate": 83.07852675469076,
+        "failureRate": 16.921473245309244,
         "rank": 29
       },
       {
-        "ovseId": "entityiq",
-        "success": 1107,
-        "failure": 326,
-        "total": 1433,
-        "successRate": 77.25052337752966,
-        "failureRate": 22.74947662247034,
+        "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+        "success": 1659,
+        "failure": 949,
+        "total": 2608,
+        "successRate": 63.61196319018405,
+        "failureRate": 36.38803680981595,
         "rank": 30
       },
       {
-        "ovseId": "dreamcast",
-        "success": 749,
-        "failure": 327,
-        "total": 1076,
-        "successRate": 69.6096654275093,
-        "failureRate": 30.39033457249071,
+        "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+        "success": 1158,
+        "failure": 893,
+        "total": 2051,
+        "successRate": 56.46026328620185,
+        "failureRate": 43.53973671379815,
         "rank": 31
       },
       {
-        "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-        "success": 869,
-        "failure": 194,
-        "total": 1063,
-        "successRate": 81.74976481655692,
-        "failureRate": 18.25023518344309,
+        "ovseId": "entityiq",
+        "success": 1116,
+        "failure": 335,
+        "total": 1451,
+        "successRate": 76.91247415575465,
+        "failureRate": 23.08752584424535,
         "rank": 32
       },
       {
-        "ovseId": "rjil",
-        "success": 847,
-        "failure": 126,
-        "total": 973,
-        "successRate": 87.05035971223022,
-        "failureRate": 12.949640287769784,
+        "ovseId": "dreamcast",
+        "success": 943,
+        "failure": 451,
+        "total": 1394,
+        "successRate": 67.64705882352942,
+        "failureRate": 32.35294117647059,
         "rank": 33
       },
       {
-        "ovseId": "novelpatterns",
-        "success": 558,
-        "failure": 346,
-        "total": 904,
-        "successRate": 61.72566371681416,
-        "failureRate": 38.27433628318584,
+        "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+        "success": 981,
+        "failure": 225,
+        "total": 1206,
+        "successRate": 81.34328358208955,
+        "failureRate": 18.65671641791045,
         "rank": 34
       },
       {
         "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-        "success": 395,
-        "failure": 493,
-        "total": 888,
-        "successRate": 44.48198198198198,
-        "failureRate": 55.518018018018026,
+        "success": 548,
+        "failure": 651,
+        "total": 1199,
+        "successRate": 45.7047539616347,
+        "failureRate": 54.295246038365306,
         "rank": 35
       },
       {
-        "ovseId": "transaction_analysts",
-        "success": 723,
-        "failure": 161,
-        "total": 884,
-        "successRate": 81.78733031674209,
-        "failureRate": 18.212669683257918,
+        "ovseId": "rjil",
+        "success": 858,
+        "failure": 129,
+        "total": 987,
+        "successRate": 86.93009118541033,
+        "failureRate": 13.069908814589665,
         "rank": 36
       },
       {
-        "ovseId": "signzytech",
-        "success": 293,
-        "failure": 390,
-        "total": 683,
-        "successRate": 42.89897510980966,
-        "failureRate": 57.10102489019033,
+        "ovseId": "transaction_analysts",
+        "success": 741,
+        "failure": 166,
+        "total": 907,
+        "successRate": 81.69790518191841,
+        "failureRate": 18.30209481808159,
         "rank": 37
       },
       {
-        "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-        "success": 439,
-        "failure": 232,
-        "total": 671,
-        "successRate": 65.424739195231,
-        "failureRate": 34.575260804769,
+        "ovseId": "signzytech",
+        "success": 294,
+        "failure": 390,
+        "total": 684,
+        "successRate": 42.98245614035088,
+        "failureRate": 57.01754385964912,
         "rank": 38
       },
       {
         "ovseId": "mantra",
-        "success": 553,
+        "success": 556,
         "failure": 116,
-        "total": 669,
-        "successRate": 82.66068759342302,
-        "failureRate": 17.339312406576983,
+        "total": 672,
+        "successRate": 82.73809523809523,
+        "failureRate": 17.261904761904763,
         "rank": 39
       },
       {
         "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
-        "success": 470,
-        "failure": 159,
-        "total": 629,
-        "successRate": 74.72178060413354,
-        "failureRate": 25.27821939586645,
+        "success": 471,
+        "failure": 162,
+        "total": 633,
+        "successRate": 74.40758293838863,
+        "failureRate": 25.59241706161137,
         "rank": 40
       },
       {
-        "ovseId": "perfios",
-        "success": 410,
-        "failure": 190,
-        "total": 600,
-        "successRate": 68.33333333333333,
-        "failureRate": 31.666666666666664,
+        "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+        "success": 375,
+        "failure": 257,
+        "total": 632,
+        "successRate": 59.33544303797469,
+        "failureRate": 40.664556962025316,
         "rank": 41
       },
       {
-        "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-        "success": 346,
-        "failure": 243,
-        "total": 589,
-        "successRate": 58.74363327674024,
-        "failureRate": 41.25636672325976,
+        "ovseId": "perfios",
+        "success": 411,
+        "failure": 190,
+        "total": 601,
+        "successRate": 68.38602329450914,
+        "failureRate": 31.61397670549085,
         "rank": 42
       },
       {
@@ -436,11 +436,11 @@ const BUNDLED_DATA = {
       },
       {
         "ovseId": "bel",
-        "success": 314,
+        "success": 315,
         "failure": 117,
-        "total": 431,
-        "successRate": 72.8538283062645,
-        "failureRate": 27.1461716937355,
+        "total": 432,
+        "successRate": 72.91666666666666,
+        "failureRate": 27.083333333333332,
         "rank": 46
       },
       {
@@ -454,11 +454,11 @@ const BUNDLED_DATA = {
       },
       {
         "ovseId": "digio",
-        "success": 288,
-        "failure": 127,
-        "total": 415,
-        "successRate": 69.39759036144578,
-        "failureRate": 30.602409638554217,
+        "success": 293,
+        "failure": 129,
+        "total": 422,
+        "successRate": 69.43127962085308,
+        "failureRate": 30.568720379146917,
         "rank": 48
       },
       {
@@ -472,20 +472,20 @@ const BUNDLED_DATA = {
       },
       {
         "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
-        "success": 194,
+        "success": 199,
         "failure": 200,
-        "total": 394,
-        "successRate": 49.23857868020304,
-        "failureRate": 50.76142131979695,
+        "total": 399,
+        "successRate": 49.87468671679198,
+        "failureRate": 50.125313283208015,
         "rank": 50
       },
       {
         "ovseId": "isolve",
-        "success": 304,
-        "failure": 42,
-        "total": 346,
-        "successRate": 87.86127167630057,
-        "failureRate": 12.138728323699421,
+        "success": 342,
+        "failure": 47,
+        "total": 389,
+        "successRate": 87.91773778920309,
+        "failureRate": 12.082262210796916,
         "rank": 51
       },
       {
@@ -499,30 +499,39 @@ const BUNDLED_DATA = {
       },
       {
         "ovseId": "pathikgp",
-        "success": 234,
-        "failure": 88,
-        "total": 322,
-        "successRate": 72.67080745341616,
-        "failureRate": 27.32919254658385,
+        "success": 239,
+        "failure": 97,
+        "total": 336,
+        "successRate": 71.13095238095238,
+        "failureRate": 28.869047619047617,
         "rank": 53
       },
       {
         "ovseId": "digitapai",
-        "success": 214,
+        "success": 217,
         "failure": 92,
-        "total": 306,
-        "successRate": 69.93464052287581,
-        "failureRate": 30.065359477124183,
+        "total": 309,
+        "successRate": 70.22653721682848,
+        "failureRate": 29.773462783171524,
         "rank": 54
       },
       {
         "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-        "success": 216,
+        "success": 217,
         "failure": 84,
-        "total": 300,
-        "successRate": 72,
-        "failureRate": 28.000000000000004,
+        "total": 301,
+        "successRate": 72.09302325581395,
+        "failureRate": 27.906976744186046,
         "rank": 55
+      },
+      {
+        "ovseId": "urn:uidai:client:paynearby:08092026",
+        "success": 175,
+        "failure": 116,
+        "total": 291,
+        "successRate": 60.13745704467354,
+        "failureRate": 39.86254295532646,
+        "rank": 56
       },
       {
         "ovseId": "sber",
@@ -531,16 +540,16 @@ const BUNDLED_DATA = {
         "total": 289,
         "successRate": 42.21453287197232,
         "failureRate": 57.785467128027676,
-        "rank": 56
+        "rank": 57
       },
       {
-        "ovseId": "urn:uidai:client:paynearby:08092026",
-        "success": 166,
-        "failure": 114,
-        "total": 280,
-        "successRate": 59.285714285714285,
-        "failureRate": 40.714285714285715,
-        "rank": 57
+        "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+        "success": 176,
+        "failure": 102,
+        "total": 278,
+        "successRate": 63.30935251798561,
+        "failureRate": 36.69064748201439,
+        "rank": 58
       },
       {
         "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
@@ -549,7 +558,7 @@ const BUNDLED_DATA = {
         "total": 275,
         "successRate": 31.272727272727273,
         "failureRate": 68.72727272727272,
-        "rank": 58
+        "rank": 59
       },
       {
         "ovseId": "urn:uidai:client:shri-trimbakeshwar-devasthan-trust:202607072068",
@@ -558,7 +567,7 @@ const BUNDLED_DATA = {
         "total": 269,
         "successRate": 40.89219330855018,
         "failureRate": 59.10780669144982,
-        "rank": 59
+        "rank": 60
       },
       {
         "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
@@ -567,43 +576,61 @@ const BUNDLED_DATA = {
         "total": 267,
         "successRate": 38.57677902621723,
         "failureRate": 61.42322097378277,
-        "rank": 60
-      },
-      {
-        "ovseId": "decentro",
-        "success": 97,
-        "failure": 167,
-        "total": 264,
-        "successRate": 36.74242424242424,
-        "failureRate": 63.25757575757576,
         "rank": 61
       },
       {
-        "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
-        "success": 121,
-        "failure": 129,
-        "total": 250,
-        "successRate": 48.4,
-        "failureRate": 51.6,
+        "ovseId": "decentro",
+        "success": 98,
+        "failure": 167,
+        "total": 265,
+        "successRate": 36.9811320754717,
+        "failureRate": 63.0188679245283,
         "rank": 62
       },
       {
         "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-        "success": 46,
-        "failure": 176,
-        "total": 222,
-        "successRate": 20.72072072072072,
-        "failureRate": 79.27927927927928,
+        "success": 77,
+        "failure": 186,
+        "total": 263,
+        "successRate": 29.277566539923956,
+        "failureRate": 70.72243346007605,
         "rank": 63
       },
       {
-        "ovseId": "apiclub",
-        "success": 125,
-        "failure": 96,
-        "total": 221,
-        "successRate": 56.56108597285068,
-        "failureRate": 43.43891402714932,
+        "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+        "success": 128,
+        "failure": 129,
+        "total": 257,
+        "successRate": 49.80544747081712,
+        "failureRate": 50.19455252918288,
         "rank": 64
+      },
+      {
+        "ovseId": "apiclub",
+        "success": 129,
+        "failure": 96,
+        "total": 225,
+        "successRate": 57.333333333333336,
+        "failureRate": 42.66666666666667,
+        "rank": 65
+      },
+      {
+        "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+        "success": 102,
+        "failure": 118,
+        "total": 220,
+        "successRate": 46.36363636363636,
+        "failureRate": 53.63636363636364,
+        "rank": 66
+      },
+      {
+        "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+        "success": 35,
+        "failure": 179,
+        "total": 214,
+        "successRate": 16.355140186915886,
+        "failureRate": 83.64485981308411,
+        "rank": 67
       },
       {
         "ovseId": "urn:uidai:client:virendrabadrinath-buildcon-enterprises-private-limited:202605131058",
@@ -612,79 +639,70 @@ const BUNDLED_DATA = {
         "total": 214,
         "successRate": 61.6822429906542,
         "failureRate": 38.31775700934579,
-        "rank": 65
-      },
-      {
-        "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-        "success": 100,
-        "failure": 112,
-        "total": 212,
-        "successRate": 47.16981132075472,
-        "failureRate": 52.83018867924528,
-        "rank": 66
-      },
-      {
-        "ovseId": "sandboxuidai",
-        "success": 124,
-        "failure": 81,
-        "total": 205,
-        "successRate": 60.48780487804878,
-        "failureRate": 39.51219512195122,
-        "rank": 67
-      },
-      {
-        "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-        "success": 25,
-        "failure": 173,
-        "total": 198,
-        "successRate": 12.626262626262626,
-        "failureRate": 87.37373737373737,
         "rank": 68
       },
       {
-        "ovseId": "urn:uidai:client:kolkata-police:202608142816",
-        "success": 78,
-        "failure": 120,
-        "total": 198,
-        "successRate": 39.39393939393939,
-        "failureRate": 60.60606060606061,
+        "ovseId": "bioenable",
+        "success": 153,
+        "failure": 53,
+        "total": 206,
+        "successRate": 74.27184466019418,
+        "failureRate": 25.728155339805824,
         "rank": 69
       },
       {
-        "ovseId": "bioenable",
-        "success": 150,
-        "failure": 48,
-        "total": 198,
-        "successRate": 75.75757575757575,
-        "failureRate": 24.242424242424242,
+        "ovseId": "sandboxuidai",
+        "success": 125,
+        "failure": 81,
+        "total": 206,
+        "successRate": 60.679611650485434,
+        "failureRate": 39.32038834951456,
         "rank": 70
-      },
-      {
-        "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
-        "success": 84,
-        "failure": 111,
-        "total": 195,
-        "successRate": 43.07692307692308,
-        "failureRate": 56.92307692307692,
-        "rank": 71
       },
       {
         "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
         "success": 79,
-        "failure": 115,
-        "total": 194,
-        "successRate": 40.72164948453608,
-        "failureRate": 59.27835051546392,
+        "failure": 126,
+        "total": 205,
+        "successRate": 38.53658536585366,
+        "failureRate": 61.46341463414634,
+        "rank": 71
+      },
+      {
+        "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+        "success": 87,
+        "failure": 116,
+        "total": 203,
+        "successRate": 42.857142857142854,
+        "failureRate": 57.14285714285714,
         "rank": 72
       },
       {
-        "ovseId": "baldortpl",
-        "success": 98,
-        "failure": 93,
-        "total": 191,
-        "successRate": 51.30890052356021,
-        "failureRate": 48.69109947643979,
+        "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
+        "success": 28,
+        "failure": 173,
+        "total": 201,
+        "successRate": 13.930348258706468,
+        "failureRate": 86.06965174129353,
         "rank": 73
+      },
+      {
+        "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+        "success": 79,
+        "failure": 120,
+        "total": 199,
+        "successRate": 39.698492462311556,
+        "failureRate": 60.30150753768844,
+        "rank": 74
+      },
+      {
+        "ovseId": "baldortpl",
+        "success": 103,
+        "failure": 93,
+        "total": 196,
+        "successRate": 52.55102040816326,
+        "failureRate": 47.44897959183674,
+        "rank": 75
       },
       {
         "ovseId": "urn:uidai:client:caratred-technologies-llp:202606040096",
@@ -693,16 +711,7 @@ const BUNDLED_DATA = {
         "total": 191,
         "successRate": 75.39267015706807,
         "failureRate": 24.60732984293194,
-        "rank": 74
-      },
-      {
-        "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-        "success": 30,
-        "failure": 160,
-        "total": 190,
-        "successRate": 15.789473684210526,
-        "failureRate": 84.21052631578947,
-        "rank": 75
+        "rank": 76
       },
       {
         "ovseId": "urn:uidai:client:assam-police:202606026852",
@@ -711,7 +720,16 @@ const BUNDLED_DATA = {
         "total": 189,
         "successRate": 67.1957671957672,
         "failureRate": 32.804232804232804,
-        "rank": 76
+        "rank": 77
+      },
+      {
+        "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+        "success": 92,
+        "failure": 91,
+        "total": 183,
+        "successRate": 50.27322404371585,
+        "failureRate": 49.72677595628415,
+        "rank": 78
       },
       {
         "ovseId": "urn:uidai:client:crystal-screening-services-private-limited:202605184362",
@@ -720,7 +738,7 @@ const BUNDLED_DATA = {
         "total": 181,
         "successRate": 29.83425414364641,
         "failureRate": 70.1657458563536,
-        "rank": 77
+        "rank": 79
       },
       {
         "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
@@ -729,16 +747,25 @@ const BUNDLED_DATA = {
         "total": 174,
         "successRate": 20.114942528735632,
         "failureRate": 79.88505747126436,
-        "rank": 78
+        "rank": 80
+      },
+      {
+        "ovseId": "secureedge",
+        "success": 66,
+        "failure": 108,
+        "total": 174,
+        "successRate": 37.93103448275862,
+        "failureRate": 62.06896551724138,
+        "rank": 81
       },
       {
         "ovseId": "pratiraksha",
-        "success": 120,
+        "success": 122,
         "failure": 50,
-        "total": 170,
-        "successRate": 70.58823529411765,
-        "failureRate": 29.411764705882355,
-        "rank": 79
+        "total": 172,
+        "successRate": 70.93023255813954,
+        "failureRate": 29.069767441860467,
+        "rank": 82
       },
       {
         "ovseId": "urn:uidai:client:codetantra-tech-solutions-private-limited:202606124082",
@@ -747,34 +774,25 @@ const BUNDLED_DATA = {
         "total": 168,
         "successRate": 58.92857142857143,
         "failureRate": 41.07142857142857,
-        "rank": 80
-      },
-      {
-        "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
-        "success": 86,
-        "failure": 79,
-        "total": 165,
-        "successRate": 52.121212121212125,
-        "failureRate": 47.878787878787875,
-        "rank": 81
-      },
-      {
-        "ovseId": "secureedge",
-        "success": 56,
-        "failure": 108,
-        "total": 164,
-        "successRate": 34.146341463414636,
-        "failureRate": 65.85365853658537,
-        "rank": 82
+        "rank": 83
       },
       {
         "ovseId": "ebitaus",
-        "success": 44,
+        "success": 46,
         "failure": 120,
-        "total": 164,
-        "successRate": 26.82926829268293,
-        "failureRate": 73.17073170731707,
-        "rank": 83
+        "total": 166,
+        "successRate": 27.710843373493976,
+        "failureRate": 72.28915662650603,
+        "rank": 84
+      },
+      {
+        "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+        "success": 109,
+        "failure": 57,
+        "total": 166,
+        "successRate": 65.66265060240963,
+        "failureRate": 34.33734939759036,
+        "rank": 85
       },
       {
         "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
@@ -783,7 +801,7 @@ const BUNDLED_DATA = {
         "total": 164,
         "successRate": 67.6829268292683,
         "failureRate": 32.31707317073171,
-        "rank": 84
+        "rank": 86
       },
       {
         "ovseId": "pinelabs",
@@ -792,7 +810,16 @@ const BUNDLED_DATA = {
         "total": 161,
         "successRate": 37.88819875776397,
         "failureRate": 62.11180124223602,
-        "rank": 85
+        "rank": 87
+      },
+      {
+        "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
+        "success": 108,
+        "failure": 50,
+        "total": 158,
+        "successRate": 68.35443037974683,
+        "failureRate": 31.645569620253166,
+        "rank": 88
       },
       {
         "ovseId": "bureauid",
@@ -801,25 +828,7 @@ const BUNDLED_DATA = {
         "total": 157,
         "successRate": 14.012738853503185,
         "failureRate": 85.98726114649682,
-        "rank": 86
-      },
-      {
-        "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
-        "success": 106,
-        "failure": 50,
-        "total": 156,
-        "successRate": 67.94871794871796,
-        "failureRate": 32.05128205128205,
-        "rank": 87
-      },
-      {
-        "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-        "success": 100,
-        "failure": 56,
-        "total": 156,
-        "successRate": 64.1025641025641,
-        "failureRate": 35.8974358974359,
-        "rank": 88
+        "rank": 89
       },
       {
         "ovseId": "urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049",
@@ -828,7 +837,16 @@ const BUNDLED_DATA = {
         "total": 146,
         "successRate": 53.42465753424658,
         "failureRate": 46.57534246575342,
-        "rank": 89
+        "rank": 90
+      },
+      {
+        "ovseId": "as4",
+        "success": 107,
+        "failure": 37,
+        "total": 144,
+        "successRate": 74.30555555555556,
+        "failureRate": 25.694444444444443,
+        "rank": 91
       },
       {
         "ovseId": "BankuIndialtd:05102026",
@@ -837,25 +855,16 @@ const BUNDLED_DATA = {
         "total": 141,
         "successRate": 6.382978723404255,
         "failureRate": 93.61702127659575,
-        "rank": 90
+        "rank": 92
       },
       {
         "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
         "success": 48,
-        "failure": 92,
-        "total": 140,
-        "successRate": 34.285714285714285,
-        "failureRate": 65.71428571428571,
-        "rank": 91
-      },
-      {
-        "ovseId": "as4",
-        "success": 103,
-        "failure": 37,
-        "total": 140,
-        "successRate": 73.57142857142858,
-        "failureRate": 26.42857142857143,
-        "rank": 92
+        "failure": 93,
+        "total": 141,
+        "successRate": 34.04255319148936,
+        "failureRate": 65.95744680851064,
+        "rank": 93
       },
       {
         "ovseId": "urn:uidai:client:airpay-payment-services-private-limited:202608145985",
@@ -864,7 +873,7 @@ const BUNDLED_DATA = {
         "total": 139,
         "successRate": 39.568345323741006,
         "failureRate": 60.431654676258994,
-        "rank": 93
+        "rank": 94
       },
       {
         "ovseId": "urn:uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586",
@@ -873,7 +882,7 @@ const BUNDLED_DATA = {
         "total": 137,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 94
+        "rank": 95
       },
       {
         "ovseId": "urn:uidai:client:seculogix-innovations-private-limited:202606121537",
@@ -882,16 +891,16 @@ const BUNDLED_DATA = {
         "total": 135,
         "successRate": 91.11111111111111,
         "failureRate": 8.88888888888889,
-        "rank": 95
+        "rank": 96
       },
       {
         "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
-        "success": 23,
+        "success": 24,
         "failure": 109,
-        "total": 132,
-        "successRate": 17.424242424242426,
-        "failureRate": 82.57575757575758,
-        "rank": 96
+        "total": 133,
+        "successRate": 18.045112781954884,
+        "failureRate": 81.95488721804512,
+        "rank": 97
       },
       {
         "ovseId": "dhiway",
@@ -900,7 +909,16 @@ const BUNDLED_DATA = {
         "total": 128,
         "successRate": 72.65625,
         "failureRate": 27.34375,
-        "rank": 97
+        "rank": 98
+      },
+      {
+        "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+        "success": 17,
+        "failure": 111,
+        "total": 128,
+        "successRate": 13.28125,
+        "failureRate": 86.71875,
+        "rank": 99
       },
       {
         "ovseId": "evolvecortex",
@@ -909,7 +927,7 @@ const BUNDLED_DATA = {
         "total": 126,
         "successRate": 61.904761904761905,
         "failureRate": 38.095238095238095,
-        "rank": 98
+        "rank": 100
       },
       {
         "ovseId": "urn:uidai:client:sarthak-rana:202606021191",
@@ -918,7 +936,7 @@ const BUNDLED_DATA = {
         "total": 117,
         "successRate": 68.37606837606837,
         "failureRate": 31.62393162393162,
-        "rank": 99
+        "rank": 101
       },
       {
         "ovseId": "fastkyc",
@@ -927,16 +945,7 @@ const BUNDLED_DATA = {
         "total": 112,
         "successRate": 38.392857142857146,
         "failureRate": 61.60714285714286,
-        "rank": 100
-      },
-      {
-        "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-        "success": 14,
-        "failure": 97,
-        "total": 111,
-        "successRate": 12.612612612612612,
-        "failureRate": 87.38738738738738,
-        "rank": 101
+        "rank": 102
       },
       {
         "ovseId": "tartanhq",
@@ -945,7 +954,7 @@ const BUNDLED_DATA = {
         "total": 102,
         "successRate": 41.17647058823529,
         "failureRate": 58.82352941176471,
-        "rank": 102
+        "rank": 103
       },
       {
         "ovseId": "any2paytpl",
@@ -954,7 +963,7 @@ const BUNDLED_DATA = {
         "total": 101,
         "successRate": 54.45544554455446,
         "failureRate": 45.54455445544555,
-        "rank": 103
+        "rank": 104
       },
       {
         "ovseId": "signcare",
@@ -963,7 +972,7 @@ const BUNDLED_DATA = {
         "total": 101,
         "successRate": 73.26732673267327,
         "failureRate": 26.732673267326735,
-        "rank": 104
+        "rank": 105
       },
       {
         "ovseId": "digigo",
@@ -972,7 +981,7 @@ const BUNDLED_DATA = {
         "total": 98,
         "successRate": 42.857142857142854,
         "failureRate": 57.14285714285714,
-        "rank": 105
+        "rank": 106
       },
       {
         "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
@@ -981,7 +990,25 @@ const BUNDLED_DATA = {
         "total": 96,
         "successRate": 69.79166666666666,
         "failureRate": 30.208333333333332,
-        "rank": 106
+        "rank": 107
+      },
+      {
+        "ovseId": "navadhan",
+        "success": 10,
+        "failure": 85,
+        "total": 95,
+        "successRate": 10.526315789473683,
+        "failureRate": 89.47368421052632,
+        "rank": 108
+      },
+      {
+        "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+        "success": 44,
+        "failure": 50,
+        "total": 94,
+        "successRate": 46.808510638297875,
+        "failureRate": 53.191489361702125,
+        "rank": 109
       },
       {
         "ovseId": "oneStack",
@@ -990,7 +1017,7 @@ const BUNDLED_DATA = {
         "total": 88,
         "successRate": 35.22727272727273,
         "failureRate": 64.77272727272727,
-        "rank": 107
+        "rank": 110
       },
       {
         "ovseId": "urn:uidai:client:seed-data-systems:202606048001",
@@ -999,7 +1026,7 @@ const BUNDLED_DATA = {
         "total": 87,
         "successRate": 58.620689655172406,
         "failureRate": 41.37931034482759,
-        "rank": 108
+        "rank": 111
       },
       {
         "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
@@ -1008,7 +1035,7 @@ const BUNDLED_DATA = {
         "total": 86,
         "successRate": 38.372093023255815,
         "failureRate": 61.627906976744185,
-        "rank": 109
+        "rank": 112
       },
       {
         "ovseId": "ainxt",
@@ -1017,7 +1044,7 @@ const BUNDLED_DATA = {
         "total": 85,
         "successRate": 20,
         "failureRate": 80,
-        "rank": 110
+        "rank": 113
       },
       {
         "ovseId": "finahub",
@@ -1026,7 +1053,7 @@ const BUNDLED_DATA = {
         "total": 85,
         "successRate": 65.88235294117646,
         "failureRate": 34.11764705882353,
-        "rank": 111
+        "rank": 114
       },
       {
         "ovseId": "scoreme",
@@ -1035,7 +1062,7 @@ const BUNDLED_DATA = {
         "total": 84,
         "successRate": 51.19047619047619,
         "failureRate": 48.80952380952381,
-        "rank": 112
+        "rank": 115
       },
       {
         "ovseId": "urn:uidai:client:startup-gurukul-innovation-private-limited:202610157376",
@@ -1044,16 +1071,16 @@ const BUNDLED_DATA = {
         "total": 81,
         "successRate": 50.617283950617285,
         "failureRate": 49.382716049382715,
-        "rank": 113
+        "rank": 116
       },
       {
-        "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
-        "success": 30,
-        "failure": 48,
+        "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+        "success": 55,
+        "failure": 23,
         "total": 78,
-        "successRate": 38.46153846153847,
-        "failureRate": 61.53846153846154,
-        "rank": 114
+        "successRate": 70.51282051282051,
+        "failureRate": 29.48717948717949,
+        "rank": 117
       },
       {
         "ovseId": "urn:uidai:client:nagaland-police:202610092803",
@@ -1062,7 +1089,16 @@ const BUNDLED_DATA = {
         "total": 72,
         "successRate": 43.05555555555556,
         "failureRate": 56.94444444444444,
-        "rank": 115
+        "rank": 118
+      },
+      {
+        "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+        "success": 29,
+        "failure": 40,
+        "total": 69,
+        "successRate": 42.028985507246375,
+        "failureRate": 57.971014492753625,
+        "rank": 119
       },
       {
         "ovseId": "diovse",
@@ -1071,7 +1107,16 @@ const BUNDLED_DATA = {
         "total": 69,
         "successRate": 76.81159420289855,
         "failureRate": 23.18840579710145,
-        "rank": 116
+        "rank": 120
+      },
+      {
+        "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+        "success": 31,
+        "failure": 38,
+        "total": 69,
+        "successRate": 44.927536231884055,
+        "failureRate": 55.072463768115945,
+        "rank": 121
       },
       {
         "ovseId": "documint",
@@ -1080,7 +1125,16 @@ const BUNDLED_DATA = {
         "total": 68,
         "successRate": 95.58823529411765,
         "failureRate": 4.411764705882353,
-        "rank": 117
+        "rank": 122
+      },
+      {
+        "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+        "success": 23,
+        "failure": 44,
+        "total": 67,
+        "successRate": 34.32835820895522,
+        "failureRate": 65.67164179104478,
+        "rank": 123
       },
       {
         "ovseId": "urn:uidai:client:3i-consulting-private-limited:202608031319",
@@ -1089,16 +1143,7 @@ const BUNDLED_DATA = {
         "total": 66,
         "successRate": 37.878787878787875,
         "failureRate": 62.121212121212125,
-        "rank": 118
-      },
-      {
-        "ovseId": "navadhan",
-        "success": 7,
-        "failure": 59,
-        "total": 66,
-        "successRate": 10.606060606060606,
-        "failureRate": 89.39393939393939,
-        "rank": 119
+        "rank": 124
       },
       {
         "ovseId": "bfhl",
@@ -1107,16 +1152,16 @@ const BUNDLED_DATA = {
         "total": 65,
         "successRate": 69.23076923076923,
         "failureRate": 30.76923076923077,
-        "rank": 120
+        "rank": 125
       },
       {
-        "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
-        "success": 20,
-        "failure": 44,
-        "total": 64,
-        "successRate": 31.25,
-        "failureRate": 68.75,
-        "rank": 121
+        "ovseId": "nict",
+        "success": 37,
+        "failure": 26,
+        "total": 63,
+        "successRate": 58.730158730158735,
+        "failureRate": 41.269841269841265,
+        "rank": 126
       },
       {
         "ovseId": "urn:uidai:client:commissioner-esd-meeseva-telangana:202609174748",
@@ -1125,16 +1170,7 @@ const BUNDLED_DATA = {
         "total": 63,
         "successRate": 17.46031746031746,
         "failureRate": 82.53968253968253,
-        "rank": 122
-      },
-      {
-        "ovseId": "nict",
-        "success": 36,
-        "failure": 26,
-        "total": 62,
-        "successRate": 58.06451612903226,
-        "failureRate": 41.935483870967744,
-        "rank": 123
+        "rank": 127
       },
       {
         "ovseId": "1a2f",
@@ -1143,7 +1179,7 @@ const BUNDLED_DATA = {
         "total": 62,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 124
+        "rank": 128
       },
       {
         "ovseId": "idigicloud",
@@ -1152,7 +1188,7 @@ const BUNDLED_DATA = {
         "total": 61,
         "successRate": 50.81967213114754,
         "failureRate": 49.18032786885246,
-        "rank": 125
+        "rank": 129
       },
       {
         "ovseId": "kwikid",
@@ -1161,7 +1197,7 @@ const BUNDLED_DATA = {
         "total": 58,
         "successRate": 34.48275862068966,
         "failureRate": 65.51724137931035,
-        "rank": 126
+        "rank": 130
       },
       {
         "ovseId": "aespl",
@@ -1170,7 +1206,7 @@ const BUNDLED_DATA = {
         "total": 57,
         "successRate": 21.052631578947366,
         "failureRate": 78.94736842105263,
-        "rank": 127
+        "rank": 131
       },
       {
         "ovseId": "urn:uidai:client:msqube-technology-solutions-private-limited:202611061651",
@@ -1179,7 +1215,7 @@ const BUNDLED_DATA = {
         "total": 56,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 128
+        "rank": 132
       },
       {
         "ovseId": "urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139",
@@ -1188,7 +1224,7 @@ const BUNDLED_DATA = {
         "total": 56,
         "successRate": 7.142857142857142,
         "failureRate": 92.85714285714286,
-        "rank": 129
+        "rank": 133
       },
       {
         "ovseId": "urn:uidai:client:yars-enterprises-private-limited:202608051108",
@@ -1197,7 +1233,7 @@ const BUNDLED_DATA = {
         "total": 55,
         "successRate": 80,
         "failureRate": 20,
-        "rank": 130
+        "rank": 134
       },
       {
         "ovseId": "authbridge",
@@ -1206,7 +1242,7 @@ const BUNDLED_DATA = {
         "total": 55,
         "successRate": 49.09090909090909,
         "failureRate": 50.90909090909091,
-        "rank": 131
+        "rank": 135
       },
       {
         "ovseId": "OR67091845",
@@ -1215,7 +1251,7 @@ const BUNDLED_DATA = {
         "total": 53,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 132
+        "rank": 136
       },
       {
         "ovseId": "ddp",
@@ -1224,7 +1260,7 @@ const BUNDLED_DATA = {
         "total": 51,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 133
+        "rank": 137
       },
       {
         "ovseId": "urn:uidai:client:padmasree-hotels-private-limited:202610094326",
@@ -1233,7 +1269,7 @@ const BUNDLED_DATA = {
         "total": 49,
         "successRate": 8.16326530612245,
         "failureRate": 91.83673469387756,
-        "rank": 134
+        "rank": 138
       },
       {
         "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
@@ -1242,7 +1278,7 @@ const BUNDLED_DATA = {
         "total": 49,
         "successRate": 4.081632653061225,
         "failureRate": 95.91836734693877,
-        "rank": 135
+        "rank": 139
       },
       {
         "ovseId": "urn:uidai:client:doklink-services-private-limited:202609249932",
@@ -1251,7 +1287,7 @@ const BUNDLED_DATA = {
         "total": 49,
         "successRate": 77.55102040816327,
         "failureRate": 22.448979591836736,
-        "rank": 136
+        "rank": 140
       },
       {
         "ovseId": "urn:uidai:client:access-computech-limited:202610269618",
@@ -1260,7 +1296,7 @@ const BUNDLED_DATA = {
         "total": 46,
         "successRate": 47.82608695652174,
         "failureRate": 52.17391304347826,
-        "rank": 137
+        "rank": 141
       },
       {
         "ovseId": "urn:uidai:client:accura-technolabs-private-limited:202609240826",
@@ -1269,7 +1305,7 @@ const BUNDLED_DATA = {
         "total": 46,
         "successRate": 41.30434782608695,
         "failureRate": 58.69565217391305,
-        "rank": 138
+        "rank": 142
       },
       {
         "ovseId": "urn:uidai:client:mizoram-police:202610168520",
@@ -1278,7 +1314,7 @@ const BUNDLED_DATA = {
         "total": 44,
         "successRate": 43.18181818181818,
         "failureRate": 56.81818181818182,
-        "rank": 139
+        "rank": 143
       },
       {
         "ovseId": "urn:uidai:client:atmik-bharat-industries-private-limited:202608127258",
@@ -1287,7 +1323,7 @@ const BUNDLED_DATA = {
         "total": 44,
         "successRate": 54.54545454545454,
         "failureRate": 45.45454545454545,
-        "rank": 140
+        "rank": 144
       },
       {
         "ovseId": "urn:uidai:client:samtechnova-private-limited:202611030176",
@@ -1296,7 +1332,7 @@ const BUNDLED_DATA = {
         "total": 44,
         "successRate": 63.63636363636363,
         "failureRate": 36.36363636363637,
-        "rank": 141
+        "rank": 145
       },
       {
         "ovseId": "veriguard",
@@ -1305,7 +1341,7 @@ const BUNDLED_DATA = {
         "total": 44,
         "successRate": 75,
         "failureRate": 25,
-        "rank": 142
+        "rank": 146
       },
       {
         "ovseId": "urn:uidai:client:earnest-data-analytics-private-limited:202609247533",
@@ -1314,7 +1350,7 @@ const BUNDLED_DATA = {
         "total": 44,
         "successRate": 79.54545454545455,
         "failureRate": 20.454545454545457,
-        "rank": 143
+        "rank": 147
       },
       {
         "ovseId": "urn:uidai:client:enougher-apply-wizz-private-limited:202612109596",
@@ -1323,7 +1359,7 @@ const BUNDLED_DATA = {
         "total": 43,
         "successRate": 11.627906976744185,
         "failureRate": 88.37209302325581,
-        "rank": 144
+        "rank": 148
       },
       {
         "ovseId": "urn:uidai:client:bansal-hotels-and-resorts-private-limited:202608122685",
@@ -1332,7 +1368,7 @@ const BUNDLED_DATA = {
         "total": 43,
         "successRate": 55.81395348837209,
         "failureRate": 44.18604651162791,
-        "rank": 145
+        "rank": 149
       },
       {
         "ovseId": "urn:uidai:client:ican-bpo-private-limited:202608272078",
@@ -1341,7 +1377,7 @@ const BUNDLED_DATA = {
         "total": 41,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 146
+        "rank": 150
       },
       {
         "ovseId": "urn:uidai:client:prabodh-technologies-llp:202610158333",
@@ -1350,7 +1386,7 @@ const BUNDLED_DATA = {
         "total": 41,
         "successRate": 51.21951219512195,
         "failureRate": 48.78048780487805,
-        "rank": 147
+        "rank": 151
       },
       {
         "ovseId": "urn:uidai:client:rollnumber-technologies-private-limited:202606113283",
@@ -1359,7 +1395,7 @@ const BUNDLED_DATA = {
         "total": 40,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 148
+        "rank": 152
       },
       {
         "ovseId": "urn:uidai:client:magic-bus-india-foundation:202610147311",
@@ -1368,7 +1404,7 @@ const BUNDLED_DATA = {
         "total": 40,
         "successRate": 60,
         "failureRate": 40,
-        "rank": 149
+        "rank": 153
       },
       {
         "ovseId": "cgg",
@@ -1377,7 +1413,7 @@ const BUNDLED_DATA = {
         "total": 39,
         "successRate": 30.76923076923077,
         "failureRate": 69.23076923076923,
-        "rank": 150
+        "rank": 154
       },
       {
         "ovseId": "urn:uidai:client:nxfin-technologies-private-limited:202608186786",
@@ -1386,7 +1422,7 @@ const BUNDLED_DATA = {
         "total": 37,
         "successRate": 70.27027027027027,
         "failureRate": 29.72972972972973,
-        "rank": 151
+        "rank": 155
       },
       {
         "ovseId": "vibex",
@@ -1395,7 +1431,7 @@ const BUNDLED_DATA = {
         "total": 36,
         "successRate": 16.666666666666664,
         "failureRate": 83.33333333333334,
-        "rank": 152
+        "rank": 156
       },
       {
         "ovseId": "realtimebiometrics",
@@ -1404,7 +1440,7 @@ const BUNDLED_DATA = {
         "total": 36,
         "successRate": 44.44444444444444,
         "failureRate": 55.55555555555556,
-        "rank": 153
+        "rank": 157
       },
       {
         "ovseId": "vexil",
@@ -1413,7 +1449,7 @@ const BUNDLED_DATA = {
         "total": 35,
         "successRate": 8.571428571428571,
         "failureRate": 91.42857142857143,
-        "rank": 154
+        "rank": 158
       },
       {
         "ovseId": "urn:uidai:client:wml-it-solutions-private-limited:202609246367",
@@ -1422,7 +1458,7 @@ const BUNDLED_DATA = {
         "total": 33,
         "successRate": 45.45454545454545,
         "failureRate": 54.54545454545454,
-        "rank": 155
+        "rank": 159
       },
       {
         "ovseId": "sedax",
@@ -1431,7 +1467,7 @@ const BUNDLED_DATA = {
         "total": 33,
         "successRate": 45.45454545454545,
         "failureRate": 54.54545454545454,
-        "rank": 156
+        "rank": 160
       },
       {
         "ovseId": "urn:uidai:client:mahalaxmi-parivahan-private-limited:202608108563",
@@ -1440,7 +1476,7 @@ const BUNDLED_DATA = {
         "total": 32,
         "successRate": 28.125,
         "failureRate": 71.875,
-        "rank": 157
+        "rank": 161
       },
       {
         "ovseId": "urn:uidai:client:naatchaal-(opc)-private-limited:202607289115",
@@ -1449,7 +1485,7 @@ const BUNDLED_DATA = {
         "total": 31,
         "successRate": 3.225806451612903,
         "failureRate": 96.7741935483871,
-        "rank": 158
+        "rank": 162
       },
       {
         "ovseId": "urn:uidai:client:kiauth-digitech-private-limited:202608274002",
@@ -1458,7 +1494,7 @@ const BUNDLED_DATA = {
         "total": 31,
         "successRate": 45.16129032258064,
         "failureRate": 54.83870967741935,
-        "rank": 159
+        "rank": 163
       },
       {
         "ovseId": "urn:uidai:client:u-turn:202605143353",
@@ -1467,7 +1503,7 @@ const BUNDLED_DATA = {
         "total": 30,
         "successRate": 13.333333333333334,
         "failureRate": 86.66666666666667,
-        "rank": 160
+        "rank": 164
       },
       {
         "ovseId": "urn:uidai:client:openquest-tech-private-limited:202611252972",
@@ -1476,7 +1512,7 @@ const BUNDLED_DATA = {
         "total": 30,
         "successRate": 73.33333333333333,
         "failureRate": 26.666666666666668,
-        "rank": 161
+        "rank": 165
       },
       {
         "ovseId": "urn:uidai:client:sashastra-seema-bal:202606103721",
@@ -1485,7 +1521,7 @@ const BUNDLED_DATA = {
         "total": 30,
         "successRate": 86.66666666666667,
         "failureRate": 13.333333333333334,
-        "rank": 162
+        "rank": 166
       },
       {
         "ovseId": "urn:uidai:client:travdigi-(opc)-private-limited:202609039462",
@@ -1494,7 +1530,7 @@ const BUNDLED_DATA = {
         "total": 29,
         "successRate": 62.06896551724138,
         "failureRate": 37.93103448275862,
-        "rank": 163
+        "rank": 167
       },
       {
         "ovseId": "urn:uidai:client:rmso-services-private-limited:202605187324",
@@ -1503,7 +1539,7 @@ const BUNDLED_DATA = {
         "total": 27,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 164
+        "rank": 168
       },
       {
         "ovseId": "urn:uidai:client:internet-and-mobile-association-of-india:202608053256",
@@ -1512,7 +1548,7 @@ const BUNDLED_DATA = {
         "total": 27,
         "successRate": 77.77777777777779,
         "failureRate": 22.22222222222222,
-        "rank": 165
+        "rank": 169
       },
       {
         "ovseId": "urn:uidai:client:miscot-systems-private-limited:202608031067",
@@ -1521,7 +1557,7 @@ const BUNDLED_DATA = {
         "total": 24,
         "successRate": 20.833333333333336,
         "failureRate": 79.16666666666666,
-        "rank": 166
+        "rank": 170
       },
       {
         "ovseId": "urn:uidai:client:authzen-intelligence-private-limited:202606041024",
@@ -1530,7 +1566,7 @@ const BUNDLED_DATA = {
         "total": 24,
         "successRate": 79.16666666666666,
         "failureRate": 20.833333333333336,
-        "rank": 167
+        "rank": 171
       },
       {
         "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
@@ -1539,7 +1575,7 @@ const BUNDLED_DATA = {
         "total": 23,
         "successRate": 82.6086956521739,
         "failureRate": 17.391304347826086,
-        "rank": 168
+        "rank": 172
       },
       {
         "ovseId": "ltfs",
@@ -1548,7 +1584,7 @@ const BUNDLED_DATA = {
         "total": 23,
         "successRate": 8.695652173913043,
         "failureRate": 91.30434782608695,
-        "rank": 169
+        "rank": 173
       },
       {
         "ovseId": "urn:uidai:client:rurtech-for-arayans-llp:202611039670",
@@ -1557,25 +1593,16 @@ const BUNDLED_DATA = {
         "total": 23,
         "successRate": 65.21739130434783,
         "failureRate": 34.78260869565217,
-        "rank": 170
+        "rank": 174
       },
       {
-        "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-        "success": 13,
-        "failure": 9,
+        "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
+        "success": 0,
+        "failure": 22,
         "total": 22,
-        "successRate": 59.09090909090909,
-        "failureRate": 40.909090909090914,
-        "rank": 171
-      },
-      {
-        "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-        "success": 11,
-        "failure": 11,
-        "total": 22,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 172
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 175
       },
       {
         "ovseId": "urn:uidai:client:mist-it-services-private-limited:202607236224",
@@ -1584,7 +1611,16 @@ const BUNDLED_DATA = {
         "total": 21,
         "successRate": 33.33333333333333,
         "failureRate": 66.66666666666666,
-        "rank": 173
+        "rank": 176
+      },
+      {
+        "ovseId": "public",
+        "success": 0,
+        "failure": 20,
+        "total": 20,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 177
       },
       {
         "ovseId": "AF87538431",
@@ -1593,7 +1629,7 @@ const BUNDLED_DATA = {
         "total": 19,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 174
+        "rank": 178
       },
       {
         "ovseId": "AF73081876",
@@ -1602,7 +1638,7 @@ const BUNDLED_DATA = {
         "total": 19,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 175
+        "rank": 179
       },
       {
         "ovseId": "maxhealthcare",
@@ -1611,7 +1647,7 @@ const BUNDLED_DATA = {
         "total": 19,
         "successRate": 57.89473684210527,
         "failureRate": 42.10526315789473,
-        "rank": 176
+        "rank": 180
       },
       {
         "ovseId": "OR74531879",
@@ -1620,16 +1656,7 @@ const BUNDLED_DATA = {
         "total": 18,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 177
-      },
-      {
-        "ovseId": "public",
-        "success": 0,
-        "failure": 18,
-        "total": 18,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 178
+        "rank": 181
       },
       {
         "ovseId": "urn:uidai:client:zongovita-tech-private-limited:202605220440",
@@ -1638,16 +1665,7 @@ const BUNDLED_DATA = {
         "total": 17,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 179
-      },
-      {
-        "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-        "success": 0,
-        "failure": 17,
-        "total": 17,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 180
+        "rank": 182
       },
       {
         "ovseId": "urn:uidai:client:utkarsh-khare:202610265264",
@@ -1656,7 +1674,7 @@ const BUNDLED_DATA = {
         "total": 16,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 181
+        "rank": 183
       },
       {
         "ovseId": "AF98028480",
@@ -1665,7 +1683,7 @@ const BUNDLED_DATA = {
         "total": 16,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 182
+        "rank": 184
       },
       {
         "ovseId": "golucky",
@@ -1674,7 +1692,7 @@ const BUNDLED_DATA = {
         "total": 16,
         "successRate": 87.5,
         "failureRate": 12.5,
-        "rank": 183
+        "rank": 185
       },
       {
         "ovseId": "202606041974",
@@ -1683,7 +1701,7 @@ const BUNDLED_DATA = {
         "total": 15,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 184
+        "rank": 186
       },
       {
         "ovseId": "urn:uidai:client:bharat-sanyasi-board:202612109555",
@@ -1692,7 +1710,7 @@ const BUNDLED_DATA = {
         "total": 15,
         "successRate": 20,
         "failureRate": 80,
-        "rank": 185
+        "rank": 187
       },
       {
         "ovseId": "202609036112",
@@ -1701,7 +1719,7 @@ const BUNDLED_DATA = {
         "total": 15,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 186
+        "rank": 188
       },
       {
         "ovseId": "AR74531879",
@@ -1710,7 +1728,7 @@ const BUNDLED_DATA = {
         "total": 14,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 187
+        "rank": 189
       },
       {
         "ovseId": "urn:uidai:client:adecco-india-private-limited:202612095298",
@@ -1719,16 +1737,7 @@ const BUNDLED_DATA = {
         "total": 14,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 188
-      },
-      {
-        "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-        "success": 11,
-        "failure": 3,
-        "total": 14,
-        "successRate": 78.57142857142857,
-        "failureRate": 21.428571428571427,
-        "rank": 189
+        "rank": 190
       },
       {
         "ovseId": "AF74531879",
@@ -1737,7 +1746,7 @@ const BUNDLED_DATA = {
         "total": 14,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 190
+        "rank": 191
       },
       {
         "ovseId": "urn:uidai:client:state-crime-records-bureau:202609141512",
@@ -1746,7 +1755,7 @@ const BUNDLED_DATA = {
         "total": 14,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 191
+        "rank": 192
       },
       {
         "ovseId": "202609177828",
@@ -1755,19 +1764,10 @@ const BUNDLED_DATA = {
         "total": 14,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 192
-      },
-      {
-        "ovseId": "202611177252",
-        "success": 0,
-        "failure": 14,
-        "total": 14,
-        "successRate": 0,
-        "failureRate": 100,
         "rank": 193
       },
       {
-        "ovseId": "AF30151403",
+        "ovseId": "202611177252",
         "success": 0,
         "failure": 14,
         "total": 14,
@@ -1776,7 +1776,7 @@ const BUNDLED_DATA = {
         "rank": 194
       },
       {
-        "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113",
+        "ovseId": "AF30151403",
         "success": 0,
         "failure": 14,
         "total": 14,
@@ -1785,7 +1785,7 @@ const BUNDLED_DATA = {
         "rank": 195
       },
       {
-        "ovseId": "urn:uidai:client:uidai:202603304905",
+        "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113",
         "success": 0,
         "failure": 14,
         "total": 14,
@@ -1794,13 +1794,40 @@ const BUNDLED_DATA = {
         "rank": 196
       },
       {
+        "ovseId": "urn:uidai:client:uidai:202603304905",
+        "success": 0,
+        "failure": 14,
+        "total": 14,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 197
+      },
+      {
+        "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+        "success": 6,
+        "failure": 8,
+        "total": 14,
+        "successRate": 42.857142857142854,
+        "failureRate": 57.14285714285714,
+        "rank": 198
+      },
+      {
         "ovseId": "DEMO-CLIENT",
         "success": 0,
         "failure": 13,
         "total": 13,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 197
+        "rank": 199
+      },
+      {
+        "ovseId": "urn:uidai:client:verismart:202612218516",
+        "success": 4,
+        "failure": 9,
+        "total": 13,
+        "successRate": 30.76923076923077,
+        "failureRate": 69.23076923076923,
+        "rank": 200
       },
       {
         "ovseId": "AF88835766",
@@ -1809,7 +1836,7 @@ const BUNDLED_DATA = {
         "total": 13,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 198
+        "rank": 201
       },
       {
         "ovseId": "urn:uidai:client:fr8-india-private-limited:202609177281",
@@ -1818,7 +1845,7 @@ const BUNDLED_DATA = {
         "total": 13,
         "successRate": 69.23076923076923,
         "failureRate": 30.76923076923077,
-        "rank": 199
+        "rank": 202
       },
       {
         "ovseId": "urn:uidai:client:flix-solutions-private-limited:202608140865",
@@ -1827,7 +1854,7 @@ const BUNDLED_DATA = {
         "total": 12,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 200
+        "rank": 203
       },
       {
         "ovseId": "urn:uidai:client:intellilabs-techno-solutions-private-limited:202610019646",
@@ -1836,7 +1863,7 @@ const BUNDLED_DATA = {
         "total": 12,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 201
+        "rank": 204
       },
       {
         "ovseId": "urn:uidai:client:sarmar-infotech-private-limited:202610163615",
@@ -1845,7 +1872,7 @@ const BUNDLED_DATA = {
         "total": 12,
         "successRate": 91.66666666666666,
         "failureRate": 8.333333333333332,
-        "rank": 202
+        "rank": 205
       },
       {
         "ovseId": "urn:uidai:client:telangana-medical-council:202612182423",
@@ -1854,7 +1881,7 @@ const BUNDLED_DATA = {
         "total": 12,
         "successRate": 25,
         "failureRate": 75,
-        "rank": 203
+        "rank": 206
       },
       {
         "ovseId": "AF27680312",
@@ -1863,7 +1890,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 204
+        "rank": 207
       },
       {
         "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
@@ -1872,7 +1899,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 72.72727272727273,
         "failureRate": 27.27272727272727,
-        "rank": 205
+        "rank": 208
       },
       {
         "ovseId": "urn:uidai:client:biometrik-systems-private-limited:202608124806",
@@ -1881,7 +1908,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 206
+        "rank": 209
       },
       {
         "ovseId": "202611261268",
@@ -1890,7 +1917,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 207
+        "rank": 210
       },
       {
         "ovseId": "seculogix",
@@ -1899,7 +1926,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 208
+        "rank": 211
       },
       {
         "ovseId": "avigma",
@@ -1908,7 +1935,7 @@ const BUNDLED_DATA = {
         "total": 11,
         "successRate": 9.090909090909092,
         "failureRate": 90.9090909090909,
-        "rank": 209
+        "rank": 212
       },
       {
         "ovseId": "urn:uidai:client:swastik-enterprises:202610153599",
@@ -1917,7 +1944,7 @@ const BUNDLED_DATA = {
         "total": 10,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 210
+        "rank": 213
       },
       {
         "ovseId": "719436497430",
@@ -1926,7 +1953,7 @@ const BUNDLED_DATA = {
         "total": 10,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 211
+        "rank": 214
       },
       {
         "ovseId": "urn:uidai:client:neeyamo-enterprise-solutions-private-limited:202608036512",
@@ -1935,7 +1962,7 @@ const BUNDLED_DATA = {
         "total": 10,
         "successRate": 20,
         "failureRate": 80,
-        "rank": 212
+        "rank": 215
       },
       {
         "ovseId": "makspay",
@@ -1944,7 +1971,7 @@ const BUNDLED_DATA = {
         "total": 10,
         "successRate": 60,
         "failureRate": 40,
-        "rank": 213
+        "rank": 216
       },
       {
         "ovseId": "202608105382",
@@ -1953,7 +1980,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 214
+        "rank": 217
       },
       {
         "ovseId": "2610163901",
@@ -1962,7 +1989,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 215
+        "rank": 218
       },
       {
         "ovseId": "urn:uidai:client:lilac-professional-services-(opc)-private-limited:202609172802",
@@ -1971,7 +1998,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 216
+        "rank": 219
       },
       {
         "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
@@ -1980,7 +2007,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 217
+        "rank": 220
       },
       {
         "ovseId": "mccia",
@@ -1989,7 +2016,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 218
+        "rank": 221
       },
       {
         "ovseId": "securex",
@@ -1998,7 +2025,7 @@ const BUNDLED_DATA = {
         "total": 9,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 219
+        "rank": 222
       },
       {
         "ovseId": "268894069799",
@@ -2007,7 +2034,7 @@ const BUNDLED_DATA = {
         "total": 8,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 220
+        "rank": 223
       },
       {
         "ovseId": "coreshield-technologies-private-limited:202607226544",
@@ -2016,7 +2043,7 @@ const BUNDLED_DATA = {
         "total": 8,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 221
+        "rank": 224
       },
       {
         "ovseId": "urn:uidai:client:eventshook-private-limited:202608108045",
@@ -2025,7 +2052,7 @@ const BUNDLED_DATA = {
         "total": 8,
         "successRate": 25,
         "failureRate": 75,
-        "rank": 222
+        "rank": 225
       },
       {
         "ovseId": "urn:uidai:client:coreshield-technologies-private-limited:202607226544",
@@ -2034,7 +2061,7 @@ const BUNDLED_DATA = {
         "total": 8,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 223
+        "rank": 226
       },
       {
         "ovseId": "OR41267593",
@@ -2043,7 +2070,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 224
+        "rank": 227
       },
       {
         "ovseId": "OR37482910",
@@ -2052,7 +2079,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 225
+        "rank": 228
       },
       {
         "ovseId": "POC-AC-VALUE",
@@ -2061,7 +2088,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 226
+        "rank": 229
       },
       {
         "ovseId": "MSQUBE_DEMO_CLIENT",
@@ -2070,7 +2097,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 227
+        "rank": 230
       },
       {
         "ovseId": "urn:uidai:client:nativegems-private-limited:202611043910",
@@ -2079,7 +2106,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 228
+        "rank": 231
       },
       {
         "ovseId": "202607131364",
@@ -2088,7 +2115,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 229
+        "rank": 232
       },
       {
         "ovseId": "202606306133",
@@ -2097,7 +2124,7 @@ const BUNDLED_DATA = {
         "total": 7,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 230
+        "rank": 233
       },
       {
         "ovseId": "karza",
@@ -2106,7 +2133,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 231
+        "rank": 234
       },
       {
         "ovseId": "urn:uidai:client:perfect-finsec-private-limited:202610166102",
@@ -2115,7 +2142,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 33.33333333333333,
         "failureRate": 66.66666666666666,
-        "rank": 232
+        "rank": 235
       },
       {
         "ovseId": "urn:uidai:client:surety-telco-private-limited:202606224542",
@@ -2124,7 +2151,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 33.33333333333333,
         "failureRate": 66.66666666666666,
-        "rank": 233
+        "rank": 236
       },
       {
         "ovseId": "CONFIGURE_ENTITY_CODE",
@@ -2133,7 +2160,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 234
+        "rank": 237
       },
       {
         "ovseId": "urn:uidai:client:maxworth-electronic-systems-private-limited:202608256362",
@@ -2142,7 +2169,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 50,
         "failureRate": 50,
-        "rank": 235
+        "rank": 238
       },
       {
         "ovseId": "Hyperverge",
@@ -2151,7 +2178,7 @@ const BUNDLED_DATA = {
         "total": 6,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 236
+        "rank": 239
       },
       {
         "ovseId": "393862529910",
@@ -2160,7 +2187,7 @@ const BUNDLED_DATA = {
         "total": 5,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 237
+        "rank": 240
       },
       {
         "ovseId": "urn:uidai:client:enougher-apply-wizz-private-limited:2026121XXXXX",
@@ -2169,37 +2196,10 @@ const BUNDLED_DATA = {
         "total": 5,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 238
-      },
-      {
-        "ovseId": "TESTONLY",
-        "success": 0,
-        "failure": 5,
-        "total": 5,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 239
-      },
-      {
-        "ovseId": "TESTCLIENT",
-        "success": 0,
-        "failure": 5,
-        "total": 5,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 240
-      },
-      {
-        "ovseId": "commissioner-esd-meeseva-telangana:202609174748",
-        "success": 0,
-        "failure": 5,
-        "total": 5,
-        "successRate": 0,
-        "failureRate": 100,
         "rank": 241
       },
       {
-        "ovseId": "hi",
+        "ovseId": "TESTONLY",
         "success": 0,
         "failure": 5,
         "total": 5,
@@ -2208,7 +2208,7 @@ const BUNDLED_DATA = {
         "rank": 242
       },
       {
-        "ovseId": "uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586",
+        "ovseId": "TESTCLIENT",
         "success": 0,
         "failure": 5,
         "total": 5,
@@ -2217,34 +2217,34 @@ const BUNDLED_DATA = {
         "rank": 243
       },
       {
-        "ovseId": "dexit_AC",
+        "ovseId": "commissioner-esd-meeseva-telangana:202609174748",
         "success": 0,
-        "failure": 4,
-        "total": 4,
+        "failure": 5,
+        "total": 5,
         "successRate": 0,
         "failureRate": 100,
         "rank": 244
       },
       {
-        "ovseId": "000urn:uidai:client:assam-police:202606026852",
+        "ovseId": "hi",
         "success": 0,
-        "failure": 4,
-        "total": 4,
+        "failure": 5,
+        "total": 5,
         "successRate": 0,
         "failureRate": 100,
         "rank": 245
       },
       {
-        "ovseId": "hindon-mercantile-limited:202608105382",
+        "ovseId": "uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586",
         "success": 0,
-        "failure": 4,
-        "total": 4,
+        "failure": 5,
+        "total": 5,
         "successRate": 0,
         "failureRate": 100,
         "rank": 246
       },
       {
-        "ovseId": "urn:uidai:client:mock-dev:000000000000",
+        "ovseId": "dexit_AC",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2253,7 +2253,7 @@ const BUNDLED_DATA = {
         "rank": 247
       },
       {
-        "ovseId": "MOCK-OVSE-001",
+        "ovseId": "000urn:uidai:client:assam-police:202606026852",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2262,7 +2262,7 @@ const BUNDLED_DATA = {
         "rank": 248
       },
       {
-        "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
+        "ovseId": "hindon-mercantile-limited:202608105382",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2271,7 +2271,7 @@ const BUNDLED_DATA = {
         "rank": 249
       },
       {
-        "ovseId": "YOUR_OVSE_CLIENT_ID",
+        "ovseId": "urn:uidai:client:mock-dev:000000000000",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2280,7 +2280,7 @@ const BUNDLED_DATA = {
         "rank": 250
       },
       {
-        "ovseId": "veetechnologies",
+        "ovseId": "MOCK-OVSE-001",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2289,7 +2289,7 @@ const BUNDLED_DATA = {
         "rank": 251
       },
       {
-        "ovseId": "urn:uidai:client:syncro1-private-limited:202611175462",
+        "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
         "success": 0,
         "failure": 4,
         "total": 4,
@@ -2298,43 +2298,43 @@ const BUNDLED_DATA = {
         "rank": 252
       },
       {
-        "ovseId": "dexit_ac",
+        "ovseId": "YOUR_OVSE_CLIENT_ID",
         "success": 0,
-        "failure": 3,
-        "total": 3,
+        "failure": 4,
+        "total": 4,
         "successRate": 0,
         "failureRate": 100,
         "rank": 253
       },
       {
-        "ovseId": "your_client_id",
+        "ovseId": "veetechnologies",
         "success": 0,
-        "failure": 3,
-        "total": 3,
+        "failure": 4,
+        "total": 4,
         "successRate": 0,
         "failureRate": 100,
         "rank": 254
       },
       {
-        "ovseId": "urn:uidai:client:assam-police:202606",
+        "ovseId": "urn:uidai:client:syncro1-private-limited:202611175462",
         "success": 0,
-        "failure": 3,
-        "total": 3,
+        "failure": 4,
+        "total": 4,
         "successRate": 0,
         "failureRate": 100,
         "rank": 255
       },
       {
-        "ovseId": "OVSE_CLIENT_ID_PLACEHOLDER",
-        "success": 0,
+        "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+        "success": 1,
         "failure": 3,
-        "total": 3,
-        "successRate": 0,
-        "failureRate": 100,
+        "total": 4,
+        "successRate": 25,
+        "failureRate": 75,
         "rank": 256
       },
       {
-        "ovseId": "AF61962134",
+        "ovseId": "dexit_ac",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2343,7 +2343,7 @@ const BUNDLED_DATA = {
         "rank": 257
       },
       {
-        "ovseId": "202607233586",
+        "ovseId": "your_client_id",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2352,7 +2352,7 @@ const BUNDLED_DATA = {
         "rank": 258
       },
       {
-        "ovseId": "AF85418916",
+        "ovseId": "urn:uidai:client:assam-police:202606",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2361,7 +2361,7 @@ const BUNDLED_DATA = {
         "rank": 259
       },
       {
-        "ovseId": "urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846",
+        "ovseId": "OVSE_CLIENT_ID_PLACEHOLDER",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2370,7 +2370,7 @@ const BUNDLED_DATA = {
         "rank": 260
       },
       {
-        "ovseId": "demo-client-id",
+        "ovseId": "AF61962134",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2379,7 +2379,7 @@ const BUNDLED_DATA = {
         "rank": 261
       },
       {
-        "ovseId": "AF49129919",
+        "ovseId": "202607233586",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2388,7 +2388,7 @@ const BUNDLED_DATA = {
         "rank": 262
       },
       {
-        "ovseId": "urn:uidai:client:yuvaan-infotech:202608148688",
+        "ovseId": "AF85418916",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2397,7 +2397,7 @@ const BUNDLED_DATA = {
         "rank": 263
       },
       {
-        "ovseId": "vidal",
+        "ovseId": "urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846",
         "success": 0,
         "failure": 3,
         "total": 3,
@@ -2406,1460 +2406,31 @@ const BUNDLED_DATA = {
         "rank": 264
       },
       {
-        "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
-        "success": 1,
-        "failure": 2,
+        "ovseId": "demo-client-id",
+        "success": 0,
+        "failure": 3,
         "total": 3,
-        "successRate": 33.33333333333333,
-        "failureRate": 66.66666666666666,
+        "successRate": 0,
+        "failureRate": 100,
         "rank": 265
       },
       {
-        "ovseId": "dummy_ac",
+        "ovseId": "AF49129919",
         "success": 0,
-        "failure": 2,
-        "total": 2,
+        "failure": 3,
+        "total": 3,
         "successRate": 0,
         "failureRate": 100,
         "rank": 266
       },
       {
-        "ovseId": "vvv",
+        "ovseId": "urn:uidai:client:yuvaan-infotech:202608148688",
         "success": 0,
-        "failure": 2,
-        "total": 2,
+        "failure": 3,
+        "total": 3,
         "successRate": 0,
         "failureRate": 100,
         "rank": 267
-      },
-      {
-        "ovseId": "xxx",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 268
-      },
-      {
-        "ovseId": "AF34073304",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 269
-      },
-      {
-        "ovseId": "demo",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 270
-      },
-      {
-        "ovseId": "dev-ac",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 271
-      },
-      {
-        "ovseId": "202608031067",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 272
-      },
-      {
-        "ovseId": "TOPA",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 273
-      },
-      {
-        "ovseId": "null",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 274
-      },
-      {
-        "ovseId": "OR11274063",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 275
-      },
-      {
-        "ovseId": "finanalyz-technologies-private-limited:202606306133",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 276
-      },
-      {
-        "ovseId": "UNREGISTEREDTEST",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 277
-      },
-      {
-        "ovseId": "559930556683",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 278
-      },
-      {
-        "ovseId": "<your ac>",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 279
-      },
-      {
-        "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:202606106113",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 280
-      },
-      {
-        "ovseId": "123456789",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 281
-      },
-      {
-        "ovseId": "OR43496460",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 282
-      },
-      {
-        "ovseId": "urn:uidai:client:carelane-health-private-limited:202612095127",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 283
-      },
-      {
-        "ovseId": "275577371119",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 284
-      },
-      {
-        "ovseId": "${UIDAI_CLIENT_ID}",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 285
-      },
-      {
-        "ovseId": "0000",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 286
-      },
-      {
-        "ovseId": "POC-AC-V1",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 287
-      },
-      {
-        "ovseId": "x509_san_dns:pehchaanstage.uidai.gov.in",
-        "success": 0,
-        "failure": 2,
-        "total": 2,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 288
-      },
-      {
-        "ovseId": "idfy",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 289
-      },
-      {
-        "ovseId": "test_client",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 290
-      },
-      {
-        "ovseId": "202606036260",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 291
-      },
-      {
-        "ovseId": "urn:uidai:client:life-insurance-corporation-of-india",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 292
-      },
-      {
-        "ovseId": "AF53818386",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 293
-      },
-      {
-        "ovseId": "dhiway            # UIDAI-issued client ID",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 294
-      },
-      {
-        "ovseId": "inverix-innovations-private-limited:202607131364",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 295
-      },
-      {
-        "ovseId": "74531879",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 296
-      },
-      {
-        "ovseId": "OR61962134",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 297
-      },
-      {
-        "ovseId": "POC1",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 298
-      },
-      {
-        "ovseId": "biometrik-systems-private-limited:202608124806",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 299
-      },
-      {
-        "ovseId": "REPLACE_WITH_YOUR_OVSE_CLIENT_ID",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 300
-      },
-      {
-        "ovseId": "123",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 301
-      },
-      {
-        "ovseId": "OvseConfig.OVSE_ID",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 302
-      },
-      {
-        "ovseId": "perfios_karza",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 303
-      },
-      {
-        "ovseId": "202609174748",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 304
-      },
-      {
-        "ovseId": "OR85418916",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 305
-      },
-      {
-        "ovseId": "urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 306
-      },
-      {
-        "ovseId": "POC-AC-V5",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 307
-      },
-      {
-        "ovseId": "202609176227",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 308
-      },
-      {
-        "ovseId": "AF34083698",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 309
-      },
-      {
-        "ovseId": "urn::client::igrmaharashtra.gov.in::202609036112",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 310
-      },
-      {
-        "ovseId": "urn::client::igrmaharashtra.gov.in::6112",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 311
-      },
-      {
-        "ovseId": "TESTAC",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 312
-      },
-      {
-        "ovseId": "urn:uidai:client:local:ovse-qr-portal",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 313
-      },
-      {
-        "ovseId": "SIMULATOR",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 314
-      },
-      {
-        "ovseId": "202611061651",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 315
-      },
-      {
-        "ovseId": "205824121652",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 316
-      },
-      {
-        "ovseId": "Ο R 0 5 9 8 5 5 9 1",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 317
-      },
-      {
-        "ovseId": "ΟR0598559",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 318
-      },
-      {
-        "ovseId": "AF70074650",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 319
-      },
-      {
-        "ovseId": "Pending",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 320
-      },
-      {
-        "ovseId": "YOUR_CLIENT_ID_HERE",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 321
-      },
-      {
-        "ovseId": "VHC",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 322
-      },
-      {
-        "ovseId": "VHMEDCARE",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 323
-      },
-      {
-        "ovseId": "VIDAL",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 324
-      },
-      {
-        "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 325
-      },
-      {
-        "ovseId": "vhspl",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 326
-      },
-      {
-        "ovseId": "vidal-healthcare-services-private-limited",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 327
-      },
-      {
-        "ovseId": "vidal-healthcare-services-private-limited:202611048980",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 328
-      },
-      {
-        "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 329
-      }
-    ],
-    "map": {},
-    "top5": [
-      {
-        "ovseId": "SelectiveShare",
-        "success": 4563817,
-        "failure": 514,
-        "total": 4564331,
-        "successRate": 99.98873876587828,
-        "failureRate": 0.011261234121714661,
-        "rank": 1
-      },
-      {
-        "ovseId": "tspolice",
-        "success": 645218,
-        "failure": 1603493,
-        "total": 2248711,
-        "successRate": 28.69279333805011,
-        "failureRate": 71.30720666194989,
-        "rank": 2
-      },
-      {
-        "ovseId": "000",
-        "success": 1219015,
-        "failure": 1331,
-        "total": 1220346,
-        "successRate": 99.89093257158216,
-        "failureRate": 0.10906742841784214,
-        "rank": 3
-      },
-      {
-        "ovseId": "urbancompany",
-        "success": 224093,
-        "failure": 167947,
-        "total": 392040,
-        "successRate": 57.16074890317314,
-        "failureRate": 42.83925109682685,
-        "rank": 4
-      },
-      {
-        "ovseId": "gridlines",
-        "success": 41093,
-        "failure": 34834,
-        "total": 75927,
-        "successRate": 54.1217221805155,
-        "failureRate": 45.8782778194845,
-        "rank": 5
-      }
-    ],
-    "top10": [
-      {
-        "ovseId": "SelectiveShare",
-        "success": 4563817,
-        "failure": 514,
-        "total": 4564331,
-        "successRate": 99.98873876587828,
-        "failureRate": 0.011261234121714661,
-        "rank": 1
-      },
-      {
-        "ovseId": "tspolice",
-        "success": 645218,
-        "failure": 1603493,
-        "total": 2248711,
-        "successRate": 28.69279333805011,
-        "failureRate": 71.30720666194989,
-        "rank": 2
-      },
-      {
-        "ovseId": "000",
-        "success": 1219015,
-        "failure": 1331,
-        "total": 1220346,
-        "successRate": 99.89093257158216,
-        "failureRate": 0.10906742841784214,
-        "rank": 3
-      },
-      {
-        "ovseId": "urbancompany",
-        "success": 224093,
-        "failure": 167947,
-        "total": 392040,
-        "successRate": 57.16074890317314,
-        "failureRate": 42.83925109682685,
-        "rank": 4
-      },
-      {
-        "ovseId": "gridlines",
-        "success": 41093,
-        "failure": 34834,
-        "total": 75927,
-        "successRate": 54.1217221805155,
-        "failureRate": 45.8782778194845,
-        "rank": 5
-      },
-      {
-        "ovseId": "tnmc",
-        "success": 49111,
-        "failure": 23396,
-        "total": 72507,
-        "successRate": 67.73277062904272,
-        "failureRate": 32.26722937095728,
-        "rank": 6
-      },
-      {
-        "ovseId": "procam",
-        "success": 43996,
-        "failure": 15567,
-        "total": 59563,
-        "successRate": 73.86464751607542,
-        "failureRate": 26.135352483924585,
-        "rank": 7
-      },
-      {
-        "ovseId": "protean",
-        "success": 43598,
-        "failure": 3096,
-        "total": 46694,
-        "successRate": 93.36959780699875,
-        "failureRate": 6.630402193001242,
-        "rank": 8
-      },
-      {
-        "ovseId": "arattai",
-        "success": 28333,
-        "failure": 13926,
-        "total": 42259,
-        "successRate": 67.04607302586432,
-        "failureRate": 32.95392697413569,
-        "rank": 9
-      },
-      {
-        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-        "success": 13643,
-        "failure": 19677,
-        "total": 33320,
-        "successRate": 40.945378151260506,
-        "failureRate": 59.054621848739494,
-        "rank": 10
-      }
-    ]
-  },
-  "weekly": {
-    "totalTx": 494444,
-    "totalSuccess": 475449,
-    "totalFailure": 18995,
-    "successRate": 96.15831115353811,
-    "failureRate": 3.8416888464618846,
-    "uniqueCount": 84,
-    "registeredCount": 109,
-    "list": [
-      {
-        "ovseId": "SelectiveShare",
-        "success": 450937,
-        "failure": 1,
-        "total": 450938,
-        "successRate": 99.99977824002413,
-        "failureRate": 0.0002217599758725146,
-        "rank": 1
-      },
-      {
-        "ovseId": "urbancompany",
-        "success": 6710,
-        "failure": 6026,
-        "total": 12736,
-        "successRate": 52.68530150753769,
-        "failureRate": 47.31469849246231,
-        "rank": 2
-      },
-      {
-        "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-        "success": 1757,
-        "failure": 2531,
-        "total": 4288,
-        "successRate": 40.97481343283582,
-        "failureRate": 59.02518656716418,
-        "rank": 3
-      },
-      {
-        "ovseId": "gridlines",
-        "success": 1592,
-        "failure": 1410,
-        "total": 3002,
-        "successRate": 53.03131245836109,
-        "failureRate": 46.96868754163891,
-        "rank": 4
-      },
-      {
-        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-        "success": 1362,
-        "failure": 1470,
-        "total": 2832,
-        "successRate": 48.09322033898305,
-        "failureRate": 51.90677966101694,
-        "rank": 5
-      },
-      {
-        "ovseId": "surepass",
-        "success": 1240,
-        "failure": 1293,
-        "total": 2533,
-        "successRate": 48.95380971180418,
-        "failureRate": 51.04619028819582,
-        "rank": 6
-      },
-      {
-        "ovseId": "protean",
-        "success": 2091,
-        "failure": 111,
-        "total": 2202,
-        "successRate": 94.95912806539509,
-        "failureRate": 5.040871934604905,
-        "rank": 7
-      },
-      {
-        "ovseId": "tnmc",
-        "success": 1262,
-        "failure": 918,
-        "total": 2180,
-        "successRate": 57.88990825688073,
-        "failureRate": 42.11009174311926,
-        "rank": 8
-      },
-      {
-        "ovseId": "dexit",
-        "success": 1210,
-        "failure": 757,
-        "total": 1967,
-        "successRate": 61.51499745805795,
-        "failureRate": 38.485002541942045,
-        "rank": 9
-      },
-      {
-        "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-        "success": 1304,
-        "failure": 652,
-        "total": 1956,
-        "successRate": 66.66666666666666,
-        "failureRate": 33.33333333333333,
-        "rank": 10
-      },
-      {
-        "ovseId": "arattai",
-        "success": 1074,
-        "failure": 765,
-        "total": 1839,
-        "successRate": 58.40130505709625,
-        "failureRate": 41.598694942903755,
-        "rank": 11
-      },
-      {
-        "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-        "success": 1129,
-        "failure": 708,
-        "total": 1837,
-        "successRate": 61.45890038105607,
-        "failureRate": 38.54109961894393,
-        "rank": 12
-      },
-      {
-        "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-        "success": 673,
-        "failure": 357,
-        "total": 1030,
-        "successRate": 65.33980582524272,
-        "failureRate": 34.66019417475728,
-        "rank": 13
-      },
-      {
-        "ovseId": "vsign",
-        "success": 725,
-        "failure": 88,
-        "total": 813,
-        "successRate": 89.17589175891759,
-        "failureRate": 10.824108241082412,
-        "rank": 14
-      },
-      {
-        "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-        "success": 266,
-        "failure": 257,
-        "total": 523,
-        "successRate": 50.860420650095605,
-        "failureRate": 49.1395793499044,
-        "rank": 15
-      },
-      {
-        "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-        "success": 237,
-        "failure": 171,
-        "total": 408,
-        "successRate": 58.08823529411765,
-        "failureRate": 41.911764705882355,
-        "rank": 16
-      },
-      {
-        "ovseId": "trustt",
-        "success": 283,
-        "failure": 81,
-        "total": 364,
-        "successRate": 77.74725274725274,
-        "failureRate": 22.252747252747252,
-        "rank": 17
-      },
-      {
-        "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-        "success": 159,
-        "failure": 184,
-        "total": 343,
-        "successRate": 46.35568513119534,
-        "failureRate": 53.64431486880466,
-        "rank": 18
-      },
-      {
-        "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-        "success": 180,
-        "failure": 95,
-        "total": 275,
-        "successRate": 65.45454545454545,
-        "failureRate": 34.54545454545455,
-        "rank": 19
-      },
-      {
-        "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-        "success": 206,
-        "failure": 34,
-        "total": 240,
-        "successRate": 85.83333333333333,
-        "failureRate": 14.166666666666666,
-        "rank": 20
-      },
-      {
-        "ovseId": "novelpatterns",
-        "success": 157,
-        "failure": 77,
-        "total": 234,
-        "successRate": 67.09401709401709,
-        "failureRate": 32.9059829059829,
-        "rank": 21
-      },
-      {
-        "ovseId": "(Blank / Unknown)",
-        "success": 0,
-        "failure": 226,
-        "total": 226,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 22
-      },
-      {
-        "ovseId": "procam",
-        "success": 115,
-        "failure": 73,
-        "total": 188,
-        "successRate": 61.170212765957444,
-        "failureRate": 38.82978723404255,
-        "rank": 23
-      },
-      {
-        "ovseId": "dreamcast",
-        "success": 50,
-        "failure": 86,
-        "total": 136,
-        "successRate": 36.76470588235294,
-        "failureRate": 63.23529411764706,
-        "rank": 24
-      },
-      {
-        "ovseId": "cisf",
-        "success": 79,
-        "failure": 31,
-        "total": 110,
-        "successRate": 71.81818181818181,
-        "failureRate": 28.18181818181818,
-        "rank": 25
-      },
-      {
-        "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
-        "success": 42,
-        "failure": 50,
-        "total": 92,
-        "successRate": 45.65217391304348,
-        "failureRate": 54.347826086956516,
-        "rank": 26
-      },
-      {
-        "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-        "success": 43,
-        "failure": 43,
-        "total": 86,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 27
-      },
-      {
-        "ovseId": "urn:uidai:client:paynearby:08092026",
-        "success": 58,
-        "failure": 22,
-        "total": 80,
-        "successRate": 72.5,
-        "failureRate": 27.500000000000004,
-        "rank": 28
-      },
-      {
-        "ovseId": "truscholar",
-        "success": 59,
-        "failure": 17,
-        "total": 76,
-        "successRate": 77.63157894736842,
-        "failureRate": 22.36842105263158,
-        "rank": 29
-      },
-      {
-        "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-        "success": 28,
-        "failure": 46,
-        "total": 74,
-        "successRate": 37.83783783783784,
-        "failureRate": 62.16216216216216,
-        "rank": 30
-      },
-      {
-        "ovseId": "000",
-        "success": 37,
-        "failure": 19,
-        "total": 56,
-        "successRate": 66.07142857142857,
-        "failureRate": 33.92857142857143,
-        "rank": 31
-      },
-      {
-        "ovseId": "entityiq",
-        "success": 22,
-        "failure": 29,
-        "total": 51,
-        "successRate": 43.13725490196079,
-        "failureRate": 56.86274509803921,
-        "rank": 32
-      },
-      {
-        "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-        "success": 14,
-        "failure": 29,
-        "total": 43,
-        "successRate": 32.55813953488372,
-        "failureRate": 67.44186046511628,
-        "rank": 33
-      },
-      {
-        "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-        "success": 11,
-        "failure": 32,
-        "total": 43,
-        "successRate": 25.581395348837212,
-        "failureRate": 74.4186046511628,
-        "rank": 34
-      },
-      {
-        "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-        "success": 21,
-        "failure": 22,
-        "total": 43,
-        "successRate": 48.837209302325576,
-        "failureRate": 51.162790697674424,
-        "rank": 35
-      },
-      {
-        "ovseId": "ooru_digital",
-        "success": 37,
-        "failure": 5,
-        "total": 42,
-        "successRate": 88.09523809523809,
-        "failureRate": 11.904761904761903,
-        "rank": 36
-      },
-      {
-        "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-        "success": 10,
-        "failure": 30,
-        "total": 40,
-        "successRate": 25,
-        "failureRate": 75,
-        "rank": 37
-      },
-      {
-        "ovseId": "navadhan",
-        "success": 7,
-        "failure": 31,
-        "total": 38,
-        "successRate": 18.421052631578945,
-        "failureRate": 81.57894736842105,
-        "rank": 38
-      },
-      {
-        "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
-        "success": 1,
-        "failure": 26,
-        "total": 27,
-        "successRate": 3.7037037037037033,
-        "failureRate": 96.29629629629629,
-        "rank": 39
-      },
-      {
-        "ovseId": "secureedge",
-        "success": 14,
-        "failure": 11,
-        "total": 25,
-        "successRate": 56.00000000000001,
-        "failureRate": 44,
-        "rank": 40
-      },
-      {
-        "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
-        "success": 19,
-        "failure": 4,
-        "total": 23,
-        "successRate": 82.6086956521739,
-        "failureRate": 17.391304347826086,
-        "rank": 41
-      },
-      {
-        "ovseId": "ebitaus",
-        "success": 19,
-        "failure": 3,
-        "total": 22,
-        "successRate": 86.36363636363636,
-        "failureRate": 13.636363636363635,
-        "rank": 42
-      },
-      {
-        "ovseId": "isolve",
-        "success": 21,
-        "failure": 0,
-        "total": 21,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 43
-      },
-      {
-        "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-        "success": 0,
-        "failure": 17,
-        "total": 17,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 44
-      },
-      {
-        "ovseId": "digitapai",
-        "success": 13,
-        "failure": 3,
-        "total": 16,
-        "successRate": 81.25,
-        "failureRate": 18.75,
-        "rank": 45
-      },
-      {
-        "ovseId": "frslabs",
-        "success": 9,
-        "failure": 6,
-        "total": 15,
-        "successRate": 60,
-        "failureRate": 40,
-        "rank": 46
-      },
-      {
-        "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-        "success": 7,
-        "failure": 8,
-        "total": 15,
-        "successRate": 46.666666666666664,
-        "failureRate": 53.333333333333336,
-        "rank": 47
-      },
-      {
-        "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-        "success": 11,
-        "failure": 3,
-        "total": 14,
-        "successRate": 78.57142857142857,
-        "failureRate": 21.428571428571427,
-        "rank": 48
-      },
-      {
-        "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-        "success": 7,
-        "failure": 7,
-        "total": 14,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 49
-      },
-      {
-        "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-        "success": 7,
-        "failure": 7,
-        "total": 14,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 50
-      },
-      {
-        "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-        "success": 12,
-        "failure": 2,
-        "total": 14,
-        "successRate": 85.71428571428571,
-        "failureRate": 14.285714285714285,
-        "rank": 51
-      },
-      {
-        "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
-        "success": 3,
-        "failure": 10,
-        "total": 13,
-        "successRate": 23.076923076923077,
-        "failureRate": 76.92307692307693,
-        "rank": 52
-      },
-      {
-        "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
-        "success": 8,
-        "failure": 3,
-        "total": 11,
-        "successRate": 72.72727272727273,
-        "failureRate": 27.27272727272727,
-        "rank": 53
-      },
-      {
-        "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-        "success": 8,
-        "failure": 2,
-        "total": 10,
-        "successRate": 80,
-        "failureRate": 20,
-        "rank": 54
-      },
-      {
-        "ovseId": "202611261268",
-        "success": 0,
-        "failure": 9,
-        "total": 9,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 55
-      },
-      {
-        "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
-        "success": 0,
-        "failure": 9,
-        "total": 9,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 56
-      },
-      {
-        "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
-        "success": 4,
-        "failure": 5,
-        "total": 9,
-        "successRate": 44.44444444444444,
-        "failureRate": 55.55555555555556,
-        "rank": 57
-      },
-      {
-        "ovseId": "decentro",
-        "success": 9,
-        "failure": 0,
-        "total": 9,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 58
-      },
-      {
-        "ovseId": "bfhl",
-        "success": 0,
-        "failure": 8,
-        "total": 8,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 59
-      },
-      {
-        "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-        "success": 7,
-        "failure": 1,
-        "total": 8,
-        "successRate": 87.5,
-        "failureRate": 12.5,
-        "rank": 60
-      },
-      {
-        "ovseId": "evaluit",
-        "success": 4,
-        "failure": 4,
-        "total": 8,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 61
-      },
-      {
-        "ovseId": "tspolice",
-        "success": 4,
-        "failure": 4,
-        "total": 8,
-        "successRate": 50,
-        "failureRate": 50,
-        "rank": 62
-      },
-      {
-        "ovseId": "mantra",
-        "success": 6,
-        "failure": 2,
-        "total": 8,
-        "successRate": 75,
-        "failureRate": 25,
-        "rank": 63
-      },
-      {
-        "ovseId": "1a2f",
-        "success": 0,
-        "failure": 7,
-        "total": 7,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 64
-      },
-      {
-        "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
-        "success": 5,
-        "failure": 2,
-        "total": 7,
-        "successRate": 71.42857142857143,
-        "failureRate": 28.57142857142857,
-        "rank": 65
-      },
-      {
-        "ovseId": "perfios",
-        "success": 7,
-        "failure": 0,
-        "total": 7,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 66
-      },
-      {
-        "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
-        "success": 6,
-        "failure": 1,
-        "total": 7,
-        "successRate": 85.71428571428571,
-        "failureRate": 14.285714285714285,
-        "rank": 67
-      },
-      {
-        "ovseId": "transaction_analysts",
-        "success": 6,
-        "failure": 0,
-        "total": 6,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 68
-      },
-      {
-        "ovseId": "202611177252",
-        "success": 0,
-        "failure": 5,
-        "total": 5,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 69
-      },
-      {
-        "ovseId": "TESTONLY",
-        "success": 0,
-        "failure": 5,
-        "total": 5,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 70
-      },
-      {
-        "ovseId": "urn:uidai:client:rurtech-for-arayans-llp:202611039670",
-        "success": 1,
-        "failure": 4,
-        "total": 5,
-        "successRate": 20,
-        "failureRate": 80,
-        "rank": 71
-      },
-      {
-        "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
-        "success": 3,
-        "failure": 2,
-        "total": 5,
-        "successRate": 60,
-        "failureRate": 40,
-        "rank": 72
-      },
-      {
-        "ovseId": "apiclub",
-        "success": 3,
-        "failure": 2,
-        "total": 5,
-        "successRate": 60,
-        "failureRate": 40,
-        "rank": 73
-      },
-      {
-        "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
-        "success": 3,
-        "failure": 2,
-        "total": 5,
-        "successRate": 60,
-        "failureRate": 40,
-        "rank": 74
-      },
-      {
-        "ovseId": "signzytech",
-        "success": 4,
-        "failure": 0,
-        "total": 4,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 75
-      },
-      {
-        "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
-        "success": 0,
-        "failure": 4,
-        "total": 4,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 76
-      },
-      {
-        "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
-        "success": 3,
-        "failure": 1,
-        "total": 4,
-        "successRate": 75,
-        "failureRate": 25,
-        "rank": 77
-      },
-      {
-        "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
-        "success": 4,
-        "failure": 0,
-        "total": 4,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 78
-      },
-      {
-        "ovseId": "nict",
-        "success": 4,
-        "failure": 0,
-        "total": 4,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 79
-      },
-      {
-        "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
-        "success": 1,
-        "failure": 2,
-        "total": 3,
-        "successRate": 33.33333333333333,
-        "failureRate": 66.66666666666666,
-        "rank": 80
       },
       {
         "ovseId": "vidal",
@@ -3868,52 +2439,169 @@ const BUNDLED_DATA = {
         "total": 3,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 81
+        "rank": 268
       },
       {
-        "ovseId": "digio",
-        "success": 1,
-        "failure": 2,
-        "total": 3,
-        "successRate": 33.33333333333333,
-        "failureRate": 66.66666666666666,
-        "rank": 82
-      },
-      {
-        "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
-        "success": 1,
-        "failure": 2,
-        "total": 3,
-        "successRate": 33.33333333333333,
-        "failureRate": 66.66666666666666,
-        "rank": 83
-      },
-      {
-        "ovseId": "sber",
-        "success": 3,
-        "failure": 0,
-        "total": 3,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 84
-      },
-      {
-        "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-        "success": 1,
-        "failure": 2,
-        "total": 3,
-        "successRate": 33.33333333333333,
-        "failureRate": 66.66666666666666,
-        "rank": 85
-      },
-      {
-        "ovseId": "public",
+        "ovseId": "dummy_ac",
         "success": 0,
         "failure": 2,
         "total": 2,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 86
+        "rank": 269
+      },
+      {
+        "ovseId": "vvv",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 270
+      },
+      {
+        "ovseId": "xxx",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 271
+      },
+      {
+        "ovseId": "AF34073304",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 272
+      },
+      {
+        "ovseId": "demo",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 273
+      },
+      {
+        "ovseId": "dev-ac",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 274
+      },
+      {
+        "ovseId": "202608031067",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 275
+      },
+      {
+        "ovseId": "TOPA",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 276
+      },
+      {
+        "ovseId": "null",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 277
+      },
+      {
+        "ovseId": "OR11274063",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 278
+      },
+      {
+        "ovseId": "finanalyz-technologies-private-limited:202606306133",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 279
+      },
+      {
+        "ovseId": "UNREGISTEREDTEST",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 280
+      },
+      {
+        "ovseId": "559930556683",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 281
+      },
+      {
+        "ovseId": "<your ac>",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 282
+      },
+      {
+        "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:202606106113",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 283
+      },
+      {
+        "ovseId": "123456789",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 284
+      },
+      {
+        "ovseId": "OR43496460",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 285
+      },
+      {
+        "ovseId": "urn:uidai:client:carelane-health-private-limited:202612095127",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 286
       },
       {
         "ovseId": "275577371119",
@@ -3922,7 +2610,7 @@ const BUNDLED_DATA = {
         "total": 2,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 87
+        "rank": 287
       },
       {
         "ovseId": "${UIDAI_CLIENT_ID}",
@@ -3931,43 +2619,304 @@ const BUNDLED_DATA = {
         "total": 2,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 88
+        "rank": 288
       },
       {
-        "ovseId": "sandboxuidai",
-        "success": 2,
-        "failure": 0,
+        "ovseId": "0000",
+        "success": 0,
+        "failure": 2,
         "total": 2,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 89
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 289
       },
       {
-        "ovseId": "urn:uidai:client:kolkata-police:202608142816",
-        "success": 2,
-        "failure": 0,
+        "ovseId": "POC-AC-V1",
+        "success": 0,
+        "failure": 2,
         "total": 2,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 90
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 290
       },
       {
-        "ovseId": "urn:uidai:client:sarmar-infotech-private-limited:202610163615",
-        "success": 2,
-        "failure": 0,
+        "ovseId": "x509_san_dns:pehchaanstage.uidai.gov.in",
+        "success": 0,
+        "failure": 2,
         "total": 2,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 91
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 291
       },
       {
-        "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
-        "success": 2,
-        "failure": 0,
-        "total": 2,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 92
+        "ovseId": "idfy",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 292
+      },
+      {
+        "ovseId": "test_client",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 293
+      },
+      {
+        "ovseId": "202606036260",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 294
+      },
+      {
+        "ovseId": "urn:uidai:client:life-insurance-corporation-of-india",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 295
+      },
+      {
+        "ovseId": "AF53818386",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 296
+      },
+      {
+        "ovseId": "dhiway            # UIDAI-issued client ID",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 297
+      },
+      {
+        "ovseId": "inverix-innovations-private-limited:202607131364",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 298
+      },
+      {
+        "ovseId": "74531879",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 299
+      },
+      {
+        "ovseId": "OR61962134",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 300
+      },
+      {
+        "ovseId": "POC1",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 301
+      },
+      {
+        "ovseId": "biometrik-systems-private-limited:202608124806",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 302
+      },
+      {
+        "ovseId": "REPLACE_WITH_YOUR_OVSE_CLIENT_ID",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 303
+      },
+      {
+        "ovseId": "123",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 304
+      },
+      {
+        "ovseId": "OvseConfig.OVSE_ID",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 305
+      },
+      {
+        "ovseId": "perfios_karza",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 306
+      },
+      {
+        "ovseId": "202609174748",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 307
+      },
+      {
+        "ovseId": "OR85418916",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 308
+      },
+      {
+        "ovseId": "urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 309
+      },
+      {
+        "ovseId": "POC-AC-V5",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 310
+      },
+      {
+        "ovseId": "202609176227",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 311
+      },
+      {
+        "ovseId": "AF34083698",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 312
+      },
+      {
+        "ovseId": "urn::client::igrmaharashtra.gov.in::202609036112",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 313
+      },
+      {
+        "ovseId": "urn::client::igrmaharashtra.gov.in::6112",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 314
+      },
+      {
+        "ovseId": "TESTAC",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 315
+      },
+      {
+        "ovseId": "urn:uidai:client:local:ovse-qr-portal",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 316
+      },
+      {
+        "ovseId": "SIMULATOR",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 317
+      },
+      {
+        "ovseId": "202611061651",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 318
+      },
+      {
+        "ovseId": "205824121652",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 319
+      },
+      {
+        "ovseId": "Ο R 0 5 9 8 5 5 9 1",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 320
+      },
+      {
+        "ovseId": "ΟR0598559",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 321
       },
       {
         "ovseId": "AF70074650",
@@ -3976,7 +2925,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 93
+        "rank": 322
       },
       {
         "ovseId": "Pending",
@@ -3985,7 +2934,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 94
+        "rank": 323
       },
       {
         "ovseId": "YOUR_CLIENT_ID_HERE",
@@ -3994,16 +2943,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 95
-      },
-      {
-        "ovseId": "0000",
-        "success": 0,
-        "failure": 1,
-        "total": 1,
-        "successRate": 0,
-        "failureRate": 100,
-        "rank": 96
+        "rank": 324
       },
       {
         "ovseId": "VHC",
@@ -4012,7 +2952,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 97
+        "rank": 325
       },
       {
         "ovseId": "VHMEDCARE",
@@ -4021,7 +2961,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 98
+        "rank": 326
       },
       {
         "ovseId": "VIDAL",
@@ -4030,7 +2970,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 99
+        "rank": 327
       },
       {
         "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
@@ -4039,7 +2979,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 100
+        "rank": 328
       },
       {
         "ovseId": "vhspl",
@@ -4048,7 +2988,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 101
+        "rank": 329
       },
       {
         "ovseId": "vidal-healthcare-services-private-limited",
@@ -4057,7 +2997,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 102
+        "rank": 330
       },
       {
         "ovseId": "vidal-healthcare-services-private-limited:202611048980",
@@ -4066,7 +3006,7 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 103
+        "rank": 331
       },
       {
         "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
@@ -4075,43 +3015,932 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 0,
         "failureRate": 100,
-        "rank": 104
+        "rank": 332
       },
       {
-        "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
-        "success": 1,
-        "failure": 0,
+        "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+        "success": 0,
+        "failure": 1,
         "total": 1,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 105
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 333
       },
       {
-        "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
-        "success": 1,
-        "failure": 0,
+        "ovseId": "OR44850980",
+        "success": 0,
+        "failure": 1,
         "total": 1,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 106
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 334
+      }
+    ],
+    "map": {},
+    "top5": [
+      {
+        "ovseId": "SelectiveShare",
+        "success": 4958036,
+        "failure": 532,
+        "total": 4958568,
+        "successRate": 99.98927109600999,
+        "failureRate": 0.010728903990022926,
+        "rank": 1
+      },
+      {
+        "ovseId": "tspolice",
+        "success": 645220,
+        "failure": 1603500,
+        "total": 2248720,
+        "successRate": 28.692767441033123,
+        "failureRate": 71.30723255896689,
+        "rank": 2
+      },
+      {
+        "ovseId": "000",
+        "success": 1219054,
+        "failure": 1418,
+        "total": 1220472,
+        "successRate": 99.88381544189461,
+        "failureRate": 0.11618455810538875,
+        "rank": 3
+      },
+      {
+        "ovseId": "urbancompany",
+        "success": 228679,
+        "failure": 172705,
+        "total": 401384,
+        "successRate": 56.97262471847407,
+        "failureRate": 43.02737528152592,
+        "rank": 4
+      },
+      {
+        "ovseId": "gridlines",
+        "success": 42113,
+        "failure": 35810,
+        "total": 77923,
+        "successRate": 54.04437714153716,
+        "failureRate": 45.95562285846284,
+        "rank": 5
+      }
+    ],
+    "top10": [
+      {
+        "ovseId": "SelectiveShare",
+        "success": 4958036,
+        "failure": 532,
+        "total": 4958568,
+        "successRate": 99.98927109600999,
+        "failureRate": 0.010728903990022926,
+        "rank": 1
+      },
+      {
+        "ovseId": "tspolice",
+        "success": 645220,
+        "failure": 1603500,
+        "total": 2248720,
+        "successRate": 28.692767441033123,
+        "failureRate": 71.30723255896689,
+        "rank": 2
+      },
+      {
+        "ovseId": "000",
+        "success": 1219054,
+        "failure": 1418,
+        "total": 1220472,
+        "successRate": 99.88381544189461,
+        "failureRate": 0.11618455810538875,
+        "rank": 3
+      },
+      {
+        "ovseId": "urbancompany",
+        "success": 228679,
+        "failure": 172705,
+        "total": 401384,
+        "successRate": 56.97262471847407,
+        "failureRate": 43.02737528152592,
+        "rank": 4
+      },
+      {
+        "ovseId": "gridlines",
+        "success": 42113,
+        "failure": 35810,
+        "total": 77923,
+        "successRate": 54.04437714153716,
+        "failureRate": 45.95562285846284,
+        "rank": 5
+      },
+      {
+        "ovseId": "tnmc",
+        "success": 50049,
+        "failure": 24012,
+        "total": 74061,
+        "successRate": 67.57807753068417,
+        "failureRate": 32.42192246931583,
+        "rank": 6
+      },
+      {
+        "ovseId": "procam",
+        "success": 44043,
+        "failure": 15597,
+        "total": 59640,
+        "successRate": 73.84808853118713,
+        "failureRate": 26.151911468812877,
+        "rank": 7
+      },
+      {
+        "ovseId": "protean",
+        "success": 45292,
+        "failure": 3178,
+        "total": 48470,
+        "successRate": 93.44336703115329,
+        "failureRate": 6.55663296884671,
+        "rank": 8
+      },
+      {
+        "ovseId": "arattai",
+        "success": 28983,
+        "failure": 14293,
+        "total": 43276,
+        "successRate": 66.9724558646825,
+        "failureRate": 33.0275441353175,
+        "rank": 9
+      },
+      {
+        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+        "success": 14706,
+        "failure": 20906,
+        "total": 35612,
+        "successRate": 41.29506907783893,
+        "failureRate": 58.70493092216107,
+        "rank": 10
+      }
+    ]
+  },
+  "weekly": {
+    "totalTx": 589861,
+    "totalSuccess": 568979,
+    "totalFailure": 20882,
+    "successRate": 96.45984392933251,
+    "failureRate": 3.540156070667496,
+    "uniqueCount": 83,
+    "registeredCount": 92,
+    "list": [
+      {
+        "ovseId": "SelectiveShare",
+        "success": 542790,
+        "failure": 18,
+        "total": 542808,
+        "successRate": 99.99668391033293,
+        "failureRate": 0.003316089667064597,
+        "rank": 1
+      },
+      {
+        "ovseId": "urbancompany",
+        "success": 6145,
+        "failure": 6091,
+        "total": 12236,
+        "successRate": 50.22066034651848,
+        "failureRate": 49.77933965348153,
+        "rank": 2
+      },
+      {
+        "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+        "success": 1775,
+        "failure": 2211,
+        "total": 3986,
+        "successRate": 44.530858003010536,
+        "failureRate": 55.46914199698947,
+        "rank": 3
+      },
+      {
+        "ovseId": "gridlines",
+        "success": 1357,
+        "failure": 1238,
+        "total": 2595,
+        "successRate": 52.29287090558768,
+        "failureRate": 47.70712909441233,
+        "rank": 4
+      },
+      {
+        "ovseId": "novelpatterns",
+        "success": 873,
+        "failure": 1524,
+        "total": 2397,
+        "successRate": 36.42052565707134,
+        "failureRate": 63.57947434292866,
+        "rank": 5
+      },
+      {
+        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+        "success": 1109,
+        "failure": 1272,
+        "total": 2381,
+        "successRate": 46.577068458630826,
+        "failureRate": 53.42293154136917,
+        "rank": 6
+      },
+      {
+        "ovseId": "protean",
+        "success": 2219,
+        "failure": 116,
+        "total": 2335,
+        "successRate": 95.0321199143469,
+        "failureRate": 4.967880085653105,
+        "rank": 7
+      },
+      {
+        "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+        "success": 1311,
+        "failure": 976,
+        "total": 2287,
+        "successRate": 57.32400524704854,
+        "failureRate": 42.67599475295146,
+        "rank": 8
+      },
+      {
+        "ovseId": "surepass",
+        "success": 1186,
+        "failure": 989,
+        "total": 2175,
+        "successRate": 54.52873563218391,
+        "failureRate": 45.4712643678161,
+        "rank": 9
+      },
+      {
+        "ovseId": "dexit",
+        "success": 1195,
+        "failure": 810,
+        "total": 2005,
+        "successRate": 59.60099750623441,
+        "failureRate": 40.399002493765586,
+        "rank": 10
+      },
+      {
+        "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
+        "success": 1263,
+        "failure": 736,
+        "total": 1999,
+        "successRate": 63.1815907953977,
+        "failureRate": 36.818409204602304,
+        "rank": 11
+      },
+      {
+        "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+        "success": 1224,
+        "failure": 724,
+        "total": 1948,
+        "successRate": 62.83367556468173,
+        "failureRate": 37.16632443531827,
+        "rank": 12
+      },
+      {
+        "ovseId": "tnmc",
+        "success": 1150,
+        "failure": 749,
+        "total": 1899,
+        "successRate": 60.55818852027382,
+        "failureRate": 39.44181147972618,
+        "rank": 13
+      },
+      {
+        "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+        "success": 1079,
+        "failure": 726,
+        "total": 1805,
+        "successRate": 59.77839335180055,
+        "failureRate": 40.22160664819945,
+        "rank": 14
+      },
+      {
+        "ovseId": "arattai",
+        "success": 1083,
+        "failure": 676,
+        "total": 1759,
+        "successRate": 61.56907333712337,
+        "failureRate": 38.43092666287664,
+        "rank": 15
+      },
+      {
+        "ovseId": "vsign",
+        "success": 784,
+        "failure": 116,
+        "total": 900,
+        "successRate": 87.1111111111111,
+        "failureRate": 12.88888888888889,
+        "rank": 16
+      },
+      {
+        "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
+        "success": 314,
+        "failure": 291,
+        "total": 605,
+        "successRate": 51.90082644628099,
+        "failureRate": 48.09917355371901,
+        "rank": 17
+      },
+      {
+        "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+        "success": 219,
+        "failure": 219,
+        "total": 438,
+        "successRate": 50,
+        "failureRate": 50,
+        "rank": 18
+      },
+      {
+        "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
+        "success": 235,
+        "failure": 189,
+        "total": 424,
+        "successRate": 55.42452830188679,
+        "failureRate": 44.575471698113205,
+        "rank": 19
+      },
+      {
+        "ovseId": "dreamcast",
+        "success": 207,
+        "failure": 128,
+        "total": 335,
+        "successRate": 61.791044776119406,
+        "failureRate": 38.2089552238806,
+        "rank": 20
+      },
+      {
+        "ovseId": "(Blank / Unknown)",
+        "success": 0,
+        "failure": 312,
+        "total": 312,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 21
+      },
+      {
+        "ovseId": "trustt",
+        "success": 246,
+        "failure": 50,
+        "total": 296,
+        "successRate": 83.1081081081081,
+        "failureRate": 16.89189189189189,
+        "rank": 22
+      },
+      {
+        "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+        "success": 166,
+        "failure": 99,
+        "total": 265,
+        "successRate": 62.64150943396226,
+        "failureRate": 37.35849056603773,
+        "rank": 23
+      },
+      {
+        "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+        "success": 166,
+        "failure": 55,
+        "total": 221,
+        "successRate": 75.1131221719457,
+        "failureRate": 24.8868778280543,
+        "rank": 24
+      },
+      {
+        "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+        "success": 174,
+        "failure": 40,
+        "total": 214,
+        "successRate": 81.30841121495327,
+        "failureRate": 18.69158878504673,
+        "rank": 25
+      },
+      {
+        "ovseId": "000",
+        "success": 48,
+        "failure": 87,
+        "total": 135,
+        "successRate": 35.55555555555556,
+        "failureRate": 64.44444444444444,
+        "rank": 26
+      },
+      {
+        "ovseId": "cisf",
+        "success": 59,
+        "failure": 58,
+        "total": 117,
+        "successRate": 50.427350427350426,
+        "failureRate": 49.572649572649574,
+        "rank": 27
+      },
+      {
+        "ovseId": "procam",
+        "success": 53,
+        "failure": 38,
+        "total": 91,
+        "successRate": 58.24175824175825,
+        "failureRate": 41.75824175824176,
+        "rank": 28
+      },
+      {
+        "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+        "success": 55,
+        "failure": 23,
+        "total": 78,
+        "successRate": 70.51282051282051,
+        "failureRate": 29.48717948717949,
+        "rank": 29
+      },
+      {
+        "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+        "success": 51,
+        "failure": 11,
+        "total": 62,
+        "successRate": 82.25806451612904,
+        "failureRate": 17.741935483870968,
+        "rank": 30
+      },
+      {
+        "ovseId": "truscholar",
+        "success": 48,
+        "failure": 9,
+        "total": 57,
+        "successRate": 84.21052631578947,
+        "failureRate": 15.789473684210526,
+        "rank": 31
+      },
+      {
+        "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+        "success": 36,
+        "failure": 21,
+        "total": 57,
+        "successRate": 63.1578947368421,
+        "failureRate": 36.84210526315789,
+        "rank": 32
+      },
+      {
+        "ovseId": "entityiq",
+        "success": 29,
+        "failure": 22,
+        "total": 51,
+        "successRate": 56.86274509803921,
+        "failureRate": 43.13725490196079,
+        "rank": 33
+      },
+      {
+        "ovseId": "isolve",
+        "success": 43,
+        "failure": 5,
+        "total": 48,
+        "successRate": 89.58333333333334,
+        "failureRate": 10.416666666666668,
+        "rank": 34
+      },
+      {
+        "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+        "success": 18,
+        "failure": 29,
+        "total": 47,
+        "successRate": 38.297872340425535,
+        "failureRate": 61.702127659574465,
+        "rank": 35
+      },
+      {
+        "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+        "success": 18,
+        "failure": 29,
+        "total": 47,
+        "successRate": 38.297872340425535,
+        "failureRate": 61.702127659574465,
+        "rank": 36
+      },
+      {
+        "ovseId": "ooru_digital",
+        "success": 32,
+        "failure": 1,
+        "total": 33,
+        "successRate": 96.96969696969697,
+        "failureRate": 3.0303030303030303,
+        "rank": 37
+      },
+      {
+        "ovseId": "navadhan",
+        "success": 3,
+        "failure": 26,
+        "total": 29,
+        "successRate": 10.344827586206897,
+        "failureRate": 89.65517241379311,
+        "rank": 38
+      },
+      {
+        "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+        "success": 5,
+        "failure": 19,
+        "total": 24,
+        "successRate": 20.833333333333336,
+        "failureRate": 79.16666666666666,
+        "rank": 39
+      },
+      {
+        "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
+        "success": 19,
+        "failure": 4,
+        "total": 23,
+        "successRate": 82.6086956521739,
+        "failureRate": 17.391304347826086,
+        "rank": 40
+      },
+      {
+        "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+        "success": 10,
+        "failure": 13,
+        "total": 23,
+        "successRate": 43.47826086956522,
+        "failureRate": 56.52173913043478,
+        "rank": 41
+      },
+      {
+        "ovseId": "transaction_analysts",
+        "success": 18,
+        "failure": 5,
+        "total": 23,
+        "successRate": 78.26086956521739,
+        "failureRate": 21.73913043478261,
+        "rank": 42
+      },
+      {
+        "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+        "success": 3,
+        "failure": 14,
+        "total": 17,
+        "successRate": 17.647058823529413,
+        "failureRate": 82.35294117647058,
+        "rank": 43
       },
       {
         "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
-        "success": 1,
-        "failure": 0,
-        "total": 1,
-        "successRate": 100,
-        "failureRate": 0,
-        "rank": 107
+        "success": 14,
+        "failure": 2,
+        "total": 16,
+        "successRate": 87.5,
+        "failureRate": 12.5,
+        "rank": 44
       },
       {
-        "ovseId": "urn:uidai:client:yars-enterprises-private-limited:202608051108",
+        "ovseId": "tspolice",
+        "success": 4,
+        "failure": 11,
+        "total": 15,
+        "successRate": 26.666666666666668,
+        "failureRate": 73.33333333333333,
+        "rank": 45
+      },
+      {
+        "ovseId": "rjil",
+        "success": 11,
+        "failure": 3,
+        "total": 14,
+        "successRate": 78.57142857142857,
+        "failureRate": 21.428571428571427,
+        "rank": 46
+      },
+      {
+        "ovseId": "pathikgp",
+        "success": 5,
+        "failure": 9,
+        "total": 14,
+        "successRate": 35.714285714285715,
+        "failureRate": 64.28571428571429,
+        "rank": 47
+      },
+      {
+        "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
+        "success": 4,
+        "failure": 10,
+        "total": 14,
+        "successRate": 28.57142857142857,
+        "failureRate": 71.42857142857143,
+        "rank": 48
+      },
+      {
+        "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+        "success": 6,
+        "failure": 8,
+        "total": 14,
+        "successRate": 42.857142857142854,
+        "failureRate": 57.14285714285714,
+        "rank": 49
+      },
+      {
+        "ovseId": "urn:uidai:client:verismart:202612218516",
+        "success": 4,
+        "failure": 9,
+        "total": 13,
+        "successRate": 30.76923076923077,
+        "failureRate": 69.23076923076923,
+        "rank": 50
+      },
+      {
+        "ovseId": "urn:uidai:client:paynearby:08092026",
+        "success": 11,
+        "failure": 2,
+        "total": 13,
+        "successRate": 84.61538461538461,
+        "failureRate": 15.384615384615385,
+        "rank": 51
+      },
+      {
+        "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+        "success": 12,
+        "failure": 1,
+        "total": 13,
+        "successRate": 92.3076923076923,
+        "failureRate": 7.6923076923076925,
+        "rank": 52
+      },
+      {
+        "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+        "success": 3,
+        "failure": 9,
+        "total": 12,
+        "successRate": 25,
+        "failureRate": 75,
+        "rank": 53
+      },
+      {
+        "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
+        "success": 0,
+        "failure": 11,
+        "total": 11,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 54
+      },
+      {
+        "ovseId": "secureedge",
+        "success": 10,
+        "failure": 0,
+        "total": 10,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 55
+      },
+      {
+        "ovseId": "apiclub",
+        "success": 7,
+        "failure": 2,
+        "total": 9,
+        "successRate": 77.77777777777779,
+        "failureRate": 22.22222222222222,
+        "rank": 56
+      },
+      {
+        "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+        "success": 3,
+        "failure": 5,
+        "total": 8,
+        "successRate": 37.5,
+        "failureRate": 62.5,
+        "rank": 57
+      },
+      {
+        "ovseId": "bioenable",
+        "success": 3,
+        "failure": 5,
+        "total": 8,
+        "successRate": 37.5,
+        "failureRate": 62.5,
+        "rank": 58
+      },
+      {
+        "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+        "success": 7,
+        "failure": 0,
+        "total": 7,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 59
+      },
+      {
+        "ovseId": "digio",
+        "success": 5,
+        "failure": 2,
+        "total": 7,
+        "successRate": 71.42857142857143,
+        "failureRate": 28.57142857142857,
+        "rank": 60
+      },
+      {
+        "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+        "success": 4,
+        "failure": 2,
+        "total": 6,
+        "successRate": 66.66666666666666,
+        "failureRate": 33.33333333333333,
+        "rank": 61
+      },
+      {
+        "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
+        "success": 5,
+        "failure": 0,
+        "total": 5,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 62
+      },
+      {
+        "ovseId": "baldortpl",
+        "success": 5,
+        "failure": 0,
+        "total": 5,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 63
+      },
+      {
+        "ovseId": "urn:uidai:client:rurtech-for-arayans-llp:202611039670",
+        "success": 1,
+        "failure": 4,
+        "total": 5,
+        "successRate": 20,
+        "failureRate": 80,
+        "rank": 64
+      },
+      {
+        "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
+        "success": 0,
+        "failure": 5,
+        "total": 5,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 65
+      },
+      {
+        "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+        "success": 1,
+        "failure": 3,
+        "total": 4,
+        "successRate": 25,
+        "failureRate": 75,
+        "rank": 66
+      },
+      {
+        "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
+        "success": 1,
+        "failure": 3,
+        "total": 4,
+        "successRate": 25,
+        "failureRate": 75,
+        "rank": 67
+      },
+      {
+        "ovseId": "as4",
+        "success": 4,
+        "failure": 0,
+        "total": 4,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 68
+      },
+      {
+        "ovseId": "mantra",
+        "success": 3,
+        "failure": 0,
+        "total": 3,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 69
+      },
+      {
+        "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
+        "success": 3,
+        "failure": 0,
+        "total": 3,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 70
+      },
+      {
+        "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+        "success": 3,
+        "failure": 0,
+        "total": 3,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 71
+      },
+      {
+        "ovseId": "digitapai",
+        "success": 3,
+        "failure": 0,
+        "total": 3,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 72
+      },
+      {
+        "ovseId": "public",
+        "success": 0,
+        "failure": 2,
+        "total": 2,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 73
+      },
+      {
+        "ovseId": "ebitaus",
+        "success": 2,
+        "failure": 0,
+        "total": 2,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 74
+      },
+      {
+        "ovseId": "trackwizz",
+        "success": 2,
+        "failure": 0,
+        "total": 2,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 75
+      },
+      {
+        "ovseId": "pratiraksha",
+        "success": 2,
+        "failure": 0,
+        "total": 2,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 76
+      },
+      {
+        "ovseId": "perfios",
+        "success": 2,
+        "failure": 0,
+        "total": 2,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 77
+      },
+      {
+        "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
+        "success": 2,
+        "failure": 0,
+        "total": 2,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 78
+      },
+      {
+        "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 79
+      },
+      {
+        "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 80
+      },
+      {
+        "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 81
+      },
+      {
+        "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 82
+      },
+      {
+        "ovseId": "OR44850980",
+        "success": 0,
+        "failure": 1,
+        "total": 1,
+        "successRate": 0,
+        "failureRate": 100,
+        "rank": 83
+      },
+      {
+        "ovseId": "sber",
         "success": 1,
         "failure": 0,
         "total": 1,
         "successRate": 100,
         "failureRate": 0,
-        "rank": 108
+        "rank": 84
       },
       {
         "ovseId": "urn:uidai:client:fr8-india-private-limited:202609177281",
@@ -4120,146 +3949,209 @@ const BUNDLED_DATA = {
         "total": 1,
         "successRate": 100,
         "failureRate": 0,
-        "rank": 109
+        "rank": 85
+      },
+      {
+        "ovseId": "sandboxuidai",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 86
+      },
+      {
+        "ovseId": "decentro",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 87
+      },
+      {
+        "ovseId": "bel",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 88
+      },
+      {
+        "ovseId": "nict",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 89
+      },
+      {
+        "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 90
+      },
+      {
+        "ovseId": "signzytech",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 91
+      },
+      {
+        "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
+        "success": 1,
+        "failure": 0,
+        "total": 1,
+        "successRate": 100,
+        "failureRate": 0,
+        "rank": 92
       }
     ],
     "map": {},
     "top5": [
       {
         "ovseId": "SelectiveShare",
-        "success": 450937,
-        "failure": 1,
-        "total": 450938,
-        "successRate": 99.99977824002413,
-        "failureRate": 0.0002217599758725146,
+        "success": 542790,
+        "failure": 18,
+        "total": 542808,
+        "successRate": 99.99668391033293,
+        "failureRate": 0.003316089667064597,
         "rank": 1
       },
       {
         "ovseId": "urbancompany",
-        "success": 6710,
-        "failure": 6026,
-        "total": 12736,
-        "successRate": 52.68530150753769,
-        "failureRate": 47.31469849246231,
+        "success": 6145,
+        "failure": 6091,
+        "total": 12236,
+        "successRate": 50.22066034651848,
+        "failureRate": 49.77933965348153,
         "rank": 2
       },
       {
         "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-        "success": 1757,
-        "failure": 2531,
-        "total": 4288,
-        "successRate": 40.97481343283582,
-        "failureRate": 59.02518656716418,
+        "success": 1775,
+        "failure": 2211,
+        "total": 3986,
+        "successRate": 44.530858003010536,
+        "failureRate": 55.46914199698947,
         "rank": 3
       },
       {
         "ovseId": "gridlines",
-        "success": 1592,
-        "failure": 1410,
-        "total": 3002,
-        "successRate": 53.03131245836109,
-        "failureRate": 46.96868754163891,
+        "success": 1357,
+        "failure": 1238,
+        "total": 2595,
+        "successRate": 52.29287090558768,
+        "failureRate": 47.70712909441233,
         "rank": 4
       },
       {
-        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-        "success": 1362,
-        "failure": 1470,
-        "total": 2832,
-        "successRate": 48.09322033898305,
-        "failureRate": 51.90677966101694,
+        "ovseId": "novelpatterns",
+        "success": 873,
+        "failure": 1524,
+        "total": 2397,
+        "successRate": 36.42052565707134,
+        "failureRate": 63.57947434292866,
         "rank": 5
       }
     ],
     "top10": [
       {
         "ovseId": "SelectiveShare",
-        "success": 450937,
-        "failure": 1,
-        "total": 450938,
-        "successRate": 99.99977824002413,
-        "failureRate": 0.0002217599758725146,
+        "success": 542790,
+        "failure": 18,
+        "total": 542808,
+        "successRate": 99.99668391033293,
+        "failureRate": 0.003316089667064597,
         "rank": 1
       },
       {
         "ovseId": "urbancompany",
-        "success": 6710,
-        "failure": 6026,
-        "total": 12736,
-        "successRate": 52.68530150753769,
-        "failureRate": 47.31469849246231,
+        "success": 6145,
+        "failure": 6091,
+        "total": 12236,
+        "successRate": 50.22066034651848,
+        "failureRate": 49.77933965348153,
         "rank": 2
       },
       {
         "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-        "success": 1757,
-        "failure": 2531,
-        "total": 4288,
-        "successRate": 40.97481343283582,
-        "failureRate": 59.02518656716418,
+        "success": 1775,
+        "failure": 2211,
+        "total": 3986,
+        "successRate": 44.530858003010536,
+        "failureRate": 55.46914199698947,
         "rank": 3
       },
       {
         "ovseId": "gridlines",
-        "success": 1592,
-        "failure": 1410,
-        "total": 3002,
-        "successRate": 53.03131245836109,
-        "failureRate": 46.96868754163891,
+        "success": 1357,
+        "failure": 1238,
+        "total": 2595,
+        "successRate": 52.29287090558768,
+        "failureRate": 47.70712909441233,
         "rank": 4
       },
       {
-        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-        "success": 1362,
-        "failure": 1470,
-        "total": 2832,
-        "successRate": 48.09322033898305,
-        "failureRate": 51.90677966101694,
+        "ovseId": "novelpatterns",
+        "success": 873,
+        "failure": 1524,
+        "total": 2397,
+        "successRate": 36.42052565707134,
+        "failureRate": 63.57947434292866,
         "rank": 5
       },
       {
-        "ovseId": "surepass",
-        "success": 1240,
-        "failure": 1293,
-        "total": 2533,
-        "successRate": 48.95380971180418,
-        "failureRate": 51.04619028819582,
+        "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+        "success": 1109,
+        "failure": 1272,
+        "total": 2381,
+        "successRate": 46.577068458630826,
+        "failureRate": 53.42293154136917,
         "rank": 6
       },
       {
         "ovseId": "protean",
-        "success": 2091,
-        "failure": 111,
-        "total": 2202,
-        "successRate": 94.95912806539509,
-        "failureRate": 5.040871934604905,
+        "success": 2219,
+        "failure": 116,
+        "total": 2335,
+        "successRate": 95.0321199143469,
+        "failureRate": 4.967880085653105,
         "rank": 7
       },
       {
-        "ovseId": "tnmc",
-        "success": 1262,
-        "failure": 918,
-        "total": 2180,
-        "successRate": 57.88990825688073,
-        "failureRate": 42.11009174311926,
+        "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+        "success": 1311,
+        "failure": 976,
+        "total": 2287,
+        "successRate": 57.32400524704854,
+        "failureRate": 42.67599475295146,
         "rank": 8
       },
       {
-        "ovseId": "dexit",
-        "success": 1210,
-        "failure": 757,
-        "total": 1967,
-        "successRate": 61.51499745805795,
-        "failureRate": 38.485002541942045,
+        "ovseId": "surepass",
+        "success": 1186,
+        "failure": 989,
+        "total": 2175,
+        "successRate": 54.52873563218391,
+        "failureRate": 45.4712643678161,
         "rank": 9
       },
       {
-        "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-        "success": 1304,
-        "failure": 652,
-        "total": 1956,
-        "successRate": 66.66666666666666,
-        "failureRate": 33.33333333333333,
+        "ovseId": "dexit",
+        "success": 1195,
+        "failure": 810,
+        "total": 2005,
+        "successRate": 59.60099750623441,
+        "failureRate": 40.399002493765586,
         "rank": 10
       }
     ]
@@ -4269,692 +4161,709 @@ const BUNDLED_DATA = {
       "ovseId": "SelectiveShare",
       "status": "Standard",
       "weeklyRank": 1,
-      "weeklyTotal": 450938,
-      "weeklySuccess": 450937,
-      "weeklyFailure": 1,
+      "weeklyTotal": 542808,
+      "weeklySuccess": 542790,
+      "weeklyFailure": 18,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 1,
-      "overallTotal": 4564331,
-      "overallSuccess": 4563817,
-      "overallFailure": 514,
+      "overallTotal": 4958568,
+      "overallSuccess": 4958036,
+      "overallFailure": 532,
       "overallSuccessRate": "99.99",
       "overallFailureRate": "0.01",
-      "weeklyShareOfOverallPct": "9.88"
+      "weeklyShareOfOverallPct": "10.95"
     },
     {
       "ovseId": "urbancompany",
       "status": "Standard",
       "weeklyRank": 2,
-      "weeklyTotal": 12736,
-      "weeklySuccess": 6710,
-      "weeklyFailure": 6026,
-      "weeklySuccessRate": "52.69",
-      "weeklyFailureRate": "47.31",
+      "weeklyTotal": 12236,
+      "weeklySuccess": 6145,
+      "weeklyFailure": 6091,
+      "weeklySuccessRate": "50.22",
+      "weeklyFailureRate": "49.78",
       "overallRank": 4,
-      "overallTotal": 392040,
-      "overallSuccess": 224093,
-      "overallFailure": 167947,
-      "overallSuccessRate": "57.16",
-      "overallFailureRate": "42.84",
-      "weeklyShareOfOverallPct": "3.25"
+      "overallTotal": 401384,
+      "overallSuccess": 228679,
+      "overallFailure": 172705,
+      "overallSuccessRate": "56.97",
+      "overallFailureRate": "43.03",
+      "weeklyShareOfOverallPct": "3.05"
     },
     {
       "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "status": "Standard",
       "weeklyRank": 3,
-      "weeklyTotal": 4288,
-      "weeklySuccess": 1757,
-      "weeklyFailure": 2531,
-      "weeklySuccessRate": "40.97",
-      "weeklyFailureRate": "59.03",
-      "overallRank": 20,
-      "overallTotal": 13913,
-      "overallSuccess": 4991,
-      "overallFailure": 8922,
-      "overallSuccessRate": "35.87",
-      "overallFailureRate": "64.13",
-      "weeklyShareOfOverallPct": "30.82"
+      "weeklyTotal": 3986,
+      "weeklySuccess": 1775,
+      "weeklyFailure": 2211,
+      "weeklySuccessRate": "44.53",
+      "weeklyFailureRate": "55.47",
+      "overallRank": 19,
+      "overallTotal": 16932,
+      "overallSuccess": 6298,
+      "overallFailure": 10634,
+      "overallSuccessRate": "37.20",
+      "overallFailureRate": "62.80",
+      "weeklyShareOfOverallPct": "23.54"
     },
     {
       "ovseId": "gridlines",
       "status": "Standard",
       "weeklyRank": 4,
-      "weeklyTotal": 3002,
-      "weeklySuccess": 1592,
-      "weeklyFailure": 1410,
-      "weeklySuccessRate": "53.03",
-      "weeklyFailureRate": "46.97",
+      "weeklyTotal": 2595,
+      "weeklySuccess": 1357,
+      "weeklyFailure": 1238,
+      "weeklySuccessRate": "52.29",
+      "weeklyFailureRate": "47.71",
       "overallRank": 5,
-      "overallTotal": 75927,
-      "overallSuccess": 41093,
-      "overallFailure": 34834,
-      "overallSuccessRate": "54.12",
-      "overallFailureRate": "45.88",
-      "weeklyShareOfOverallPct": "3.95"
+      "overallTotal": 77923,
+      "overallSuccess": 42113,
+      "overallFailure": 35810,
+      "overallSuccessRate": "54.04",
+      "overallFailureRate": "45.96",
+      "weeklyShareOfOverallPct": "3.33"
+    },
+    {
+      "ovseId": "novelpatterns",
+      "status": "Surging / High Growth",
+      "weeklyRank": 5,
+      "weeklyTotal": 2397,
+      "weeklySuccess": 873,
+      "weeklyFailure": 1524,
+      "weeklySuccessRate": "36.42",
+      "weeklyFailureRate": "63.58",
+      "overallRank": 27,
+      "overallTotal": 3244,
+      "overallSuccess": 1394,
+      "overallFailure": 1850,
+      "overallSuccessRate": "42.97",
+      "overallFailureRate": "57.03",
+      "weeklyShareOfOverallPct": "73.89"
     },
     {
       "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "status": "Standard",
-      "weeklyRank": 5,
-      "weeklyTotal": 2832,
-      "weeklySuccess": 1362,
-      "weeklyFailure": 1470,
-      "weeklySuccessRate": "48.09",
-      "weeklyFailureRate": "51.91",
-      "overallRank": 10,
-      "overallTotal": 33320,
-      "overallSuccess": 13643,
-      "overallFailure": 19677,
-      "overallSuccessRate": "40.95",
-      "overallFailureRate": "59.05",
-      "weeklyShareOfOverallPct": "8.50"
-    },
-    {
-      "ovseId": "surepass",
-      "status": "Standard",
       "weeklyRank": 6,
-      "weeklyTotal": 2533,
-      "weeklySuccess": 1240,
-      "weeklyFailure": 1293,
-      "weeklySuccessRate": "48.95",
-      "weeklyFailureRate": "51.05",
-      "overallRank": 16,
-      "overallTotal": 18876,
-      "overallSuccess": 9632,
-      "overallFailure": 9244,
-      "overallSuccessRate": "51.03",
-      "overallFailureRate": "48.97",
-      "weeklyShareOfOverallPct": "13.42"
+      "weeklyTotal": 2381,
+      "weeklySuccess": 1109,
+      "weeklyFailure": 1272,
+      "weeklySuccessRate": "46.58",
+      "weeklyFailureRate": "53.42",
+      "overallRank": 10,
+      "overallTotal": 35612,
+      "overallSuccess": 14706,
+      "overallFailure": 20906,
+      "overallSuccessRate": "41.30",
+      "overallFailureRate": "58.70",
+      "weeklyShareOfOverallPct": "6.69"
     },
     {
       "ovseId": "protean",
       "status": "Standard",
       "weeklyRank": 7,
-      "weeklyTotal": 2202,
-      "weeklySuccess": 2091,
-      "weeklyFailure": 111,
-      "weeklySuccessRate": "94.96",
-      "weeklyFailureRate": "5.04",
+      "weeklyTotal": 2335,
+      "weeklySuccess": 2219,
+      "weeklyFailure": 116,
+      "weeklySuccessRate": "95.03",
+      "weeklyFailureRate": "4.97",
       "overallRank": 8,
-      "overallTotal": 46694,
-      "overallSuccess": 43598,
-      "overallFailure": 3096,
-      "overallSuccessRate": "93.37",
-      "overallFailureRate": "6.63",
-      "weeklyShareOfOverallPct": "4.72"
-    },
-    {
-      "ovseId": "tnmc",
-      "status": "Standard",
-      "weeklyRank": 8,
-      "weeklyTotal": 2180,
-      "weeklySuccess": 1262,
-      "weeklyFailure": 918,
-      "weeklySuccessRate": "57.89",
-      "weeklyFailureRate": "42.11",
-      "overallRank": 6,
-      "overallTotal": 72507,
-      "overallSuccess": 49111,
-      "overallFailure": 23396,
-      "overallSuccessRate": "67.73",
-      "overallFailureRate": "32.27",
-      "weeklyShareOfOverallPct": "3.01"
-    },
-    {
-      "ovseId": "dexit",
-      "status": "Standard",
-      "weeklyRank": 9,
-      "weeklyTotal": 1967,
-      "weeklySuccess": 1210,
-      "weeklyFailure": 757,
-      "weeklySuccessRate": "61.51",
-      "weeklyFailureRate": "38.49",
-      "overallRank": 12,
-      "overallTotal": 32067,
-      "overallSuccess": 17932,
-      "overallFailure": 14135,
-      "overallSuccessRate": "55.92",
-      "overallFailureRate": "44.08",
-      "weeklyShareOfOverallPct": "6.13"
-    },
-    {
-      "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-      "status": "Standard",
-      "weeklyRank": 10,
-      "weeklyTotal": 1956,
-      "weeklySuccess": 1304,
-      "weeklyFailure": 652,
-      "weeklySuccessRate": "66.67",
-      "weeklyFailureRate": "33.33",
-      "overallRank": 17,
-      "overallTotal": 17552,
-      "overallSuccess": 11310,
-      "overallFailure": 6242,
-      "overallSuccessRate": "64.44",
-      "overallFailureRate": "35.56",
-      "weeklyShareOfOverallPct": "11.14"
-    },
-    {
-      "ovseId": "arattai",
-      "status": "Standard",
-      "weeklyRank": 11,
-      "weeklyTotal": 1839,
-      "weeklySuccess": 1074,
-      "weeklyFailure": 765,
-      "weeklySuccessRate": "58.40",
-      "weeklyFailureRate": "41.60",
-      "overallRank": 9,
-      "overallTotal": 42259,
-      "overallSuccess": 28333,
-      "overallFailure": 13926,
-      "overallSuccessRate": "67.05",
-      "overallFailureRate": "32.95",
-      "weeklyShareOfOverallPct": "4.35"
+      "overallTotal": 48470,
+      "overallSuccess": 45292,
+      "overallFailure": 3178,
+      "overallSuccessRate": "93.44",
+      "overallFailureRate": "6.56",
+      "weeklyShareOfOverallPct": "4.82"
     },
     {
       "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
       "status": "Standard",
-      "weeklyRank": 12,
-      "weeklyTotal": 1837,
-      "weeklySuccess": 1129,
-      "weeklyFailure": 708,
-      "weeklySuccessRate": "61.46",
-      "weeklyFailureRate": "38.54",
+      "weeklyRank": 8,
+      "weeklyTotal": 2287,
+      "weeklySuccess": 1311,
+      "weeklyFailure": 976,
+      "weeklySuccessRate": "57.32",
+      "weeklyFailureRate": "42.68",
+      "overallRank": 17,
+      "overallTotal": 19140,
+      "overallSuccess": 9570,
+      "overallFailure": 9570,
+      "overallSuccessRate": "50.00",
+      "overallFailureRate": "50.00",
+      "weeklyShareOfOverallPct": "11.95"
+    },
+    {
+      "ovseId": "surepass",
+      "status": "Standard",
+      "weeklyRank": 9,
+      "weeklyTotal": 2175,
+      "weeklySuccess": 1186,
+      "weeklyFailure": 989,
+      "weeklySuccessRate": "54.53",
+      "weeklyFailureRate": "45.47",
+      "overallRank": 15,
+      "overallTotal": 20590,
+      "overallSuccess": 10564,
+      "overallFailure": 10026,
+      "overallSuccessRate": "51.31",
+      "overallFailureRate": "48.69",
+      "weeklyShareOfOverallPct": "10.56"
+    },
+    {
+      "ovseId": "dexit",
+      "status": "Standard",
+      "weeklyRank": 10,
+      "weeklyTotal": 2005,
+      "weeklySuccess": 1195,
+      "weeklyFailure": 810,
+      "weeklySuccessRate": "59.60",
+      "weeklyFailureRate": "40.40",
+      "overallRank": 12,
+      "overallTotal": 33493,
+      "overallSuccess": 18760,
+      "overallFailure": 14733,
+      "overallSuccessRate": "56.01",
+      "overallFailureRate": "43.99",
+      "weeklyShareOfOverallPct": "5.99"
+    },
+    {
+      "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
+      "status": "Standard",
+      "weeklyRank": 11,
+      "weeklyTotal": 1999,
+      "weeklySuccess": 1263,
+      "weeklyFailure": 736,
+      "weeklySuccessRate": "63.18",
+      "weeklyFailureRate": "36.82",
       "overallRank": 18,
-      "overallTotal": 17286,
-      "overallSuccess": 8528,
-      "overallFailure": 8758,
-      "overallSuccessRate": "49.33",
-      "overallFailureRate": "50.67",
-      "weeklyShareOfOverallPct": "10.63"
+      "overallTotal": 18932,
+      "overallSuccess": 12160,
+      "overallFailure": 6772,
+      "overallSuccessRate": "64.23",
+      "overallFailureRate": "35.77",
+      "weeklyShareOfOverallPct": "10.56"
+    },
+    {
+      "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "status": "Surging / High Growth",
+      "weeklyRank": 12,
+      "weeklyTotal": 1948,
+      "weeklySuccess": 1224,
+      "weeklyFailure": 724,
+      "weeklySuccessRate": "62.83",
+      "weeklyFailureRate": "37.17",
+      "overallRank": 30,
+      "overallTotal": 2608,
+      "overallSuccess": 1659,
+      "overallFailure": 949,
+      "overallSuccessRate": "63.61",
+      "overallFailureRate": "36.39",
+      "weeklyShareOfOverallPct": "74.69"
+    },
+    {
+      "ovseId": "tnmc",
+      "status": "Standard",
+      "weeklyRank": 13,
+      "weeklyTotal": 1899,
+      "weeklySuccess": 1150,
+      "weeklyFailure": 749,
+      "weeklySuccessRate": "60.56",
+      "weeklyFailureRate": "39.44",
+      "overallRank": 6,
+      "overallTotal": 74061,
+      "overallSuccess": 50049,
+      "overallFailure": 24012,
+      "overallSuccessRate": "67.58",
+      "overallFailureRate": "32.42",
+      "weeklyShareOfOverallPct": "2.56"
     },
     {
       "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "status": "Standard",
-      "weeklyRank": 13,
-      "weeklyTotal": 1030,
-      "weeklySuccess": 673,
-      "weeklyFailure": 357,
-      "weeklySuccessRate": "65.34",
-      "weeklyFailureRate": "34.66",
+      "weeklyRank": 14,
+      "weeklyTotal": 1805,
+      "weeklySuccess": 1079,
+      "weeklyFailure": 726,
+      "weeklySuccessRate": "59.78",
+      "weeklyFailureRate": "40.22",
       "overallRank": 11,
-      "overallTotal": 32873,
-      "overallSuccess": 18092,
-      "overallFailure": 14781,
-      "overallSuccessRate": "55.04",
-      "overallFailureRate": "44.96",
-      "weeklyShareOfOverallPct": "3.13"
+      "overallTotal": 34450,
+      "overallSuccess": 19039,
+      "overallFailure": 15411,
+      "overallSuccessRate": "55.27",
+      "overallFailureRate": "44.73",
+      "weeklyShareOfOverallPct": "5.24"
+    },
+    {
+      "ovseId": "arattai",
+      "status": "Standard",
+      "weeklyRank": 15,
+      "weeklyTotal": 1759,
+      "weeklySuccess": 1083,
+      "weeklyFailure": 676,
+      "weeklySuccessRate": "61.57",
+      "weeklyFailureRate": "38.43",
+      "overallRank": 9,
+      "overallTotal": 43276,
+      "overallSuccess": 28983,
+      "overallFailure": 14293,
+      "overallSuccessRate": "66.97",
+      "overallFailureRate": "33.03",
+      "weeklyShareOfOverallPct": "4.06"
     },
     {
       "ovseId": "vsign",
       "status": "Standard",
-      "weeklyRank": 14,
-      "weeklyTotal": 813,
-      "weeklySuccess": 725,
-      "weeklyFailure": 88,
-      "weeklySuccessRate": "89.18",
-      "weeklyFailureRate": "10.82",
-      "overallRank": 28,
-      "overallTotal": 2339,
-      "overallSuccess": 1916,
-      "overallFailure": 423,
-      "overallSuccessRate": "81.92",
-      "overallFailureRate": "18.08",
-      "weeklyShareOfOverallPct": "34.76"
+      "weeklyRank": 16,
+      "weeklyTotal": 900,
+      "weeklySuccess": 784,
+      "weeklyFailure": 116,
+      "weeklySuccessRate": "87.11",
+      "weeklyFailureRate": "12.89",
+      "overallRank": 29,
+      "overallTotal": 2878,
+      "overallSuccess": 2391,
+      "overallFailure": 487,
+      "overallSuccessRate": "83.08",
+      "overallFailureRate": "16.92",
+      "weeklyShareOfOverallPct": "31.27"
     },
     {
       "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
       "status": "Standard",
-      "weeklyRank": 15,
-      "weeklyTotal": 523,
-      "weeklySuccess": 266,
-      "weeklyFailure": 257,
-      "weeklySuccessRate": "50.86",
-      "weeklyFailureRate": "49.14",
-      "overallRank": 22,
-      "overallTotal": 7417,
-      "overallSuccess": 4215,
-      "overallFailure": 3202,
-      "overallSuccessRate": "56.83",
-      "overallFailureRate": "43.17",
-      "weeklyShareOfOverallPct": "7.05"
-    },
-    {
-      "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-      "status": "Standard",
-      "weeklyRank": 16,
-      "weeklyTotal": 408,
-      "weeklySuccess": 237,
-      "weeklyFailure": 171,
-      "weeklySuccessRate": "58.09",
-      "weeklyFailureRate": "41.91",
-      "overallRank": 23,
-      "overallTotal": 6914,
-      "overallSuccess": 3619,
-      "overallFailure": 3295,
-      "overallSuccessRate": "52.34",
-      "overallFailureRate": "47.66",
-      "weeklyShareOfOverallPct": "5.90"
-    },
-    {
-      "ovseId": "trustt",
-      "status": "Standard",
       "weeklyRank": 17,
-      "weeklyTotal": 364,
-      "weeklySuccess": 283,
-      "weeklyFailure": 81,
-      "weeklySuccessRate": "77.75",
-      "weeklyFailureRate": "22.25",
-      "overallRank": 15,
-      "overallTotal": 19294,
-      "overallSuccess": 12990,
-      "overallFailure": 6304,
-      "overallSuccessRate": "67.33",
-      "overallFailureRate": "32.67",
-      "weeklyShareOfOverallPct": "1.89"
+      "weeklyTotal": 605,
+      "weeklySuccess": 314,
+      "weeklyFailure": 291,
+      "weeklySuccessRate": "51.90",
+      "weeklyFailureRate": "48.10",
+      "overallRank": 21,
+      "overallTotal": 7850,
+      "overallSuccess": 4447,
+      "overallFailure": 3403,
+      "overallSuccessRate": "56.65",
+      "overallFailureRate": "43.35",
+      "weeklyShareOfOverallPct": "7.71"
     },
     {
       "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "status": "Surging / High Growth",
       "weeklyRank": 18,
-      "weeklyTotal": 343,
-      "weeklySuccess": 159,
-      "weeklyFailure": 184,
-      "weeklySuccessRate": "46.36",
-      "weeklyFailureRate": "53.64",
+      "weeklyTotal": 438,
+      "weeklySuccess": 219,
+      "weeklyFailure": 219,
+      "weeklySuccessRate": "50.00",
+      "weeklyFailureRate": "50.00",
       "overallRank": 35,
-      "overallTotal": 888,
-      "overallSuccess": 395,
-      "overallFailure": 493,
-      "overallSuccessRate": "44.48",
-      "overallFailureRate": "55.52",
-      "weeklyShareOfOverallPct": "38.63"
+      "overallTotal": 1199,
+      "overallSuccess": 548,
+      "overallFailure": 651,
+      "overallSuccessRate": "45.70",
+      "overallFailureRate": "54.30",
+      "weeklyShareOfOverallPct": "36.53"
     },
     {
-      "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+      "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
       "status": "Standard",
       "weeklyRank": 19,
-      "weeklyTotal": 275,
-      "weeklySuccess": 180,
-      "weeklyFailure": 95,
-      "weeklySuccessRate": "65.45",
-      "weeklyFailureRate": "34.55",
-      "overallRank": 26,
-      "overallTotal": 3429,
-      "overallSuccess": 2170,
-      "overallFailure": 1259,
-      "overallSuccessRate": "63.28",
-      "overallFailureRate": "36.72",
-      "weeklyShareOfOverallPct": "8.02"
-    },
-    {
-      "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-      "status": "Standard",
-      "weeklyRank": 20,
-      "weeklyTotal": 240,
-      "weeklySuccess": 206,
-      "weeklyFailure": 34,
-      "weeklySuccessRate": "85.83",
-      "weeklyFailureRate": "14.17",
-      "overallRank": 32,
-      "overallTotal": 1063,
-      "overallSuccess": 869,
-      "overallFailure": 194,
-      "overallSuccessRate": "81.75",
-      "overallFailureRate": "18.25",
-      "weeklyShareOfOverallPct": "22.58"
-    },
-    {
-      "ovseId": "novelpatterns",
-      "status": "Standard",
-      "weeklyRank": 21,
-      "weeklyTotal": 234,
-      "weeklySuccess": 157,
-      "weeklyFailure": 77,
-      "weeklySuccessRate": "67.09",
-      "weeklyFailureRate": "32.91",
-      "overallRank": 34,
-      "overallTotal": 904,
-      "overallSuccess": 558,
-      "overallFailure": 346,
-      "overallSuccessRate": "61.73",
-      "overallFailureRate": "38.27",
-      "weeklyShareOfOverallPct": "25.88"
-    },
-    {
-      "ovseId": "(Blank / Unknown)",
-      "status": "Inactive This Week",
-      "weeklyRank": 22,
-      "weeklyTotal": 226,
-      "weeklySuccess": 0,
-      "weeklyFailure": 226,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 14,
-      "overallTotal": 28009,
-      "overallSuccess": 13929,
-      "overallFailure": 14080,
-      "overallSuccessRate": "49.73",
-      "overallFailureRate": "50.27",
-      "weeklyShareOfOverallPct": "0.81"
-    },
-    {
-      "ovseId": "procam",
-      "status": "Standard",
-      "weeklyRank": 23,
-      "weeklyTotal": 188,
-      "weeklySuccess": 115,
-      "weeklyFailure": 73,
-      "weeklySuccessRate": "61.17",
-      "weeklyFailureRate": "38.83",
-      "overallRank": 7,
-      "overallTotal": 59563,
-      "overallSuccess": 43996,
-      "overallFailure": 15567,
-      "overallSuccessRate": "73.86",
-      "overallFailureRate": "26.14",
-      "weeklyShareOfOverallPct": "0.32"
+      "weeklyTotal": 424,
+      "weeklySuccess": 235,
+      "weeklyFailure": 189,
+      "weeklySuccessRate": "55.42",
+      "weeklyFailureRate": "44.58",
+      "overallRank": 23,
+      "overallTotal": 7199,
+      "overallSuccess": 3777,
+      "overallFailure": 3422,
+      "overallSuccessRate": "52.47",
+      "overallFailureRate": "47.53",
+      "weeklyShareOfOverallPct": "5.89"
     },
     {
       "ovseId": "dreamcast",
       "status": "Standard",
-      "weeklyRank": 24,
-      "weeklyTotal": 136,
-      "weeklySuccess": 50,
-      "weeklyFailure": 86,
-      "weeklySuccessRate": "36.76",
-      "weeklyFailureRate": "63.24",
-      "overallRank": 31,
-      "overallTotal": 1076,
-      "overallSuccess": 749,
-      "overallFailure": 327,
-      "overallSuccessRate": "69.61",
-      "overallFailureRate": "30.39",
-      "weeklyShareOfOverallPct": "12.64"
+      "weeklyRank": 20,
+      "weeklyTotal": 335,
+      "weeklySuccess": 207,
+      "weeklyFailure": 128,
+      "weeklySuccessRate": "61.79",
+      "weeklyFailureRate": "38.21",
+      "overallRank": 33,
+      "overallTotal": 1394,
+      "overallSuccess": 943,
+      "overallFailure": 451,
+      "overallSuccessRate": "67.65",
+      "overallFailureRate": "32.35",
+      "weeklyShareOfOverallPct": "24.03"
     },
     {
-      "ovseId": "cisf",
+      "ovseId": "(Blank / Unknown)",
+      "status": "Inactive This Week",
+      "weeklyRank": 21,
+      "weeklyTotal": 312,
+      "weeklySuccess": 0,
+      "weeklyFailure": 312,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "100.00",
+      "overallRank": 14,
+      "overallTotal": 28246,
+      "overallSuccess": 13929,
+      "overallFailure": 14317,
+      "overallSuccessRate": "49.31",
+      "overallFailureRate": "50.69",
+      "weeklyShareOfOverallPct": "1.10"
+    },
+    {
+      "ovseId": "trustt",
+      "status": "Standard",
+      "weeklyRank": 22,
+      "weeklyTotal": 296,
+      "weeklySuccess": 246,
+      "weeklyFailure": 50,
+      "weeklySuccessRate": "83.11",
+      "weeklyFailureRate": "16.89",
+      "overallRank": 16,
+      "overallTotal": 19561,
+      "overallSuccess": 13211,
+      "overallFailure": 6350,
+      "overallSuccessRate": "67.54",
+      "overallFailureRate": "32.46",
+      "weeklyShareOfOverallPct": "1.51"
+    },
+    {
+      "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "status": "Surging / High Growth",
+      "weeklyRank": 23,
+      "weeklyTotal": 265,
+      "weeklySuccess": 166,
+      "weeklyFailure": 99,
+      "weeklySuccessRate": "62.64",
+      "weeklyFailureRate": "37.36",
+      "overallRank": 58,
+      "overallTotal": 278,
+      "overallSuccess": 176,
+      "overallFailure": 102,
+      "overallSuccessRate": "63.31",
+      "overallFailureRate": "36.69",
+      "weeklyShareOfOverallPct": "95.32"
+    },
+    {
+      "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+      "status": "Standard",
+      "weeklyRank": 24,
+      "weeklyTotal": 221,
+      "weeklySuccess": 166,
+      "weeklyFailure": 55,
+      "weeklySuccessRate": "75.11",
+      "weeklyFailureRate": "24.89",
+      "overallRank": 25,
+      "overallTotal": 3559,
+      "overallSuccess": 2263,
+      "overallFailure": 1296,
+      "overallSuccessRate": "63.59",
+      "overallFailureRate": "36.41",
+      "weeklyShareOfOverallPct": "6.21"
+    },
+    {
+      "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
       "status": "Standard",
       "weeklyRank": 25,
-      "weeklyTotal": 110,
-      "weeklySuccess": 79,
-      "weeklyFailure": 31,
-      "weeklySuccessRate": "71.82",
-      "weeklyFailureRate": "28.18",
-      "overallRank": 21,
-      "overallTotal": 7622,
-      "overallSuccess": 3204,
-      "overallFailure": 4418,
-      "overallSuccessRate": "42.04",
-      "overallFailureRate": "57.96",
-      "weeklyShareOfOverallPct": "1.44"
-    },
-    {
-      "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
-      "status": "Standard",
-      "weeklyRank": 26,
-      "weeklyTotal": 92,
-      "weeklySuccess": 42,
-      "weeklyFailure": 50,
-      "weeklySuccessRate": "45.65",
-      "weeklyFailureRate": "54.35",
-      "overallRank": 60,
-      "overallTotal": 267,
-      "overallSuccess": 103,
-      "overallFailure": 164,
-      "overallSuccessRate": "38.58",
-      "overallFailureRate": "61.42",
-      "weeklyShareOfOverallPct": "34.46"
-    },
-    {
-      "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-      "status": "Surging / High Growth",
-      "weeklyRank": 27,
-      "weeklyTotal": 86,
-      "weeklySuccess": 43,
-      "weeklyFailure": 43,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
-      "overallRank": 63,
-      "overallTotal": 222,
-      "overallSuccess": 46,
-      "overallFailure": 176,
-      "overallSuccessRate": "20.72",
-      "overallFailureRate": "79.28",
-      "weeklyShareOfOverallPct": "38.74"
-    },
-    {
-      "ovseId": "urn:uidai:client:paynearby:08092026",
-      "status": "Standard",
-      "weeklyRank": 28,
-      "weeklyTotal": 80,
-      "weeklySuccess": 58,
-      "weeklyFailure": 22,
-      "weeklySuccessRate": "72.50",
-      "weeklyFailureRate": "27.50",
-      "overallRank": 57,
-      "overallTotal": 280,
-      "overallSuccess": 166,
-      "overallFailure": 114,
-      "overallSuccessRate": "59.29",
-      "overallFailureRate": "40.71",
-      "weeklyShareOfOverallPct": "28.57"
-    },
-    {
-      "ovseId": "truscholar",
-      "status": "Standard",
-      "weeklyRank": 29,
-      "weeklyTotal": 76,
-      "weeklySuccess": 59,
-      "weeklyFailure": 17,
-      "weeklySuccessRate": "77.63",
-      "weeklyFailureRate": "22.37",
-      "overallRank": 24,
-      "overallTotal": 6539,
-      "overallSuccess": 5256,
-      "overallFailure": 1283,
-      "overallSuccessRate": "80.38",
-      "overallFailureRate": "19.62",
-      "weeklyShareOfOverallPct": "1.16"
-    },
-    {
-      "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-      "status": "Standard",
-      "weeklyRank": 30,
-      "weeklyTotal": 74,
-      "weeklySuccess": 28,
-      "weeklyFailure": 46,
-      "weeklySuccessRate": "37.84",
-      "weeklyFailureRate": "62.16",
-      "overallRank": 66,
-      "overallTotal": 212,
-      "overallSuccess": 100,
-      "overallFailure": 112,
-      "overallSuccessRate": "47.17",
-      "overallFailureRate": "52.83",
-      "weeklyShareOfOverallPct": "34.91"
+      "weeklyTotal": 214,
+      "weeklySuccess": 174,
+      "weeklyFailure": 40,
+      "weeklySuccessRate": "81.31",
+      "weeklyFailureRate": "18.69",
+      "overallRank": 34,
+      "overallTotal": 1206,
+      "overallSuccess": 981,
+      "overallFailure": 225,
+      "overallSuccessRate": "81.34",
+      "overallFailureRate": "18.66",
+      "weeklyShareOfOverallPct": "17.74"
     },
     {
       "ovseId": "000",
       "status": "Standard",
-      "weeklyRank": 31,
-      "weeklyTotal": 56,
-      "weeklySuccess": 37,
-      "weeklyFailure": 19,
-      "weeklySuccessRate": "66.07",
-      "weeklyFailureRate": "33.93",
+      "weeklyRank": 26,
+      "weeklyTotal": 135,
+      "weeklySuccess": 48,
+      "weeklyFailure": 87,
+      "weeklySuccessRate": "35.56",
+      "weeklyFailureRate": "64.44",
       "overallRank": 3,
-      "overallTotal": 1220346,
-      "overallSuccess": 1219015,
-      "overallFailure": 1331,
-      "overallSuccessRate": "99.89",
-      "overallFailureRate": "0.11",
-      "weeklyShareOfOverallPct": "0.00"
+      "overallTotal": 1220472,
+      "overallSuccess": 1219054,
+      "overallFailure": 1418,
+      "overallSuccessRate": "99.88",
+      "overallFailureRate": "0.12",
+      "weeklyShareOfOverallPct": "0.01"
     },
     {
-      "ovseId": "entityiq",
+      "ovseId": "cisf",
       "status": "Standard",
-      "weeklyRank": 32,
-      "weeklyTotal": 51,
-      "weeklySuccess": 22,
-      "weeklyFailure": 29,
-      "weeklySuccessRate": "43.14",
-      "weeklyFailureRate": "56.86",
-      "overallRank": 30,
-      "overallTotal": 1433,
-      "overallSuccess": 1107,
-      "overallFailure": 326,
-      "overallSuccessRate": "77.25",
-      "overallFailureRate": "22.75",
-      "weeklyShareOfOverallPct": "3.56"
+      "weeklyRank": 27,
+      "weeklyTotal": 117,
+      "weeklySuccess": 59,
+      "weeklyFailure": 58,
+      "weeklySuccessRate": "50.43",
+      "weeklyFailureRate": "49.57",
+      "overallRank": 22,
+      "overallTotal": 7739,
+      "overallSuccess": 3263,
+      "overallFailure": 4476,
+      "overallSuccessRate": "42.16",
+      "overallFailureRate": "57.84",
+      "weeklyShareOfOverallPct": "1.51"
     },
     {
-      "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+      "ovseId": "procam",
       "status": "Standard",
-      "weeklyRank": 33,
-      "weeklyTotal": 43,
-      "weeklySuccess": 14,
-      "weeklyFailure": 29,
-      "weeklySuccessRate": "32.56",
-      "weeklyFailureRate": "67.44",
-      "overallRank": 29,
-      "overallTotal": 2045,
-      "overallSuccess": 1154,
-      "overallFailure": 891,
-      "overallSuccessRate": "56.43",
-      "overallFailureRate": "43.57",
-      "weeklyShareOfOverallPct": "2.10"
+      "weeklyRank": 28,
+      "weeklyTotal": 91,
+      "weeklySuccess": 53,
+      "weeklyFailure": 38,
+      "weeklySuccessRate": "58.24",
+      "weeklyFailureRate": "41.76",
+      "overallRank": 7,
+      "overallTotal": 59640,
+      "overallSuccess": 44043,
+      "overallFailure": 15597,
+      "overallSuccessRate": "73.85",
+      "overallFailureRate": "26.15",
+      "weeklyShareOfOverallPct": "0.15"
+    },
+    {
+      "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "status": "New Entrant",
+      "weeklyRank": 29,
+      "weeklyTotal": 78,
+      "weeklySuccess": 55,
+      "weeklyFailure": 23,
+      "weeklySuccessRate": "70.51",
+      "weeklyFailureRate": "29.49",
+      "overallRank": 117,
+      "overallTotal": 78,
+      "overallSuccess": 55,
+      "overallFailure": 23,
+      "overallSuccessRate": "70.51",
+      "overallFailureRate": "29.49",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "status": "Standard",
+      "weeklyRank": 30,
+      "weeklyTotal": 62,
+      "weeklySuccess": 51,
+      "weeklyFailure": 11,
+      "weeklySuccessRate": "82.26",
+      "weeklyFailureRate": "17.74",
+      "overallRank": 63,
+      "overallTotal": 263,
+      "overallSuccess": 77,
+      "overallFailure": 186,
+      "overallSuccessRate": "29.28",
+      "overallFailureRate": "70.72",
+      "weeklyShareOfOverallPct": "23.57"
+    },
+    {
+      "ovseId": "truscholar",
+      "status": "Standard",
+      "weeklyRank": 31,
+      "weeklyTotal": 57,
+      "weeklySuccess": 48,
+      "weeklyFailure": 9,
+      "weeklySuccessRate": "84.21",
+      "weeklyFailureRate": "15.79",
+      "overallRank": 24,
+      "overallTotal": 6584,
+      "overallSuccess": 5294,
+      "overallFailure": 1290,
+      "overallSuccessRate": "80.41",
+      "overallFailureRate": "19.59",
+      "weeklyShareOfOverallPct": "0.87"
     },
     {
       "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
       "status": "Standard",
-      "weeklyRank": 35,
-      "weeklyTotal": 43,
-      "weeklySuccess": 21,
-      "weeklyFailure": 22,
-      "weeklySuccessRate": "48.84",
-      "weeklyFailureRate": "51.16",
-      "overallRank": 42,
-      "overallTotal": 589,
-      "overallSuccess": 346,
-      "overallFailure": 243,
-      "overallSuccessRate": "58.74",
-      "overallFailureRate": "41.26",
-      "weeklyShareOfOverallPct": "7.30"
+      "weeklyRank": 32,
+      "weeklyTotal": 57,
+      "weeklySuccess": 36,
+      "weeklyFailure": 21,
+      "weeklySuccessRate": "63.16",
+      "weeklyFailureRate": "36.84",
+      "overallRank": 41,
+      "overallTotal": 632,
+      "overallSuccess": 375,
+      "overallFailure": 257,
+      "overallSuccessRate": "59.34",
+      "overallFailureRate": "40.66",
+      "weeklyShareOfOverallPct": "9.02"
     },
     {
-      "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-      "status": "Surging / High Growth",
+      "ovseId": "entityiq",
+      "status": "Standard",
+      "weeklyRank": 33,
+      "weeklyTotal": 51,
+      "weeklySuccess": 29,
+      "weeklyFailure": 22,
+      "weeklySuccessRate": "56.86",
+      "weeklyFailureRate": "43.14",
+      "overallRank": 32,
+      "overallTotal": 1451,
+      "overallSuccess": 1116,
+      "overallFailure": 335,
+      "overallSuccessRate": "76.91",
+      "overallFailureRate": "23.09",
+      "weeklyShareOfOverallPct": "3.51"
+    },
+    {
+      "ovseId": "isolve",
+      "status": "Standard",
       "weeklyRank": 34,
-      "weeklyTotal": 43,
-      "weeklySuccess": 11,
-      "weeklyFailure": 32,
-      "weeklySuccessRate": "25.58",
-      "weeklyFailureRate": "74.42",
-      "overallRank": 101,
-      "overallTotal": 111,
-      "overallSuccess": 14,
-      "overallFailure": 97,
-      "overallSuccessRate": "12.61",
-      "overallFailureRate": "87.39",
-      "weeklyShareOfOverallPct": "38.74"
+      "weeklyTotal": 48,
+      "weeklySuccess": 43,
+      "weeklyFailure": 5,
+      "weeklySuccessRate": "89.58",
+      "weeklyFailureRate": "10.42",
+      "overallRank": 51,
+      "overallTotal": 389,
+      "overallSuccess": 342,
+      "overallFailure": 47,
+      "overallSuccessRate": "87.92",
+      "overallFailureRate": "12.08",
+      "weeklyShareOfOverallPct": "12.34"
+    },
+    {
+      "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "status": "Surging / High Growth",
+      "weeklyRank": 35,
+      "weeklyTotal": 47,
+      "weeklySuccess": 18,
+      "weeklyFailure": 29,
+      "weeklySuccessRate": "38.30",
+      "weeklyFailureRate": "61.70",
+      "overallRank": 119,
+      "overallTotal": 69,
+      "overallSuccess": 29,
+      "overallFailure": 40,
+      "overallSuccessRate": "42.03",
+      "overallFailureRate": "57.97",
+      "weeklyShareOfOverallPct": "68.12"
+    },
+    {
+      "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "status": "Surging / High Growth",
+      "weeklyRank": 36,
+      "weeklyTotal": 47,
+      "weeklySuccess": 18,
+      "weeklyFailure": 29,
+      "weeklySuccessRate": "38.30",
+      "weeklyFailureRate": "61.70",
+      "overallRank": 121,
+      "overallTotal": 69,
+      "overallSuccess": 31,
+      "overallFailure": 38,
+      "overallSuccessRate": "44.93",
+      "overallFailureRate": "55.07",
+      "weeklyShareOfOverallPct": "68.12"
     },
     {
       "ovseId": "ooru_digital",
       "status": "Standard",
-      "weeklyRank": 36,
-      "weeklyTotal": 42,
-      "weeklySuccess": 37,
-      "weeklyFailure": 5,
-      "weeklySuccessRate": "88.10",
-      "weeklyFailureRate": "11.90",
-      "overallRank": 25,
-      "overallTotal": 3445,
-      "overallSuccess": 2691,
-      "overallFailure": 754,
-      "overallSuccessRate": "78.11",
-      "overallFailureRate": "21.89",
-      "weeklyShareOfOverallPct": "1.22"
+      "weeklyRank": 37,
+      "weeklyTotal": 33,
+      "weeklySuccess": 32,
+      "weeklyFailure": 1,
+      "weeklySuccessRate": "96.97",
+      "weeklyFailureRate": "3.03",
+      "overallRank": 26,
+      "overallTotal": 3476,
+      "overallSuccess": 2721,
+      "overallFailure": 755,
+      "overallSuccessRate": "78.28",
+      "overallFailureRate": "21.72",
+      "weeklyShareOfOverallPct": "0.95"
+    },
+    {
+      "ovseId": "navadhan",
+      "status": "Standard",
+      "weeklyRank": 38,
+      "weeklyTotal": 29,
+      "weeklySuccess": 3,
+      "weeklyFailure": 26,
+      "weeklySuccessRate": "10.34",
+      "weeklyFailureRate": "89.66",
+      "overallRank": 108,
+      "overallTotal": 95,
+      "overallSuccess": 10,
+      "overallFailure": 85,
+      "overallSuccessRate": "10.53",
+      "overallFailureRate": "89.47",
+      "weeklyShareOfOverallPct": "30.53"
     },
     {
       "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
       "status": "Standard",
-      "weeklyRank": 37,
-      "weeklyTotal": 40,
-      "weeklySuccess": 10,
-      "weeklyFailure": 30,
-      "weeklySuccessRate": "25.00",
-      "weeklyFailureRate": "75.00",
-      "overallRank": 75,
-      "overallTotal": 190,
-      "overallSuccess": 30,
-      "overallFailure": 160,
-      "overallSuccessRate": "15.79",
-      "overallFailureRate": "84.21",
-      "weeklyShareOfOverallPct": "21.05"
-    },
-    {
-      "ovseId": "navadhan",
-      "status": "Surging / High Growth",
-      "weeklyRank": 38,
-      "weeklyTotal": 38,
-      "weeklySuccess": 7,
-      "weeklyFailure": 31,
-      "weeklySuccessRate": "18.42",
-      "weeklyFailureRate": "81.58",
-      "overallRank": 119,
-      "overallTotal": 66,
-      "overallSuccess": 7,
-      "overallFailure": 59,
-      "overallSuccessRate": "10.61",
-      "overallFailureRate": "89.39",
-      "weeklyShareOfOverallPct": "57.58"
-    },
-    {
-      "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
-      "status": "Surging / High Growth",
       "weeklyRank": 39,
-      "weeklyTotal": 27,
-      "weeklySuccess": 1,
-      "weeklyFailure": 26,
-      "weeklySuccessRate": "3.70",
-      "weeklyFailureRate": "96.30",
-      "overallRank": 135,
-      "overallTotal": 49,
-      "overallSuccess": 2,
-      "overallFailure": 47,
-      "overallSuccessRate": "4.08",
-      "overallFailureRate": "95.92",
-      "weeklyShareOfOverallPct": "55.10"
+      "weeklyTotal": 24,
+      "weeklySuccess": 5,
+      "weeklyFailure": 19,
+      "weeklySuccessRate": "20.83",
+      "weeklyFailureRate": "79.17",
+      "overallRank": 67,
+      "overallTotal": 214,
+      "overallSuccess": 35,
+      "overallFailure": 179,
+      "overallSuccessRate": "16.36",
+      "overallFailureRate": "83.64",
+      "weeklyShareOfOverallPct": "11.21"
     },
     {
-      "ovseId": "secureedge",
+      "ovseId": "transaction_analysts",
       "status": "Standard",
-      "weeklyRank": 40,
-      "weeklyTotal": 25,
-      "weeklySuccess": 14,
-      "weeklyFailure": 11,
-      "weeklySuccessRate": "56.00",
-      "weeklyFailureRate": "44.00",
-      "overallRank": 82,
-      "overallTotal": 164,
-      "overallSuccess": 56,
-      "overallFailure": 108,
-      "overallSuccessRate": "34.15",
-      "overallFailureRate": "65.85",
-      "weeklyShareOfOverallPct": "15.24"
+      "weeklyRank": 42,
+      "weeklyTotal": 23,
+      "weeklySuccess": 18,
+      "weeklyFailure": 5,
+      "weeklySuccessRate": "78.26",
+      "weeklyFailureRate": "21.74",
+      "overallRank": 37,
+      "overallTotal": 907,
+      "overallSuccess": 741,
+      "overallFailure": 166,
+      "overallSuccessRate": "81.70",
+      "overallFailureRate": "18.30",
+      "weeklyShareOfOverallPct": "2.54"
+    },
+    {
+      "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+      "status": "Standard",
+      "weeklyRank": 41,
+      "weeklyTotal": 23,
+      "weeklySuccess": 10,
+      "weeklyFailure": 13,
+      "weeklySuccessRate": "43.48",
+      "weeklyFailureRate": "56.52",
+      "overallRank": 78,
+      "overallTotal": 183,
+      "overallSuccess": 92,
+      "overallFailure": 91,
+      "overallSuccessRate": "50.27",
+      "overallFailureRate": "49.73",
+      "weeklyShareOfOverallPct": "12.57"
     },
     {
       "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
       "status": "New Entrant",
-      "weeklyRank": 41,
+      "weeklyRank": 40,
       "weeklyTotal": 23,
       "weeklySuccess": 19,
       "weeklyFailure": 4,
       "weeklySuccessRate": "82.61",
       "weeklyFailureRate": "17.39",
-      "overallRank": 168,
+      "overallRank": 172,
       "overallTotal": 23,
       "overallSuccess": 19,
       "overallFailure": 4,
@@ -4963,525 +4872,372 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "100.00"
     },
     {
-      "ovseId": "ebitaus",
-      "status": "Standard",
-      "weeklyRank": 42,
-      "weeklyTotal": 22,
-      "weeklySuccess": 19,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "86.36",
-      "weeklyFailureRate": "13.64",
-      "overallRank": 83,
-      "overallTotal": 164,
-      "overallSuccess": 44,
-      "overallFailure": 120,
-      "overallSuccessRate": "26.83",
-      "overallFailureRate": "73.17",
-      "weeklyShareOfOverallPct": "13.41"
-    },
-    {
-      "ovseId": "isolve",
+      "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
       "status": "Standard",
       "weeklyRank": 43,
-      "weeklyTotal": 21,
-      "weeklySuccess": 21,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 51,
-      "overallTotal": 346,
-      "overallSuccess": 304,
-      "overallFailure": 42,
-      "overallSuccessRate": "87.86",
-      "overallFailureRate": "12.14",
-      "weeklyShareOfOverallPct": "6.07"
-    },
-    {
-      "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-      "status": "Inactive This Week",
-      "weeklyRank": 44,
       "weeklyTotal": 17,
-      "weeklySuccess": 0,
-      "weeklyFailure": 17,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 180,
-      "overallTotal": 17,
-      "overallSuccess": 0,
-      "overallFailure": 17,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "digitapai",
-      "status": "Standard",
-      "weeklyRank": 45,
-      "weeklyTotal": 16,
-      "weeklySuccess": 13,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "81.25",
-      "weeklyFailureRate": "18.75",
-      "overallRank": 54,
-      "overallTotal": 306,
-      "overallSuccess": 214,
-      "overallFailure": 92,
-      "overallSuccessRate": "69.93",
-      "overallFailureRate": "30.07",
-      "weeklyShareOfOverallPct": "5.23"
-    },
-    {
-      "ovseId": "frslabs",
-      "status": "Standard",
-      "weeklyRank": 46,
-      "weeklyTotal": 15,
-      "weeklySuccess": 9,
-      "weeklyFailure": 6,
-      "weeklySuccessRate": "60.00",
-      "weeklyFailureRate": "40.00",
-      "overallRank": 44,
-      "overallTotal": 475,
-      "overallSuccess": 282,
-      "overallFailure": 193,
-      "overallSuccessRate": "59.37",
-      "overallFailureRate": "40.63",
-      "weeklyShareOfOverallPct": "3.16"
-    },
-    {
-      "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-      "status": "Standard",
-      "weeklyRank": 47,
-      "weeklyTotal": 15,
-      "weeklySuccess": 7,
-      "weeklyFailure": 8,
-      "weeklySuccessRate": "46.67",
-      "weeklyFailureRate": "53.33",
-      "overallRank": 72,
-      "overallTotal": 194,
-      "overallSuccess": 79,
-      "overallFailure": 115,
-      "overallSuccessRate": "40.72",
-      "overallFailureRate": "59.28",
-      "weeklyShareOfOverallPct": "7.73"
-    },
-    {
-      "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-      "status": "Standard",
-      "weeklyRank": 50,
-      "weeklyTotal": 14,
-      "weeklySuccess": 7,
-      "weeklyFailure": 7,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
-      "overallRank": 38,
-      "overallTotal": 671,
-      "overallSuccess": 439,
-      "overallFailure": 232,
-      "overallSuccessRate": "65.42",
-      "overallFailureRate": "34.58",
-      "weeklyShareOfOverallPct": "2.09"
-    },
-    {
-      "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-      "status": "Standard",
-      "weeklyRank": 51,
-      "weeklyTotal": 14,
-      "weeklySuccess": 12,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "85.71",
-      "weeklyFailureRate": "14.29",
-      "overallRank": 88,
-      "overallTotal": 156,
-      "overallSuccess": 100,
-      "overallFailure": 56,
-      "overallSuccessRate": "64.10",
-      "overallFailureRate": "35.90",
-      "weeklyShareOfOverallPct": "8.97"
-    },
-    {
-      "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-      "status": "Surging / High Growth",
-      "weeklyRank": 49,
-      "weeklyTotal": 14,
-      "weeklySuccess": 7,
-      "weeklyFailure": 7,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
-      "overallRank": 172,
-      "overallTotal": 22,
-      "overallSuccess": 11,
-      "overallFailure": 11,
-      "overallSuccessRate": "50.00",
-      "overallFailureRate": "50.00",
-      "weeklyShareOfOverallPct": "63.64"
-    },
-    {
-      "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-      "status": "New Entrant",
-      "weeklyRank": 48,
-      "weeklyTotal": 14,
-      "weeklySuccess": 11,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "78.57",
-      "weeklyFailureRate": "21.43",
-      "overallRank": 189,
-      "overallTotal": 14,
-      "overallSuccess": 11,
-      "overallFailure": 3,
-      "overallSuccessRate": "78.57",
-      "overallFailureRate": "21.43",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
-      "status": "Standard",
-      "weeklyRank": 52,
-      "weeklyTotal": 13,
       "weeklySuccess": 3,
-      "weeklyFailure": 10,
-      "weeklySuccessRate": "23.08",
-      "weeklyFailureRate": "76.92",
-      "overallRank": 96,
-      "overallTotal": 132,
-      "overallSuccess": 23,
-      "overallFailure": 109,
-      "overallSuccessRate": "17.42",
-      "overallFailureRate": "82.58",
-      "weeklyShareOfOverallPct": "9.85"
+      "weeklyFailure": 14,
+      "weeklySuccessRate": "17.65",
+      "weeklyFailureRate": "82.35",
+      "overallRank": 99,
+      "overallTotal": 128,
+      "overallSuccess": 17,
+      "overallFailure": 111,
+      "overallSuccessRate": "13.28",
+      "overallFailureRate": "86.72",
+      "weeklyShareOfOverallPct": "13.28"
     },
     {
-      "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
-      "status": "New Entrant",
-      "weeklyRank": 53,
-      "weeklyTotal": 11,
-      "weeklySuccess": 8,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "72.73",
-      "weeklyFailureRate": "27.27",
-      "overallRank": 205,
-      "overallTotal": 11,
-      "overallSuccess": 8,
-      "overallFailure": 3,
-      "overallSuccessRate": "72.73",
-      "overallFailureRate": "27.27",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-      "status": "Surging / High Growth",
-      "weeklyRank": 54,
-      "weeklyTotal": 10,
-      "weeklySuccess": 8,
+      "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+      "status": "Standard",
+      "weeklyRank": 44,
+      "weeklyTotal": 16,
+      "weeklySuccess": 14,
       "weeklyFailure": 2,
-      "weeklySuccessRate": "80.00",
-      "weeklyFailureRate": "20.00",
-      "overallRank": 171,
-      "overallTotal": 22,
-      "overallSuccess": 13,
-      "overallFailure": 9,
-      "overallSuccessRate": "59.09",
-      "overallFailureRate": "40.91",
-      "weeklyShareOfOverallPct": "45.45"
-    },
-    {
-      "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
-      "status": "Standard",
-      "weeklyRank": 57,
-      "weeklyTotal": 9,
-      "weeklySuccess": 4,
-      "weeklyFailure": 5,
-      "weeklySuccessRate": "44.44",
-      "weeklyFailureRate": "55.56",
-      "overallRank": 13,
-      "overallTotal": 28320,
-      "overallSuccess": 16134,
-      "overallFailure": 12186,
-      "overallSuccessRate": "56.97",
-      "overallFailureRate": "43.03",
-      "weeklyShareOfOverallPct": "0.03"
-    },
-    {
-      "ovseId": "decentro",
-      "status": "Standard",
-      "weeklyRank": 58,
-      "weeklyTotal": 9,
-      "weeklySuccess": 9,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 61,
-      "overallTotal": 264,
-      "overallSuccess": 97,
-      "overallFailure": 167,
-      "overallSuccessRate": "36.74",
-      "overallFailureRate": "63.26",
-      "weeklyShareOfOverallPct": "3.41"
-    },
-    {
-      "ovseId": "202611261268",
-      "status": "Inactive This Week",
-      "weeklyRank": 55,
-      "weeklyTotal": 9,
-      "weeklySuccess": 0,
-      "weeklyFailure": 9,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 207,
-      "overallTotal": 11,
-      "overallSuccess": 0,
-      "overallFailure": 11,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "81.82"
-    },
-    {
-      "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
-      "status": "Inactive This Week",
-      "weeklyRank": 56,
-      "weeklyTotal": 9,
-      "weeklySuccess": 0,
-      "weeklyFailure": 9,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 217,
-      "overallTotal": 9,
-      "overallSuccess": 0,
-      "overallFailure": 9,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
+      "weeklySuccessRate": "87.50",
+      "weeklyFailureRate": "12.50",
+      "overallRank": 109,
+      "overallTotal": 94,
+      "overallSuccess": 44,
+      "overallFailure": 50,
+      "overallSuccessRate": "46.81",
+      "overallFailureRate": "53.19",
+      "weeklyShareOfOverallPct": "17.02"
     },
     {
       "ovseId": "tspolice",
       "status": "Standard",
-      "weeklyRank": 62,
-      "weeklyTotal": 8,
+      "weeklyRank": 45,
+      "weeklyTotal": 15,
       "weeklySuccess": 4,
-      "weeklyFailure": 4,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
+      "weeklyFailure": 11,
+      "weeklySuccessRate": "26.67",
+      "weeklyFailureRate": "73.33",
       "overallRank": 2,
-      "overallTotal": 2248711,
-      "overallSuccess": 645218,
-      "overallFailure": 1603493,
+      "overallTotal": 2248720,
+      "overallSuccess": 645220,
+      "overallFailure": 1603500,
       "overallSuccessRate": "28.69",
       "overallFailureRate": "71.31",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "mantra",
+      "ovseId": "rjil",
       "status": "Standard",
-      "weeklyRank": 63,
-      "weeklyTotal": 8,
-      "weeklySuccess": 6,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "75.00",
-      "weeklyFailureRate": "25.00",
-      "overallRank": 39,
-      "overallTotal": 669,
-      "overallSuccess": 553,
-      "overallFailure": 116,
-      "overallSuccessRate": "82.66",
-      "overallFailureRate": "17.34",
-      "weeklyShareOfOverallPct": "1.20"
+      "weeklyRank": 46,
+      "weeklyTotal": 14,
+      "weeklySuccess": 11,
+      "weeklyFailure": 3,
+      "weeklySuccessRate": "78.57",
+      "weeklyFailureRate": "21.43",
+      "overallRank": 36,
+      "overallTotal": 987,
+      "overallSuccess": 858,
+      "overallFailure": 129,
+      "overallSuccessRate": "86.93",
+      "overallFailureRate": "13.07",
+      "weeklyShareOfOverallPct": "1.42"
     },
     {
-      "ovseId": "evaluit",
+      "ovseId": "pathikgp",
       "status": "Standard",
-      "weeklyRank": 61,
-      "weeklyTotal": 8,
+      "weeklyRank": 47,
+      "weeklyTotal": 14,
+      "weeklySuccess": 5,
+      "weeklyFailure": 9,
+      "weeklySuccessRate": "35.71",
+      "weeklyFailureRate": "64.29",
+      "overallRank": 53,
+      "overallTotal": 336,
+      "overallSuccess": 239,
+      "overallFailure": 97,
+      "overallSuccessRate": "71.13",
+      "overallFailureRate": "28.87",
+      "weeklyShareOfOverallPct": "4.17"
+    },
+    {
+      "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
+      "status": "Standard",
+      "weeklyRank": 48,
+      "weeklyTotal": 14,
       "weeklySuccess": 4,
-      "weeklyFailure": 4,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
-      "overallRank": 43,
-      "overallTotal": 524,
-      "overallSuccess": 371,
-      "overallFailure": 153,
-      "overallSuccessRate": "70.80",
-      "overallFailureRate": "29.20",
-      "weeklyShareOfOverallPct": "1.53"
+      "weeklyFailure": 10,
+      "weeklySuccessRate": "28.57",
+      "weeklyFailureRate": "71.43",
+      "overallRank": 97,
+      "overallTotal": 133,
+      "overallSuccess": 24,
+      "overallFailure": 109,
+      "overallSuccessRate": "18.05",
+      "overallFailureRate": "81.95",
+      "weeklyShareOfOverallPct": "10.53"
     },
     {
-      "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-      "status": "Standard",
-      "weeklyRank": 60,
-      "weeklyTotal": 8,
-      "weeklySuccess": 7,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "87.50",
-      "weeklyFailureRate": "12.50",
-      "overallRank": 55,
-      "overallTotal": 300,
-      "overallSuccess": 216,
-      "overallFailure": 84,
-      "overallSuccessRate": "72.00",
-      "overallFailureRate": "28.00",
-      "weeklyShareOfOverallPct": "2.67"
-    },
-    {
-      "ovseId": "bfhl",
-      "status": "Inactive This Week",
-      "weeklyRank": 59,
-      "weeklyTotal": 8,
-      "weeklySuccess": 0,
+      "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+      "status": "New Entrant",
+      "weeklyRank": 49,
+      "weeklyTotal": 14,
+      "weeklySuccess": 6,
       "weeklyFailure": 8,
+      "weeklySuccessRate": "42.86",
+      "weeklyFailureRate": "57.14",
+      "overallRank": 198,
+      "overallTotal": 14,
+      "overallSuccess": 6,
+      "overallFailure": 8,
+      "overallSuccessRate": "42.86",
+      "overallFailureRate": "57.14",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:paynearby:08092026",
+      "status": "Standard",
+      "weeklyRank": 51,
+      "weeklyTotal": 13,
+      "weeklySuccess": 11,
+      "weeklyFailure": 2,
+      "weeklySuccessRate": "84.62",
+      "weeklyFailureRate": "15.38",
+      "overallRank": 56,
+      "overallTotal": 291,
+      "overallSuccess": 175,
+      "overallFailure": 116,
+      "overallSuccessRate": "60.14",
+      "overallFailureRate": "39.86",
+      "weeklyShareOfOverallPct": "4.47"
+    },
+    {
+      "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "status": "Standard",
+      "weeklyRank": 52,
+      "weeklyTotal": 13,
+      "weeklySuccess": 12,
+      "weeklyFailure": 1,
+      "weeklySuccessRate": "92.31",
+      "weeklyFailureRate": "7.69",
+      "overallRank": 85,
+      "overallTotal": 166,
+      "overallSuccess": 109,
+      "overallFailure": 57,
+      "overallSuccessRate": "65.66",
+      "overallFailureRate": "34.34",
+      "weeklyShareOfOverallPct": "7.83"
+    },
+    {
+      "ovseId": "urn:uidai:client:verismart:202612218516",
+      "status": "New Entrant",
+      "weeklyRank": 50,
+      "weeklyTotal": 13,
+      "weeklySuccess": 4,
+      "weeklyFailure": 9,
+      "weeklySuccessRate": "30.77",
+      "weeklyFailureRate": "69.23",
+      "overallRank": 200,
+      "overallTotal": 13,
+      "overallSuccess": 4,
+      "overallFailure": 9,
+      "overallSuccessRate": "30.77",
+      "overallFailureRate": "69.23",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+      "status": "Standard",
+      "weeklyRank": 53,
+      "weeklyTotal": 12,
+      "weeklySuccess": 3,
+      "weeklyFailure": 9,
+      "weeklySuccessRate": "25.00",
+      "weeklyFailureRate": "75.00",
+      "overallRank": 66,
+      "overallTotal": 220,
+      "overallSuccess": 102,
+      "overallFailure": 118,
+      "overallSuccessRate": "46.36",
+      "overallFailureRate": "53.64",
+      "weeklyShareOfOverallPct": "5.45"
+    },
+    {
+      "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
+      "status": "Inactive This Week",
+      "weeklyRank": 54,
+      "weeklyTotal": 11,
+      "weeklySuccess": 0,
+      "weeklyFailure": 11,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "100.00",
-      "overallRank": 120,
-      "overallTotal": 65,
-      "overallSuccess": 45,
-      "overallFailure": 20,
-      "overallSuccessRate": "69.23",
-      "overallFailureRate": "30.77",
-      "weeklyShareOfOverallPct": "12.31"
+      "overallRank": 71,
+      "overallTotal": 205,
+      "overallSuccess": 79,
+      "overallFailure": 126,
+      "overallSuccessRate": "38.54",
+      "overallFailureRate": "61.46",
+      "weeklyShareOfOverallPct": "5.37"
     },
     {
-      "ovseId": "perfios",
+      "ovseId": "secureedge",
       "status": "Standard",
-      "weeklyRank": 66,
-      "weeklyTotal": 7,
-      "weeklySuccess": 7,
+      "weeklyRank": 55,
+      "weeklyTotal": 10,
+      "weeklySuccess": 10,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 41,
-      "overallTotal": 600,
-      "overallSuccess": 410,
-      "overallFailure": 190,
-      "overallSuccessRate": "68.33",
-      "overallFailureRate": "31.67",
-      "weeklyShareOfOverallPct": "1.17"
-    },
-    {
-      "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
-      "status": "Standard",
-      "weeklyRank": 67,
-      "weeklyTotal": 7,
-      "weeklySuccess": 6,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "85.71",
-      "weeklyFailureRate": "14.29",
       "overallRank": 81,
-      "overallTotal": 165,
-      "overallSuccess": 86,
-      "overallFailure": 79,
-      "overallSuccessRate": "52.12",
-      "overallFailureRate": "47.88",
-      "weeklyShareOfOverallPct": "4.24"
+      "overallTotal": 174,
+      "overallSuccess": 66,
+      "overallFailure": 108,
+      "overallSuccessRate": "37.93",
+      "overallFailureRate": "62.07",
+      "weeklyShareOfOverallPct": "5.75"
     },
     {
-      "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
+      "ovseId": "apiclub",
       "status": "Standard",
-      "weeklyRank": 65,
+      "weeklyRank": 56,
+      "weeklyTotal": 9,
+      "weeklySuccess": 7,
+      "weeklyFailure": 2,
+      "weeklySuccessRate": "77.78",
+      "weeklyFailureRate": "22.22",
+      "overallRank": 65,
+      "overallTotal": 225,
+      "overallSuccess": 129,
+      "overallFailure": 96,
+      "overallSuccessRate": "57.33",
+      "overallFailureRate": "42.67",
+      "weeklyShareOfOverallPct": "4.00"
+    },
+    {
+      "ovseId": "bioenable",
+      "status": "Standard",
+      "weeklyRank": 58,
+      "weeklyTotal": 8,
+      "weeklySuccess": 3,
+      "weeklyFailure": 5,
+      "weeklySuccessRate": "37.50",
+      "weeklyFailureRate": "62.50",
+      "overallRank": 69,
+      "overallTotal": 206,
+      "overallSuccess": 153,
+      "overallFailure": 53,
+      "overallSuccessRate": "74.27",
+      "overallFailureRate": "25.73",
+      "weeklyShareOfOverallPct": "3.88"
+    },
+    {
+      "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+      "status": "Standard",
+      "weeklyRank": 57,
+      "weeklyTotal": 8,
+      "weeklySuccess": 3,
+      "weeklyFailure": 5,
+      "weeklySuccessRate": "37.50",
+      "weeklyFailureRate": "62.50",
+      "overallRank": 72,
+      "overallTotal": 203,
+      "overallSuccess": 87,
+      "overallFailure": 116,
+      "overallSuccessRate": "42.86",
+      "overallFailureRate": "57.14",
+      "weeklyShareOfOverallPct": "3.94"
+    },
+    {
+      "ovseId": "digio",
+      "status": "Standard",
+      "weeklyRank": 60,
       "weeklyTotal": 7,
       "weeklySuccess": 5,
       "weeklyFailure": 2,
       "weeklySuccessRate": "71.43",
       "weeklyFailureRate": "28.57",
-      "overallRank": 109,
-      "overallTotal": 86,
-      "overallSuccess": 33,
-      "overallFailure": 53,
-      "overallSuccessRate": "38.37",
-      "overallFailureRate": "61.63",
-      "weeklyShareOfOverallPct": "8.14"
+      "overallRank": 48,
+      "overallTotal": 422,
+      "overallSuccess": 293,
+      "overallFailure": 129,
+      "overallSuccessRate": "69.43",
+      "overallFailureRate": "30.57",
+      "weeklyShareOfOverallPct": "1.66"
     },
     {
-      "ovseId": "1a2f",
-      "status": "Inactive This Week",
-      "weeklyRank": 64,
-      "weeklyTotal": 7,
-      "weeklySuccess": 0,
-      "weeklyFailure": 7,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 124,
-      "overallTotal": 62,
-      "overallSuccess": 0,
-      "overallFailure": 62,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "11.29"
-    },
-    {
-      "ovseId": "transaction_analysts",
+      "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
       "status": "Standard",
-      "weeklyRank": 68,
-      "weeklyTotal": 6,
-      "weeklySuccess": 6,
+      "weeklyRank": 59,
+      "weeklyTotal": 7,
+      "weeklySuccess": 7,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 36,
-      "overallTotal": 884,
-      "overallSuccess": 723,
-      "overallFailure": 161,
-      "overallSuccessRate": "81.79",
-      "overallFailureRate": "18.21",
-      "weeklyShareOfOverallPct": "0.68"
+      "overallRank": 64,
+      "overallTotal": 257,
+      "overallSuccess": 128,
+      "overallFailure": 129,
+      "overallSuccessRate": "49.81",
+      "overallFailureRate": "50.19",
+      "weeklyShareOfOverallPct": "2.72"
+    },
+    {
+      "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+      "status": "Standard",
+      "weeklyRank": 61,
+      "weeklyTotal": 6,
+      "weeklySuccess": 4,
+      "weeklyFailure": 2,
+      "weeklySuccessRate": "66.67",
+      "weeklyFailureRate": "33.33",
+      "overallRank": 31,
+      "overallTotal": 2051,
+      "overallSuccess": 1158,
+      "overallFailure": 893,
+      "overallSuccessRate": "56.46",
+      "overallFailureRate": "43.54",
+      "weeklyShareOfOverallPct": "0.29"
     },
     {
       "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
       "status": "Standard",
-      "weeklyRank": 72,
+      "weeklyRank": 62,
       "weeklyTotal": 5,
-      "weeklySuccess": 3,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "60.00",
-      "weeklyFailureRate": "40.00",
+      "weeklySuccess": 5,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
       "overallRank": 50,
-      "overallTotal": 394,
-      "overallSuccess": 194,
+      "overallTotal": 399,
+      "overallSuccess": 199,
       "overallFailure": 200,
-      "overallSuccessRate": "49.24",
-      "overallFailureRate": "50.76",
-      "weeklyShareOfOverallPct": "1.27"
+      "overallSuccessRate": "49.87",
+      "overallFailureRate": "50.13",
+      "weeklyShareOfOverallPct": "1.25"
     },
     {
-      "ovseId": "apiclub",
+      "ovseId": "baldortpl",
       "status": "Standard",
-      "weeklyRank": 73,
+      "weeklyRank": 63,
       "weeklyTotal": 5,
-      "weeklySuccess": 3,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "60.00",
-      "weeklyFailureRate": "40.00",
-      "overallRank": 64,
-      "overallTotal": 221,
-      "overallSuccess": 125,
-      "overallFailure": 96,
-      "overallSuccessRate": "56.56",
-      "overallFailureRate": "43.44",
-      "weeklyShareOfOverallPct": "2.26"
-    },
-    {
-      "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
-      "status": "Standard",
-      "weeklyRank": 74,
-      "weeklyTotal": 5,
-      "weeklySuccess": 3,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "60.00",
-      "weeklyFailureRate": "40.00",
-      "overallRank": 78,
-      "overallTotal": 174,
-      "overallSuccess": 35,
-      "overallFailure": 139,
-      "overallSuccessRate": "20.11",
-      "overallFailureRate": "79.89",
-      "weeklyShareOfOverallPct": "2.87"
+      "weeklySuccess": 5,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 75,
+      "overallTotal": 196,
+      "overallSuccess": 103,
+      "overallFailure": 93,
+      "overallSuccessRate": "52.55",
+      "overallFailureRate": "47.45",
+      "weeklyShareOfOverallPct": "2.55"
     },
     {
       "ovseId": "urn:uidai:client:rurtech-for-arayans-llp:202611039670",
       "status": "Standard",
-      "weeklyRank": 71,
+      "weeklyRank": 64,
       "weeklyTotal": 5,
       "weeklySuccess": 1,
       "weeklyFailure": 4,
       "weeklySuccessRate": "20.00",
       "weeklyFailureRate": "80.00",
-      "overallRank": 170,
+      "overallRank": 174,
       "overallTotal": 23,
       "overallSuccess": 15,
       "overallFailure": 8,
@@ -5490,423 +5246,423 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "21.74"
     },
     {
-      "ovseId": "202611177252",
+      "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
       "status": "Inactive This Week",
-      "weeklyRank": 69,
+      "weeklyRank": 65,
       "weeklyTotal": 5,
       "weeklySuccess": 0,
       "weeklyFailure": 5,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "100.00",
-      "overallRank": 193,
-      "overallTotal": 14,
+      "overallRank": 175,
+      "overallTotal": 22,
       "overallSuccess": 0,
-      "overallFailure": 14,
+      "overallFailure": 22,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "35.71"
-    },
-    {
-      "ovseId": "TESTONLY",
-      "status": "Inactive This Week",
-      "weeklyRank": 70,
-      "weeklyTotal": 5,
-      "weeklySuccess": 0,
-      "weeklyFailure": 5,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 239,
-      "overallTotal": 5,
-      "overallSuccess": 0,
-      "overallFailure": 5,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "signzytech",
-      "status": "Standard",
-      "weeklyRank": 75,
-      "weeklyTotal": 4,
-      "weeklySuccess": 4,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 37,
-      "overallTotal": 683,
-      "overallSuccess": 293,
-      "overallFailure": 390,
-      "overallSuccessRate": "42.90",
-      "overallFailureRate": "57.10",
-      "weeklyShareOfOverallPct": "0.59"
+      "weeklyShareOfOverallPct": "22.73"
     },
     {
       "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
       "status": "Standard",
-      "weeklyRank": 78,
+      "weeklyRank": 67,
       "weeklyTotal": 4,
-      "weeklySuccess": 4,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 40,
-      "overallTotal": 629,
-      "overallSuccess": 470,
-      "overallFailure": 159,
-      "overallSuccessRate": "74.72",
-      "overallFailureRate": "25.28",
-      "weeklyShareOfOverallPct": "0.64"
-    },
-    {
-      "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
-      "status": "Standard",
-      "weeklyRank": 77,
-      "weeklyTotal": 4,
-      "weeklySuccess": 3,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "75.00",
-      "weeklyFailureRate": "25.00",
-      "overallRank": 106,
-      "overallTotal": 96,
-      "overallSuccess": 67,
-      "overallFailure": 29,
-      "overallSuccessRate": "69.79",
-      "overallFailureRate": "30.21",
-      "weeklyShareOfOverallPct": "4.17"
-    },
-    {
-      "ovseId": "nict",
-      "status": "Standard",
-      "weeklyRank": 79,
-      "weeklyTotal": 4,
-      "weeklySuccess": 4,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 123,
-      "overallTotal": 62,
-      "overallSuccess": 36,
-      "overallFailure": 26,
-      "overallSuccessRate": "58.06",
-      "overallFailureRate": "41.94",
-      "weeklyShareOfOverallPct": "6.45"
-    },
-    {
-      "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
-      "status": "Inactive This Week",
-      "weeklyRank": 76,
-      "weeklyTotal": 4,
-      "weeklySuccess": 0,
-      "weeklyFailure": 4,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 249,
-      "overallTotal": 4,
-      "overallSuccess": 0,
-      "overallFailure": 4,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "digio",
-      "status": "Standard",
-      "weeklyRank": 82,
-      "weeklyTotal": 3,
       "weeklySuccess": 1,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "33.33",
-      "weeklyFailureRate": "66.67",
-      "overallRank": 48,
-      "overallTotal": 415,
-      "overallSuccess": 288,
-      "overallFailure": 127,
-      "overallSuccessRate": "69.40",
-      "overallFailureRate": "30.60",
-      "weeklyShareOfOverallPct": "0.72"
-    },
-    {
-      "ovseId": "sber",
-      "status": "Standard",
-      "weeklyRank": 84,
-      "weeklyTotal": 3,
-      "weeklySuccess": 3,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "100.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 56,
-      "overallTotal": 289,
-      "overallSuccess": 122,
-      "overallFailure": 167,
-      "overallSuccessRate": "42.21",
-      "overallFailureRate": "57.79",
-      "weeklyShareOfOverallPct": "1.04"
-    },
-    {
-      "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
-      "status": "Standard",
-      "weeklyRank": 80,
-      "weeklyTotal": 3,
-      "weeklySuccess": 1,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "33.33",
-      "weeklyFailureRate": "66.67",
-      "overallRank": 62,
-      "overallTotal": 250,
-      "overallSuccess": 121,
-      "overallFailure": 129,
-      "overallSuccessRate": "48.40",
-      "overallFailureRate": "51.60",
-      "weeklyShareOfOverallPct": "1.20"
-    },
-    {
-      "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-      "status": "Standard",
-      "weeklyRank": 85,
-      "weeklyTotal": 3,
-      "weeklySuccess": 1,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "33.33",
-      "weeklyFailureRate": "66.67",
-      "overallRank": 68,
-      "overallTotal": 198,
-      "overallSuccess": 25,
-      "overallFailure": 173,
-      "overallSuccessRate": "12.63",
-      "overallFailureRate": "87.37",
-      "weeklyShareOfOverallPct": "1.52"
-    },
-    {
-      "ovseId": "vidal",
-      "status": "Inactive This Week",
-      "weeklyRank": 81,
-      "weeklyTotal": 3,
-      "weeklySuccess": 0,
       "weeklyFailure": 3,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 264,
-      "overallTotal": 3,
-      "overallSuccess": 0,
-      "overallFailure": 3,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
+      "weeklySuccessRate": "25.00",
+      "weeklyFailureRate": "75.00",
+      "overallRank": 40,
+      "overallTotal": 633,
+      "overallSuccess": 471,
+      "overallFailure": 162,
+      "overallSuccessRate": "74.41",
+      "overallFailureRate": "25.59",
+      "weeklyShareOfOverallPct": "0.63"
+    },
+    {
+      "ovseId": "as4",
+      "status": "Standard",
+      "weeklyRank": 68,
+      "weeklyTotal": 4,
+      "weeklySuccess": 4,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 91,
+      "overallTotal": 144,
+      "overallSuccess": 107,
+      "overallFailure": 37,
+      "overallSuccessRate": "74.31",
+      "overallFailureRate": "25.69",
+      "weeklyShareOfOverallPct": "2.78"
     },
     {
       "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
       "status": "New Entrant",
-      "weeklyRank": 83,
-      "weeklyTotal": 3,
+      "weeklyRank": 66,
+      "weeklyTotal": 4,
       "weeklySuccess": 1,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "33.33",
-      "weeklyFailureRate": "66.67",
-      "overallRank": 265,
-      "overallTotal": 3,
+      "weeklyFailure": 3,
+      "weeklySuccessRate": "25.00",
+      "weeklyFailureRate": "75.00",
+      "overallRank": 256,
+      "overallTotal": 4,
       "overallSuccess": 1,
-      "overallFailure": 2,
-      "overallSuccessRate": "33.33",
-      "overallFailureRate": "66.67",
+      "overallFailure": 3,
+      "overallSuccessRate": "25.00",
+      "overallFailureRate": "75.00",
       "weeklyShareOfOverallPct": "100.00"
     },
     {
-      "ovseId": "sandboxuidai",
+      "ovseId": "mantra",
       "status": "Standard",
-      "weeklyRank": 89,
+      "weeklyRank": 69,
+      "weeklyTotal": 3,
+      "weeklySuccess": 3,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 39,
+      "overallTotal": 672,
+      "overallSuccess": 556,
+      "overallFailure": 116,
+      "overallSuccessRate": "82.74",
+      "overallFailureRate": "17.26",
+      "weeklyShareOfOverallPct": "0.45"
+    },
+    {
+      "ovseId": "digitapai",
+      "status": "Standard",
+      "weeklyRank": 72,
+      "weeklyTotal": 3,
+      "weeklySuccess": 3,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 54,
+      "overallTotal": 309,
+      "overallSuccess": 217,
+      "overallFailure": 92,
+      "overallSuccessRate": "70.23",
+      "overallFailureRate": "29.77",
+      "weeklyShareOfOverallPct": "0.97"
+    },
+    {
+      "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
+      "status": "Standard",
+      "weeklyRank": 70,
+      "weeklyTotal": 3,
+      "weeklySuccess": 3,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 73,
+      "overallTotal": 201,
+      "overallSuccess": 28,
+      "overallFailure": 173,
+      "overallSuccessRate": "13.93",
+      "overallFailureRate": "86.07",
+      "weeklyShareOfOverallPct": "1.49"
+    },
+    {
+      "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+      "status": "Standard",
+      "weeklyRank": 71,
+      "weeklyTotal": 3,
+      "weeklySuccess": 3,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 123,
+      "overallTotal": 67,
+      "overallSuccess": 23,
+      "overallFailure": 44,
+      "overallSuccessRate": "34.33",
+      "overallFailureRate": "65.67",
+      "weeklyShareOfOverallPct": "4.48"
+    },
+    {
+      "ovseId": "trackwizz",
+      "status": "Standard",
+      "weeklyRank": 75,
       "weeklyTotal": 2,
       "weeklySuccess": 2,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 67,
-      "overallTotal": 205,
-      "overallSuccess": 124,
-      "overallFailure": 81,
-      "overallSuccessRate": "60.49",
-      "overallFailureRate": "39.51",
-      "weeklyShareOfOverallPct": "0.98"
+      "overallRank": 28,
+      "overallTotal": 3191,
+      "overallSuccess": 1792,
+      "overallFailure": 1399,
+      "overallSuccessRate": "56.16",
+      "overallFailureRate": "43.84",
+      "weeklyShareOfOverallPct": "0.06"
     },
     {
-      "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+      "ovseId": "perfios",
       "status": "Standard",
-      "weeklyRank": 90,
+      "weeklyRank": 77,
       "weeklyTotal": 2,
       "weeklySuccess": 2,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 69,
-      "overallTotal": 198,
-      "overallSuccess": 78,
-      "overallFailure": 120,
-      "overallSuccessRate": "39.39",
-      "overallFailureRate": "60.61",
-      "weeklyShareOfOverallPct": "1.01"
+      "overallRank": 42,
+      "overallTotal": 601,
+      "overallSuccess": 411,
+      "overallFailure": 190,
+      "overallSuccessRate": "68.39",
+      "overallFailureRate": "31.61",
+      "weeklyShareOfOverallPct": "0.33"
     },
     {
-      "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
+      "ovseId": "pratiraksha",
       "status": "Standard",
-      "weeklyRank": 92,
+      "weeklyRank": 76,
+      "weeklyTotal": 2,
+      "weeklySuccess": 2,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 82,
+      "overallTotal": 172,
+      "overallSuccess": 122,
+      "overallFailure": 50,
+      "overallSuccessRate": "70.93",
+      "overallFailureRate": "29.07",
+      "weeklyShareOfOverallPct": "1.16"
+    },
+    {
+      "ovseId": "ebitaus",
+      "status": "Standard",
+      "weeklyRank": 74,
       "weeklyTotal": 2,
       "weeklySuccess": 2,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 84,
-      "overallTotal": 164,
-      "overallSuccess": 111,
-      "overallFailure": 53,
-      "overallSuccessRate": "67.68",
-      "overallFailureRate": "32.32",
-      "weeklyShareOfOverallPct": "1.22"
+      "overallTotal": 166,
+      "overallSuccess": 46,
+      "overallFailure": 120,
+      "overallSuccessRate": "27.71",
+      "overallFailureRate": "72.29",
+      "weeklyShareOfOverallPct": "1.20"
     },
     {
-      "ovseId": "public",
-      "status": "Inactive This Week",
-      "weeklyRank": 86,
-      "weeklyTotal": 2,
-      "weeklySuccess": 0,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 178,
-      "overallTotal": 18,
-      "overallSuccess": 0,
-      "overallFailure": 18,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "11.11"
-    },
-    {
-      "ovseId": "urn:uidai:client:sarmar-infotech-private-limited:202610163615",
+      "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
       "status": "Standard",
-      "weeklyRank": 91,
+      "weeklyRank": 78,
       "weeklyTotal": 2,
       "weeklySuccess": 2,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 202,
-      "overallTotal": 12,
-      "overallSuccess": 11,
-      "overallFailure": 1,
-      "overallSuccessRate": "91.67",
-      "overallFailureRate": "8.33",
-      "weeklyShareOfOverallPct": "16.67"
+      "overallRank": 88,
+      "overallTotal": 158,
+      "overallSuccess": 108,
+      "overallFailure": 50,
+      "overallSuccessRate": "68.35",
+      "overallFailureRate": "31.65",
+      "weeklyShareOfOverallPct": "1.27"
     },
     {
-      "ovseId": "275577371119",
+      "ovseId": "public",
       "status": "Inactive This Week",
-      "weeklyRank": 87,
+      "weeklyRank": 73,
       "weeklyTotal": 2,
       "weeklySuccess": 0,
       "weeklyFailure": 2,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "100.00",
-      "overallRank": 284,
-      "overallTotal": 2,
+      "overallRank": 177,
+      "overallTotal": 20,
       "overallSuccess": 0,
-      "overallFailure": 2,
+      "overallFailure": 20,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
+      "weeklyShareOfOverallPct": "10.00"
     },
     {
-      "ovseId": "${UIDAI_CLIENT_ID}",
-      "status": "Inactive This Week",
+      "ovseId": "signzytech",
+      "status": "Standard",
+      "weeklyRank": 91,
+      "weeklyTotal": 1,
+      "weeklySuccess": 1,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 38,
+      "overallTotal": 684,
+      "overallSuccess": 294,
+      "overallFailure": 390,
+      "overallSuccessRate": "42.98",
+      "overallFailureRate": "57.02",
+      "weeklyShareOfOverallPct": "0.15"
+    },
+    {
+      "ovseId": "bel",
+      "status": "Standard",
       "weeklyRank": 88,
-      "weeklyTotal": 2,
+      "weeklyTotal": 1,
+      "weeklySuccess": 1,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 46,
+      "overallTotal": 432,
+      "overallSuccess": 315,
+      "overallFailure": 117,
+      "overallSuccessRate": "72.92",
+      "overallFailureRate": "27.08",
+      "weeklyShareOfOverallPct": "0.23"
+    },
+    {
+      "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
+      "status": "Standard",
+      "weeklyRank": 92,
+      "weeklyTotal": 1,
+      "weeklySuccess": 1,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 55,
+      "overallTotal": 301,
+      "overallSuccess": 217,
+      "overallFailure": 84,
+      "overallSuccessRate": "72.09",
+      "overallFailureRate": "27.91",
+      "weeklyShareOfOverallPct": "0.33"
+    },
+    {
+      "ovseId": "sber",
+      "status": "Standard",
+      "weeklyRank": 84,
+      "weeklyTotal": 1,
+      "weeklySuccess": 1,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "100.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 57,
+      "overallTotal": 289,
+      "overallSuccess": 122,
+      "overallFailure": 167,
+      "overallSuccessRate": "42.21",
+      "overallFailureRate": "57.79",
+      "weeklyShareOfOverallPct": "0.35"
+    },
+    {
+      "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
+      "status": "Inactive This Week",
+      "weeklyRank": 79,
+      "weeklyTotal": 1,
       "weeklySuccess": 0,
-      "weeklyFailure": 2,
+      "weeklyFailure": 1,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "100.00",
-      "overallRank": 285,
-      "overallTotal": 2,
-      "overallSuccess": 0,
-      "overallFailure": 2,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
+      "overallRank": 61,
+      "overallTotal": 267,
+      "overallSuccess": 103,
+      "overallFailure": 164,
+      "overallSuccessRate": "38.58",
+      "overallFailureRate": "61.42",
+      "weeklyShareOfOverallPct": "0.37"
     },
     {
-      "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
+      "ovseId": "decentro",
       "status": "Standard",
-      "weeklyRank": 106,
+      "weeklyRank": 87,
       "weeklyTotal": 1,
       "weeklySuccess": 1,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 58,
-      "overallTotal": 275,
-      "overallSuccess": 86,
-      "overallFailure": 189,
-      "overallSuccessRate": "31.27",
-      "overallFailureRate": "68.73",
-      "weeklyShareOfOverallPct": "0.36"
+      "overallRank": 62,
+      "overallTotal": 265,
+      "overallSuccess": 98,
+      "overallFailure": 167,
+      "overallSuccessRate": "36.98",
+      "overallFailureRate": "63.02",
+      "weeklyShareOfOverallPct": "0.38"
     },
     {
-      "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+      "ovseId": "sandboxuidai",
       "status": "Standard",
-      "weeklyRank": 107,
+      "weeklyRank": 86,
       "weeklyTotal": 1,
       "weeklySuccess": 1,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 114,
-      "overallTotal": 78,
-      "overallSuccess": 30,
-      "overallFailure": 48,
-      "overallSuccessRate": "38.46",
-      "overallFailureRate": "61.54",
-      "weeklyShareOfOverallPct": "1.28"
+      "overallRank": 70,
+      "overallTotal": 206,
+      "overallSuccess": 125,
+      "overallFailure": 81,
+      "overallSuccessRate": "60.68",
+      "overallFailureRate": "39.32",
+      "weeklyShareOfOverallPct": "0.49"
     },
     {
-      "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+      "ovseId": "urn:uidai:client:kolkata-police:202608142816",
       "status": "Standard",
-      "weeklyRank": 105,
+      "weeklyRank": 90,
       "weeklyTotal": 1,
       "weeklySuccess": 1,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 121,
-      "overallTotal": 64,
-      "overallSuccess": 20,
-      "overallFailure": 44,
-      "overallSuccessRate": "31.25",
-      "overallFailureRate": "68.75",
-      "weeklyShareOfOverallPct": "1.56"
+      "overallRank": 74,
+      "overallTotal": 199,
+      "overallSuccess": 79,
+      "overallFailure": 120,
+      "overallSuccessRate": "39.70",
+      "overallFailureRate": "60.30",
+      "weeklyShareOfOverallPct": "0.50"
     },
     {
-      "ovseId": "urn:uidai:client:yars-enterprises-private-limited:202608051108",
+      "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
+      "status": "Inactive This Week",
+      "weeklyRank": 81,
+      "weeklyTotal": 1,
+      "weeklySuccess": 0,
+      "weeklyFailure": 1,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "100.00",
+      "overallRank": 93,
+      "overallTotal": 141,
+      "overallSuccess": 48,
+      "overallFailure": 93,
+      "overallSuccessRate": "34.04",
+      "overallFailureRate": "65.96",
+      "weeklyShareOfOverallPct": "0.71"
+    },
+    {
+      "ovseId": "nict",
       "status": "Standard",
-      "weeklyRank": 108,
+      "weeklyRank": 89,
       "weeklyTotal": 1,
       "weeklySuccess": 1,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 130,
-      "overallTotal": 55,
-      "overallSuccess": 44,
-      "overallFailure": 11,
-      "overallSuccessRate": "80.00",
-      "overallFailureRate": "20.00",
-      "weeklyShareOfOverallPct": "1.82"
+      "overallRank": 126,
+      "overallTotal": 63,
+      "overallSuccess": 37,
+      "overallFailure": 26,
+      "overallSuccessRate": "58.73",
+      "overallFailureRate": "41.27",
+      "weeklyShareOfOverallPct": "1.59"
     },
     {
       "ovseId": "urn:uidai:client:fr8-india-private-limited:202609177281",
       "status": "Standard",
-      "weeklyRank": 109,
+      "weeklyRank": 85,
       "weeklyTotal": 1,
       "weeklySuccess": 1,
       "weeklyFailure": 0,
       "weeklySuccessRate": "100.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 199,
+      "overallRank": 202,
       "overallTotal": 13,
       "overallSuccess": 9,
       "overallFailure": 4,
@@ -5915,208 +5671,72 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "7.69"
     },
     {
-      "ovseId": "0000",
-      "status": "Inactive This Week",
-      "weeklyRank": 96,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 286,
-      "overallTotal": 2,
-      "overallSuccess": 0,
-      "overallFailure": 2,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "50.00"
-    },
-    {
-      "ovseId": "AF70074650",
-      "status": "Inactive This Week",
-      "weeklyRank": 93,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 319,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "Pending",
-      "status": "Inactive This Week",
-      "weeklyRank": 94,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 320,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "YOUR_CLIENT_ID_HERE",
-      "status": "Inactive This Week",
-      "weeklyRank": 95,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 321,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "VHC",
-      "status": "Inactive This Week",
-      "weeklyRank": 97,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 322,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "VHMEDCARE",
-      "status": "Inactive This Week",
-      "weeklyRank": 98,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 323,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "VIDAL",
-      "status": "Inactive This Week",
-      "weeklyRank": 99,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 324,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
-      "status": "Inactive This Week",
-      "weeklyRank": 100,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 325,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "vhspl",
-      "status": "Inactive This Week",
-      "weeklyRank": 101,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 326,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "vidal-healthcare-services-private-limited",
-      "status": "Inactive This Week",
-      "weeklyRank": 102,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 327,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "vidal-healthcare-services-private-limited:202611048980",
-      "status": "Inactive This Week",
-      "weeklyRank": 103,
-      "weeklyTotal": 1,
-      "weeklySuccess": 0,
-      "weeklyFailure": 1,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "100.00",
-      "overallRank": 328,
-      "overallTotal": 1,
-      "overallSuccess": 0,
-      "overallFailure": 1,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
       "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
       "status": "Inactive This Week",
-      "weeklyRank": 104,
+      "weeklyRank": 80,
       "weeklyTotal": 1,
       "weeklySuccess": 0,
       "weeklyFailure": 1,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "100.00",
-      "overallRank": 329,
+      "overallRank": 332,
       "overallTotal": 1,
       "overallSuccess": 0,
       "overallFailure": 1,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+      "status": "Inactive This Week",
+      "weeklyRank": 82,
+      "weeklyTotal": 1,
+      "weeklySuccess": 0,
+      "weeklyFailure": 1,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "100.00",
+      "overallRank": 333,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "OR44850980",
+      "status": "Inactive This Week",
+      "weeklyRank": 83,
+      "weeklyTotal": 1,
+      "weeklySuccess": 0,
+      "weeklyFailure": 1,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "100.00",
+      "overallRank": 334,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 13,
+      "overallTotal": 28320,
+      "overallSuccess": 16134,
+      "overallFailure": 12186,
+      "overallSuccessRate": "56.97",
+      "overallFailureRate": "43.03",
+      "weeklyShareOfOverallPct": "0.00"
     },
     {
       "ovseId": "0",
@@ -6127,7 +5747,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 19,
+      "overallRank": 20,
       "overallTotal": 16671,
       "overallSuccess": 5032,
       "overallFailure": 11639,
@@ -6136,7 +5756,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "trackwizz",
+      "ovseId": "evaluit",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -6144,16 +5764,16 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 27,
-      "overallTotal": 3189,
-      "overallSuccess": 1790,
-      "overallFailure": 1399,
-      "overallSuccessRate": "56.13",
-      "overallFailureRate": "43.87",
+      "overallRank": 43,
+      "overallTotal": 524,
+      "overallSuccess": 371,
+      "overallFailure": 153,
+      "overallSuccessRate": "70.80",
+      "overallFailureRate": "29.20",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "rjil",
+      "ovseId": "frslabs",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -6161,12 +5781,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 33,
-      "overallTotal": 973,
-      "overallSuccess": 847,
-      "overallFailure": 126,
-      "overallSuccessRate": "87.05",
-      "overallFailureRate": "12.95",
+      "overallRank": 44,
+      "overallTotal": 475,
+      "overallSuccess": 282,
+      "overallFailure": 193,
+      "overallSuccessRate": "59.37",
+      "overallFailureRate": "40.63",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6184,23 +5804,6 @@ const BUNDLED_DATA = {
       "overallFailure": 151,
       "overallSuccessRate": "65.60",
       "overallFailureRate": "34.40",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "bel",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 46,
-      "overallTotal": 431,
-      "overallSuccess": 314,
-      "overallFailure": 117,
-      "overallSuccessRate": "72.85",
-      "overallFailureRate": "27.15",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6255,7 +5858,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "pathikgp",
+      "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -6263,12 +5866,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 53,
-      "overallTotal": 322,
-      "overallSuccess": 234,
-      "overallFailure": 88,
-      "overallSuccessRate": "72.67",
-      "overallFailureRate": "27.33",
+      "overallRank": 59,
+      "overallTotal": 275,
+      "overallSuccess": 86,
+      "overallFailure": 189,
+      "overallSuccessRate": "31.27",
+      "overallFailureRate": "68.73",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6280,7 +5883,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 59,
+      "overallRank": 60,
       "overallTotal": 269,
       "overallSuccess": 110,
       "overallFailure": 159,
@@ -6297,63 +5900,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 65,
+      "overallRank": 68,
       "overallTotal": 214,
       "overallSuccess": 132,
       "overallFailure": 82,
       "overallSuccessRate": "61.68",
       "overallFailureRate": "38.32",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "bioenable",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 70,
-      "overallTotal": 198,
-      "overallSuccess": 150,
-      "overallFailure": 48,
-      "overallSuccessRate": "75.76",
-      "overallFailureRate": "24.24",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 71,
-      "overallTotal": 195,
-      "overallSuccess": 84,
-      "overallFailure": 111,
-      "overallSuccessRate": "43.08",
-      "overallFailureRate": "56.92",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "baldortpl",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 73,
-      "overallTotal": 191,
-      "overallSuccess": 98,
-      "overallFailure": 93,
-      "overallSuccessRate": "51.31",
-      "overallFailureRate": "48.69",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6365,7 +5917,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 74,
+      "overallRank": 76,
       "overallTotal": 191,
       "overallSuccess": 144,
       "overallFailure": 47,
@@ -6382,7 +5934,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 76,
+      "overallRank": 77,
       "overallTotal": 189,
       "overallSuccess": 127,
       "overallFailure": 62,
@@ -6399,7 +5951,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 77,
+      "overallRank": 79,
       "overallTotal": 181,
       "overallSuccess": 54,
       "overallFailure": 127,
@@ -6408,7 +5960,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "pratiraksha",
+      "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -6416,12 +5968,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 79,
-      "overallTotal": 170,
-      "overallSuccess": 120,
-      "overallFailure": 50,
-      "overallSuccessRate": "70.59",
-      "overallFailureRate": "29.41",
+      "overallRank": 80,
+      "overallTotal": 174,
+      "overallSuccess": 35,
+      "overallFailure": 139,
+      "overallSuccessRate": "20.11",
+      "overallFailureRate": "79.89",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6433,12 +5985,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 80,
+      "overallRank": 83,
       "overallTotal": 168,
       "overallSuccess": 99,
       "overallFailure": 69,
       "overallSuccessRate": "58.93",
       "overallFailureRate": "41.07",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 86,
+      "overallTotal": 164,
+      "overallSuccess": 111,
+      "overallFailure": 53,
+      "overallSuccessRate": "67.68",
+      "overallFailureRate": "32.32",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6450,7 +6019,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 85,
+      "overallRank": 87,
       "overallTotal": 161,
       "overallSuccess": 61,
       "overallFailure": 100,
@@ -6467,29 +6036,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 86,
+      "overallRank": 89,
       "overallTotal": 157,
       "overallSuccess": 22,
       "overallFailure": 135,
       "overallSuccessRate": "14.01",
       "overallFailureRate": "85.99",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 87,
-      "overallTotal": 156,
-      "overallSuccess": 106,
-      "overallFailure": 50,
-      "overallSuccessRate": "67.95",
-      "overallFailureRate": "32.05",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6501,7 +6053,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 89,
+      "overallRank": 90,
       "overallTotal": 146,
       "overallSuccess": 78,
       "overallFailure": 68,
@@ -6518,46 +6070,12 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 90,
+      "overallRank": 92,
       "overallTotal": 141,
       "overallSuccess": 9,
       "overallFailure": 132,
       "overallSuccessRate": "6.38",
       "overallFailureRate": "93.62",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 91,
-      "overallTotal": 140,
-      "overallSuccess": 48,
-      "overallFailure": 92,
-      "overallSuccessRate": "34.29",
-      "overallFailureRate": "65.71",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "as4",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 92,
-      "overallTotal": 140,
-      "overallSuccess": 103,
-      "overallFailure": 37,
-      "overallSuccessRate": "73.57",
-      "overallFailureRate": "26.43",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6569,7 +6087,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 93,
+      "overallRank": 94,
       "overallTotal": 139,
       "overallSuccess": 55,
       "overallFailure": 84,
@@ -6586,7 +6104,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 94,
+      "overallRank": 95,
       "overallTotal": 137,
       "overallSuccess": 0,
       "overallFailure": 137,
@@ -6603,7 +6121,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 95,
+      "overallRank": 96,
       "overallTotal": 135,
       "overallSuccess": 123,
       "overallFailure": 12,
@@ -6620,7 +6138,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 97,
+      "overallRank": 98,
       "overallTotal": 128,
       "overallSuccess": 93,
       "overallFailure": 35,
@@ -6637,7 +6155,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 98,
+      "overallRank": 100,
       "overallTotal": 126,
       "overallSuccess": 78,
       "overallFailure": 48,
@@ -6654,7 +6172,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 99,
+      "overallRank": 101,
       "overallTotal": 117,
       "overallSuccess": 80,
       "overallFailure": 37,
@@ -6671,7 +6189,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 100,
+      "overallRank": 102,
       "overallTotal": 112,
       "overallSuccess": 43,
       "overallFailure": 69,
@@ -6688,7 +6206,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 102,
+      "overallRank": 103,
       "overallTotal": 102,
       "overallSuccess": 42,
       "overallFailure": 60,
@@ -6705,7 +6223,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 103,
+      "overallRank": 104,
       "overallTotal": 101,
       "overallSuccess": 55,
       "overallFailure": 46,
@@ -6722,7 +6240,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 104,
+      "overallRank": 105,
       "overallTotal": 101,
       "overallSuccess": 74,
       "overallFailure": 27,
@@ -6739,12 +6257,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 105,
+      "overallRank": 106,
       "overallTotal": 98,
       "overallSuccess": 42,
       "overallFailure": 56,
       "overallSuccessRate": "42.86",
       "overallFailureRate": "57.14",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 107,
+      "overallTotal": 96,
+      "overallSuccess": 67,
+      "overallFailure": 29,
+      "overallSuccessRate": "69.79",
+      "overallFailureRate": "30.21",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6756,7 +6291,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 107,
+      "overallRank": 110,
       "overallTotal": 88,
       "overallSuccess": 31,
       "overallFailure": 57,
@@ -6773,12 +6308,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 108,
+      "overallRank": 111,
       "overallTotal": 87,
       "overallSuccess": 51,
       "overallFailure": 36,
       "overallSuccessRate": "58.62",
       "overallFailureRate": "41.38",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 112,
+      "overallTotal": 86,
+      "overallSuccess": 33,
+      "overallFailure": 53,
+      "overallSuccessRate": "38.37",
+      "overallFailureRate": "61.63",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6790,7 +6342,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 110,
+      "overallRank": 113,
       "overallTotal": 85,
       "overallSuccess": 17,
       "overallFailure": 68,
@@ -6807,7 +6359,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 111,
+      "overallRank": 114,
       "overallTotal": 85,
       "overallSuccess": 56,
       "overallFailure": 29,
@@ -6824,7 +6376,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 112,
+      "overallRank": 115,
       "overallTotal": 84,
       "overallSuccess": 43,
       "overallFailure": 41,
@@ -6841,7 +6393,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 113,
+      "overallRank": 116,
       "overallTotal": 81,
       "overallSuccess": 41,
       "overallFailure": 40,
@@ -6858,7 +6410,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 115,
+      "overallRank": 118,
       "overallTotal": 72,
       "overallSuccess": 31,
       "overallFailure": 41,
@@ -6875,7 +6427,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 116,
+      "overallRank": 120,
       "overallTotal": 69,
       "overallSuccess": 53,
       "overallFailure": 16,
@@ -6892,7 +6444,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 117,
+      "overallRank": 122,
       "overallTotal": 68,
       "overallSuccess": 65,
       "overallFailure": 3,
@@ -6909,12 +6461,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 118,
+      "overallRank": 124,
       "overallTotal": 66,
       "overallSuccess": 25,
       "overallFailure": 41,
       "overallSuccessRate": "37.88",
       "overallFailureRate": "62.12",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "bfhl",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 125,
+      "overallTotal": 65,
+      "overallSuccess": 45,
+      "overallFailure": 20,
+      "overallSuccessRate": "69.23",
+      "overallFailureRate": "30.77",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6926,12 +6495,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 122,
+      "overallRank": 127,
       "overallTotal": 63,
       "overallSuccess": 11,
       "overallFailure": 52,
       "overallSuccessRate": "17.46",
       "overallFailureRate": "82.54",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "1a2f",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 128,
+      "overallTotal": 62,
+      "overallSuccess": 0,
+      "overallFailure": 62,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -6943,7 +6529,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 125,
+      "overallRank": 129,
       "overallTotal": 61,
       "overallSuccess": 31,
       "overallFailure": 30,
@@ -6960,7 +6546,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 126,
+      "overallRank": 130,
       "overallTotal": 58,
       "overallSuccess": 20,
       "overallFailure": 38,
@@ -6977,7 +6563,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 127,
+      "overallRank": 131,
       "overallTotal": 57,
       "overallSuccess": 12,
       "overallFailure": 45,
@@ -6994,7 +6580,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 128,
+      "overallRank": 132,
       "overallTotal": 56,
       "overallSuccess": 0,
       "overallFailure": 56,
@@ -7011,12 +6597,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 129,
+      "overallRank": 133,
       "overallTotal": 56,
       "overallSuccess": 4,
       "overallFailure": 52,
       "overallSuccessRate": "7.14",
       "overallFailureRate": "92.86",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:yars-enterprises-private-limited:202608051108",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 134,
+      "overallTotal": 55,
+      "overallSuccess": 44,
+      "overallFailure": 11,
+      "overallSuccessRate": "80.00",
+      "overallFailureRate": "20.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -7028,7 +6631,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 131,
+      "overallRank": 135,
       "overallTotal": 55,
       "overallSuccess": 27,
       "overallFailure": 28,
@@ -7045,7 +6648,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 132,
+      "overallRank": 136,
       "overallTotal": 53,
       "overallSuccess": 0,
       "overallFailure": 53,
@@ -7062,7 +6665,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 133,
+      "overallRank": 137,
       "overallTotal": 51,
       "overallSuccess": 0,
       "overallFailure": 51,
@@ -7079,12 +6682,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 134,
+      "overallRank": 138,
       "overallTotal": 49,
       "overallSuccess": 4,
       "overallFailure": 45,
       "overallSuccessRate": "8.16",
       "overallFailureRate": "91.84",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 139,
+      "overallTotal": 49,
+      "overallSuccess": 2,
+      "overallFailure": 47,
+      "overallSuccessRate": "4.08",
+      "overallFailureRate": "95.92",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -7096,7 +6716,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 136,
+      "overallRank": 140,
       "overallTotal": 49,
       "overallSuccess": 38,
       "overallFailure": 11,
@@ -7113,7 +6733,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 137,
+      "overallRank": 141,
       "overallTotal": 46,
       "overallSuccess": 22,
       "overallFailure": 24,
@@ -7130,7 +6750,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 138,
+      "overallRank": 142,
       "overallTotal": 46,
       "overallSuccess": 19,
       "overallFailure": 27,
@@ -7147,7 +6767,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 139,
+      "overallRank": 143,
       "overallTotal": 44,
       "overallSuccess": 19,
       "overallFailure": 25,
@@ -7164,7 +6784,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 140,
+      "overallRank": 144,
       "overallTotal": 44,
       "overallSuccess": 24,
       "overallFailure": 20,
@@ -7181,7 +6801,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 141,
+      "overallRank": 145,
       "overallTotal": 44,
       "overallSuccess": 28,
       "overallFailure": 16,
@@ -7198,7 +6818,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 142,
+      "overallRank": 146,
       "overallTotal": 44,
       "overallSuccess": 33,
       "overallFailure": 11,
@@ -7215,7 +6835,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 143,
+      "overallRank": 147,
       "overallTotal": 44,
       "overallSuccess": 35,
       "overallFailure": 9,
@@ -7232,7 +6852,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 144,
+      "overallRank": 148,
       "overallTotal": 43,
       "overallSuccess": 5,
       "overallFailure": 38,
@@ -7249,7 +6869,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 145,
+      "overallRank": 149,
       "overallTotal": 43,
       "overallSuccess": 24,
       "overallFailure": 19,
@@ -7266,7 +6886,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 146,
+      "overallRank": 150,
       "overallTotal": 41,
       "overallSuccess": 0,
       "overallFailure": 41,
@@ -7283,7 +6903,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 147,
+      "overallRank": 151,
       "overallTotal": 41,
       "overallSuccess": 21,
       "overallFailure": 20,
@@ -7300,7 +6920,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 148,
+      "overallRank": 152,
       "overallTotal": 40,
       "overallSuccess": 0,
       "overallFailure": 40,
@@ -7317,7 +6937,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 149,
+      "overallRank": 153,
       "overallTotal": 40,
       "overallSuccess": 24,
       "overallFailure": 16,
@@ -7334,7 +6954,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 150,
+      "overallRank": 154,
       "overallTotal": 39,
       "overallSuccess": 12,
       "overallFailure": 27,
@@ -7351,7 +6971,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 151,
+      "overallRank": 155,
       "overallTotal": 37,
       "overallSuccess": 26,
       "overallFailure": 11,
@@ -7368,7 +6988,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 152,
+      "overallRank": 156,
       "overallTotal": 36,
       "overallSuccess": 6,
       "overallFailure": 30,
@@ -7385,7 +7005,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 153,
+      "overallRank": 157,
       "overallTotal": 36,
       "overallSuccess": 16,
       "overallFailure": 20,
@@ -7402,7 +7022,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 154,
+      "overallRank": 158,
       "overallTotal": 35,
       "overallSuccess": 3,
       "overallFailure": 32,
@@ -7419,7 +7039,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 155,
+      "overallRank": 159,
       "overallTotal": 33,
       "overallSuccess": 15,
       "overallFailure": 18,
@@ -7436,7 +7056,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 156,
+      "overallRank": 160,
       "overallTotal": 33,
       "overallSuccess": 15,
       "overallFailure": 18,
@@ -7453,7 +7073,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 157,
+      "overallRank": 161,
       "overallTotal": 32,
       "overallSuccess": 9,
       "overallFailure": 23,
@@ -7470,7 +7090,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 158,
+      "overallRank": 162,
       "overallTotal": 31,
       "overallSuccess": 1,
       "overallFailure": 30,
@@ -7487,7 +7107,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 159,
+      "overallRank": 163,
       "overallTotal": 31,
       "overallSuccess": 14,
       "overallFailure": 17,
@@ -7504,7 +7124,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 160,
+      "overallRank": 164,
       "overallTotal": 30,
       "overallSuccess": 4,
       "overallFailure": 26,
@@ -7521,7 +7141,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 161,
+      "overallRank": 165,
       "overallTotal": 30,
       "overallSuccess": 22,
       "overallFailure": 8,
@@ -7538,7 +7158,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 162,
+      "overallRank": 166,
       "overallTotal": 30,
       "overallSuccess": 26,
       "overallFailure": 4,
@@ -7555,7 +7175,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 163,
+      "overallRank": 167,
       "overallTotal": 29,
       "overallSuccess": 18,
       "overallFailure": 11,
@@ -7572,7 +7192,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 164,
+      "overallRank": 168,
       "overallTotal": 27,
       "overallSuccess": 0,
       "overallFailure": 27,
@@ -7589,7 +7209,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 165,
+      "overallRank": 169,
       "overallTotal": 27,
       "overallSuccess": 21,
       "overallFailure": 6,
@@ -7606,7 +7226,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 166,
+      "overallRank": 170,
       "overallTotal": 24,
       "overallSuccess": 5,
       "overallFailure": 19,
@@ -7623,7 +7243,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 167,
+      "overallRank": 171,
       "overallTotal": 24,
       "overallSuccess": 19,
       "overallFailure": 5,
@@ -7640,7 +7260,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 169,
+      "overallRank": 173,
       "overallTotal": 23,
       "overallSuccess": 2,
       "overallFailure": 21,
@@ -7657,7 +7277,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 173,
+      "overallRank": 176,
       "overallTotal": 21,
       "overallSuccess": 7,
       "overallFailure": 14,
@@ -7674,7 +7294,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 174,
+      "overallRank": 178,
       "overallTotal": 19,
       "overallSuccess": 0,
       "overallFailure": 19,
@@ -7691,7 +7311,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 175,
+      "overallRank": 179,
       "overallTotal": 19,
       "overallSuccess": 0,
       "overallFailure": 19,
@@ -7708,7 +7328,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 176,
+      "overallRank": 180,
       "overallTotal": 19,
       "overallSuccess": 11,
       "overallFailure": 8,
@@ -7725,7 +7345,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 177,
+      "overallRank": 181,
       "overallTotal": 18,
       "overallSuccess": 0,
       "overallFailure": 18,
@@ -7742,7 +7362,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 179,
+      "overallRank": 182,
       "overallTotal": 17,
       "overallSuccess": 0,
       "overallFailure": 17,
@@ -7759,7 +7379,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 181,
+      "overallRank": 183,
       "overallTotal": 16,
       "overallSuccess": 0,
       "overallFailure": 16,
@@ -7776,7 +7396,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 182,
+      "overallRank": 184,
       "overallTotal": 16,
       "overallSuccess": 0,
       "overallFailure": 16,
@@ -7793,7 +7413,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 183,
+      "overallRank": 185,
       "overallTotal": 16,
       "overallSuccess": 14,
       "overallFailure": 2,
@@ -7810,7 +7430,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 184,
+      "overallRank": 186,
       "overallTotal": 15,
       "overallSuccess": 0,
       "overallFailure": 15,
@@ -7827,7 +7447,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 185,
+      "overallRank": 187,
       "overallTotal": 15,
       "overallSuccess": 3,
       "overallFailure": 12,
@@ -7844,7 +7464,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 186,
+      "overallRank": 188,
       "overallTotal": 15,
       "overallSuccess": 0,
       "overallFailure": 15,
@@ -7861,7 +7481,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 187,
+      "overallRank": 189,
       "overallTotal": 14,
       "overallSuccess": 0,
       "overallFailure": 14,
@@ -7878,7 +7498,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 188,
+      "overallRank": 190,
       "overallTotal": 14,
       "overallSuccess": 0,
       "overallFailure": 14,
@@ -7895,7 +7515,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 190,
+      "overallRank": 191,
       "overallTotal": 14,
       "overallSuccess": 0,
       "overallFailure": 14,
@@ -7912,7 +7532,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 191,
+      "overallRank": 192,
       "overallTotal": 14,
       "overallSuccess": 0,
       "overallFailure": 14,
@@ -7929,7 +7549,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 192,
+      "overallRank": 193,
       "overallTotal": 14,
       "overallSuccess": 0,
       "overallFailure": 14,
@@ -7938,7 +7558,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF30151403",
+      "ovseId": "202611177252",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -7955,7 +7575,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113",
+      "ovseId": "AF30151403",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -7972,7 +7592,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:uidai:202603304905",
+      "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:2028555185225206113",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -7989,7 +7609,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "DEMO-CLIENT",
+      "ovseId": "urn:uidai:client:uidai:202603304905",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -7998,6 +7618,23 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 197,
+      "overallTotal": 14,
+      "overallSuccess": 0,
+      "overallFailure": 14,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "DEMO-CLIENT",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 199,
       "overallTotal": 13,
       "overallSuccess": 0,
       "overallFailure": 13,
@@ -8014,7 +7651,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 198,
+      "overallRank": 201,
       "overallTotal": 13,
       "overallSuccess": 0,
       "overallFailure": 13,
@@ -8031,7 +7668,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 200,
+      "overallRank": 203,
       "overallTotal": 12,
       "overallSuccess": 0,
       "overallFailure": 12,
@@ -8048,12 +7685,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 201,
+      "overallRank": 204,
       "overallTotal": 12,
       "overallSuccess": 0,
       "overallFailure": 12,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:sarmar-infotech-private-limited:202610163615",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 205,
+      "overallTotal": 12,
+      "overallSuccess": 11,
+      "overallFailure": 1,
+      "overallSuccessRate": "91.67",
+      "overallFailureRate": "8.33",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -8065,7 +7719,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 203,
+      "overallRank": 206,
       "overallTotal": 12,
       "overallSuccess": 3,
       "overallFailure": 9,
@@ -8082,12 +7736,29 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 204,
+      "overallRank": 207,
       "overallTotal": 11,
       "overallSuccess": 0,
       "overallFailure": 11,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 208,
+      "overallTotal": 11,
+      "overallSuccess": 8,
+      "overallFailure": 3,
+      "overallSuccessRate": "72.73",
+      "overallFailureRate": "27.27",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
@@ -8099,7 +7770,24 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 206,
+      "overallRank": 209,
+      "overallTotal": 11,
+      "overallSuccess": 0,
+      "overallFailure": 11,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "202611261268",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 210,
       "overallTotal": 11,
       "overallSuccess": 0,
       "overallFailure": 11,
@@ -8116,7 +7804,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 208,
+      "overallRank": 211,
       "overallTotal": 11,
       "overallSuccess": 0,
       "overallFailure": 11,
@@ -8133,7 +7821,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 209,
+      "overallRank": 212,
       "overallTotal": 11,
       "overallSuccess": 1,
       "overallFailure": 10,
@@ -8150,7 +7838,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 210,
+      "overallRank": 213,
       "overallTotal": 10,
       "overallSuccess": 0,
       "overallFailure": 10,
@@ -8167,7 +7855,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 211,
+      "overallRank": 214,
       "overallTotal": 10,
       "overallSuccess": 0,
       "overallFailure": 10,
@@ -8184,7 +7872,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 212,
+      "overallRank": 215,
       "overallTotal": 10,
       "overallSuccess": 2,
       "overallFailure": 8,
@@ -8201,7 +7889,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 213,
+      "overallRank": 216,
       "overallTotal": 10,
       "overallSuccess": 6,
       "overallFailure": 4,
@@ -8218,7 +7906,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 214,
+      "overallRank": 217,
       "overallTotal": 9,
       "overallSuccess": 0,
       "overallFailure": 9,
@@ -8235,7 +7923,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 215,
+      "overallRank": 218,
       "overallTotal": 9,
       "overallSuccess": 0,
       "overallFailure": 9,
@@ -8252,7 +7940,24 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 216,
+      "overallRank": 219,
+      "overallTotal": 9,
+      "overallSuccess": 0,
+      "overallFailure": 9,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 220,
       "overallTotal": 9,
       "overallSuccess": 0,
       "overallFailure": 9,
@@ -8269,7 +7974,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 218,
+      "overallRank": 221,
       "overallTotal": 9,
       "overallSuccess": 0,
       "overallFailure": 9,
@@ -8286,7 +7991,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 219,
+      "overallRank": 222,
       "overallTotal": 9,
       "overallSuccess": 0,
       "overallFailure": 9,
@@ -8303,7 +8008,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 220,
+      "overallRank": 223,
       "overallTotal": 8,
       "overallSuccess": 0,
       "overallFailure": 8,
@@ -8320,7 +8025,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 221,
+      "overallRank": 224,
       "overallTotal": 8,
       "overallSuccess": 0,
       "overallFailure": 8,
@@ -8337,7 +8042,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 222,
+      "overallRank": 225,
       "overallTotal": 8,
       "overallSuccess": 2,
       "overallFailure": 6,
@@ -8354,7 +8059,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 223,
+      "overallRank": 226,
       "overallTotal": 8,
       "overallSuccess": 0,
       "overallFailure": 8,
@@ -8371,7 +8076,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 224,
+      "overallRank": 227,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8388,7 +8093,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 225,
+      "overallRank": 228,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8405,7 +8110,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 226,
+      "overallRank": 229,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8422,7 +8127,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 227,
+      "overallRank": 230,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8439,7 +8144,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 228,
+      "overallRank": 231,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8456,7 +8161,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 229,
+      "overallRank": 232,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8473,7 +8178,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 230,
+      "overallRank": 233,
       "overallTotal": 7,
       "overallSuccess": 0,
       "overallFailure": 7,
@@ -8490,7 +8195,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 231,
+      "overallRank": 234,
       "overallTotal": 6,
       "overallSuccess": 0,
       "overallFailure": 6,
@@ -8507,7 +8212,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 232,
+      "overallRank": 235,
       "overallTotal": 6,
       "overallSuccess": 2,
       "overallFailure": 4,
@@ -8524,7 +8229,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 233,
+      "overallRank": 236,
       "overallTotal": 6,
       "overallSuccess": 2,
       "overallFailure": 4,
@@ -8541,7 +8246,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 234,
+      "overallRank": 237,
       "overallTotal": 6,
       "overallSuccess": 0,
       "overallFailure": 6,
@@ -8558,7 +8263,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 235,
+      "overallRank": 238,
       "overallTotal": 6,
       "overallSuccess": 3,
       "overallFailure": 3,
@@ -8575,7 +8280,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 236,
+      "overallRank": 239,
       "overallTotal": 6,
       "overallSuccess": 0,
       "overallFailure": 6,
@@ -8592,7 +8297,7 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 237,
+      "overallRank": 240,
       "overallTotal": 5,
       "overallSuccess": 0,
       "overallFailure": 5,
@@ -8609,40 +8314,6 @@ const BUNDLED_DATA = {
       "weeklyFailure": 0,
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
-      "overallRank": 238,
-      "overallTotal": 5,
-      "overallSuccess": 0,
-      "overallFailure": 5,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "TESTCLIENT",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 240,
-      "overallTotal": 5,
-      "overallSuccess": 0,
-      "overallFailure": 5,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "commissioner-esd-meeseva-telangana:202609174748",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
       "overallRank": 241,
       "overallTotal": 5,
       "overallSuccess": 0,
@@ -8652,7 +8323,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "hi",
+      "ovseId": "TESTONLY",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8669,7 +8340,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586",
+      "ovseId": "TESTCLIENT",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8686,7 +8357,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "dexit_AC",
+      "ovseId": "commissioner-esd-meeseva-telangana:202609174748",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8695,15 +8366,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 244,
-      "overallTotal": 4,
+      "overallTotal": 5,
       "overallSuccess": 0,
-      "overallFailure": 4,
+      "overallFailure": 5,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "000urn:uidai:client:assam-police:202606026852",
+      "ovseId": "hi",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8712,15 +8383,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 245,
-      "overallTotal": 4,
+      "overallTotal": 5,
       "overallSuccess": 0,
-      "overallFailure": 4,
+      "overallFailure": 5,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "hindon-mercantile-limited:202608105382",
+      "ovseId": "uidai:client:gujarat-co-operative-milk-marketing-federation-limited:202607233586",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8729,15 +8400,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 246,
-      "overallTotal": 4,
+      "overallTotal": 5,
       "overallSuccess": 0,
-      "overallFailure": 4,
+      "overallFailure": 5,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:mock-dev:000000000000",
+      "ovseId": "dexit_AC",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8754,7 +8425,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "MOCK-OVSE-001",
+      "ovseId": "000urn:uidai:client:assam-police:202606026852",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8771,7 +8442,24 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "YOUR_OVSE_CLIENT_ID",
+      "ovseId": "hindon-mercantile-limited:202608105382",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 249,
+      "overallTotal": 4,
+      "overallSuccess": 0,
+      "overallFailure": 4,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:mock-dev:000000000000",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8788,7 +8476,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "veetechnologies",
+      "ovseId": "MOCK-OVSE-001",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8805,7 +8493,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:syncro1-private-limited:202611175462",
+      "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8822,7 +8510,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "dexit_ac",
+      "ovseId": "YOUR_OVSE_CLIENT_ID",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8831,15 +8519,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 253,
-      "overallTotal": 3,
+      "overallTotal": 4,
       "overallSuccess": 0,
-      "overallFailure": 3,
+      "overallFailure": 4,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "your_client_id",
+      "ovseId": "veetechnologies",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8848,15 +8536,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 254,
-      "overallTotal": 3,
+      "overallTotal": 4,
       "overallSuccess": 0,
-      "overallFailure": 3,
+      "overallFailure": 4,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:assam-police:202606",
+      "ovseId": "urn:uidai:client:syncro1-private-limited:202611175462",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8865,32 +8553,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 255,
-      "overallTotal": 3,
+      "overallTotal": 4,
       "overallSuccess": 0,
-      "overallFailure": 3,
+      "overallFailure": 4,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OVSE_CLIENT_ID_PLACEHOLDER",
-      "status": "Inactive This Week",
-      "weeklyRank": "N/A",
-      "weeklyTotal": 0,
-      "weeklySuccess": 0,
-      "weeklyFailure": 0,
-      "weeklySuccessRate": "0.00",
-      "weeklyFailureRate": "0.00",
-      "overallRank": 256,
-      "overallTotal": 3,
-      "overallSuccess": 0,
-      "overallFailure": 3,
-      "overallSuccessRate": "0.00",
-      "overallFailureRate": "100.00",
-      "weeklyShareOfOverallPct": "0.00"
-    },
-    {
-      "ovseId": "AF61962134",
+      "ovseId": "dexit_ac",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8907,7 +8578,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202607233586",
+      "ovseId": "your_client_id",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8924,7 +8595,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF85418916",
+      "ovseId": "urn:uidai:client:assam-police:202606",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8941,7 +8612,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846",
+      "ovseId": "OVSE_CLIENT_ID_PLACEHOLDER",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8958,7 +8629,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "demo-client-id",
+      "ovseId": "AF61962134",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8975,7 +8646,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF49129919",
+      "ovseId": "202607233586",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -8992,7 +8663,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:yuvaan-infotech:202608148688",
+      "ovseId": "AF85418916",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9009,7 +8680,41 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "dummy_ac",
+      "ovseId": "urn:uidai:client:chhattisgarh-state-power-distribution-company-limited:202610075846",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 264,
+      "overallTotal": 3,
+      "overallSuccess": 0,
+      "overallFailure": 3,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "demo-client-id",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 265,
+      "overallTotal": 3,
+      "overallSuccess": 0,
+      "overallFailure": 3,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "AF49129919",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9018,15 +8723,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 266,
-      "overallTotal": 2,
+      "overallTotal": 3,
       "overallSuccess": 0,
-      "overallFailure": 2,
+      "overallFailure": 3,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "vvv",
+      "ovseId": "urn:uidai:client:yuvaan-infotech:202608148688",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9035,15 +8740,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 267,
-      "overallTotal": 2,
+      "overallTotal": 3,
       "overallSuccess": 0,
-      "overallFailure": 2,
+      "overallFailure": 3,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "xxx",
+      "ovseId": "vidal",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9052,15 +8757,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 268,
-      "overallTotal": 2,
+      "overallTotal": 3,
       "overallSuccess": 0,
-      "overallFailure": 2,
+      "overallFailure": 3,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF34073304",
+      "ovseId": "dummy_ac",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9077,7 +8782,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "demo",
+      "ovseId": "vvv",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9094,7 +8799,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "dev-ac",
+      "ovseId": "xxx",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9111,7 +8816,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202608031067",
+      "ovseId": "AF34073304",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9128,7 +8833,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "TOPA",
+      "ovseId": "demo",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9145,7 +8850,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "null",
+      "ovseId": "dev-ac",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9162,7 +8867,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OR11274063",
+      "ovseId": "202608031067",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9179,7 +8884,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "finanalyz-technologies-private-limited:202606306133",
+      "ovseId": "TOPA",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9196,7 +8901,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "UNREGISTEREDTEST",
+      "ovseId": "null",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9213,7 +8918,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "559930556683",
+      "ovseId": "OR11274063",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9230,7 +8935,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "<your ac>",
+      "ovseId": "finanalyz-technologies-private-limited:202606306133",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9247,7 +8952,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:202606106113",
+      "ovseId": "UNREGISTEREDTEST",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9264,7 +8969,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "123456789",
+      "ovseId": "559930556683",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9281,7 +8986,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OR43496460",
+      "ovseId": "<your ac>",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9298,7 +9003,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:carelane-health-private-limited:202612095127",
+      "ovseId": "urn:uidai:client:appexigo-technologies-private-limited:202606106113",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9315,7 +9020,58 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "POC-AC-V1",
+      "ovseId": "123456789",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 284,
+      "overallTotal": 2,
+      "overallSuccess": 0,
+      "overallFailure": 2,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "OR43496460",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 285,
+      "overallTotal": 2,
+      "overallSuccess": 0,
+      "overallFailure": 2,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:carelane-health-private-limited:202612095127",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 286,
+      "overallTotal": 2,
+      "overallSuccess": 0,
+      "overallFailure": 2,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "275577371119",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9332,7 +9088,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "x509_san_dns:pehchaanstage.uidai.gov.in",
+      "ovseId": "${UIDAI_CLIENT_ID}",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9349,7 +9105,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "idfy",
+      "ovseId": "0000",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9358,15 +9114,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 289,
-      "overallTotal": 1,
+      "overallTotal": 2,
       "overallSuccess": 0,
-      "overallFailure": 1,
+      "overallFailure": 2,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "test_client",
+      "ovseId": "POC-AC-V1",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9375,15 +9131,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 290,
-      "overallTotal": 1,
+      "overallTotal": 2,
       "overallSuccess": 0,
-      "overallFailure": 1,
+      "overallFailure": 2,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202606036260",
+      "ovseId": "x509_san_dns:pehchaanstage.uidai.gov.in",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9392,15 +9148,15 @@ const BUNDLED_DATA = {
       "weeklySuccessRate": "0.00",
       "weeklyFailureRate": "0.00",
       "overallRank": 291,
-      "overallTotal": 1,
+      "overallTotal": 2,
       "overallSuccess": 0,
-      "overallFailure": 1,
+      "overallFailure": 2,
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:life-insurance-corporation-of-india",
+      "ovseId": "idfy",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9417,7 +9173,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF53818386",
+      "ovseId": "test_client",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9434,7 +9190,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "dhiway            # UIDAI-issued client ID",
+      "ovseId": "202606036260",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9451,7 +9207,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "inverix-innovations-private-limited:202607131364",
+      "ovseId": "urn:uidai:client:life-insurance-corporation-of-india",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9468,7 +9224,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "74531879",
+      "ovseId": "AF53818386",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9485,7 +9241,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OR61962134",
+      "ovseId": "dhiway            # UIDAI-issued client ID",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9502,7 +9258,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "POC1",
+      "ovseId": "inverix-innovations-private-limited:202607131364",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9519,7 +9275,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "biometrik-systems-private-limited:202608124806",
+      "ovseId": "74531879",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9536,7 +9292,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "REPLACE_WITH_YOUR_OVSE_CLIENT_ID",
+      "ovseId": "OR61962134",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9553,7 +9309,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "123",
+      "ovseId": "POC1",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9570,7 +9326,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OvseConfig.OVSE_ID",
+      "ovseId": "biometrik-systems-private-limited:202608124806",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9587,7 +9343,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "perfios_karza",
+      "ovseId": "REPLACE_WITH_YOUR_OVSE_CLIENT_ID",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9604,7 +9360,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202609174748",
+      "ovseId": "123",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9621,7 +9377,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "OR85418916",
+      "ovseId": "OvseConfig.OVSE_ID",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9638,7 +9394,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE",
+      "ovseId": "perfios_karza",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9655,7 +9411,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "POC-AC-V5",
+      "ovseId": "202609174748",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9672,7 +9428,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202609176227",
+      "ovseId": "OR85418916",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9689,7 +9445,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "AF34083698",
+      "ovseId": "urn:uidai:client:YOUR-ORG-SLUG-HERE:YOUR-REG-NUMBER-HERE",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9706,7 +9462,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn::client::igrmaharashtra.gov.in::202609036112",
+      "ovseId": "POC-AC-V5",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9723,7 +9479,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn::client::igrmaharashtra.gov.in::6112",
+      "ovseId": "202609176227",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9740,7 +9496,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "TESTAC",
+      "ovseId": "AF34083698",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9757,7 +9513,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "urn:uidai:client:local:ovse-qr-portal",
+      "ovseId": "urn::client::igrmaharashtra.gov.in::202609036112",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9774,7 +9530,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "SIMULATOR",
+      "ovseId": "urn::client::igrmaharashtra.gov.in::6112",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9791,7 +9547,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "202611061651",
+      "ovseId": "TESTAC",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9808,7 +9564,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "205824121652",
+      "ovseId": "urn:uidai:client:local:ovse-qr-portal",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9825,7 +9581,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "Ο R 0 5 9 8 5 5 9 1",
+      "ovseId": "SIMULATOR",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9842,7 +9598,7 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "0.00"
     },
     {
-      "ovseId": "ΟR0598559",
+      "ovseId": "202611061651",
       "status": "Inactive This Week",
       "weeklyRank": "N/A",
       "weeklyTotal": 0,
@@ -9857,104 +9613,359 @@ const BUNDLED_DATA = {
       "overallSuccessRate": "0.00",
       "overallFailureRate": "100.00",
       "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "205824121652",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 319,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "Ο R 0 5 9 8 5 5 9 1",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 320,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "ΟR0598559",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 321,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "AF70074650",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 322,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "Pending",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 323,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "YOUR_CLIENT_ID_HERE",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 324,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "VHC",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 325,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "VHMEDCARE",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 326,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "VIDAL",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 327,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 328,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "vhspl",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 329,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "vidal-healthcare-services-private-limited",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 330,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
+    },
+    {
+      "ovseId": "vidal-healthcare-services-private-limited:202611048980",
+      "status": "Inactive This Week",
+      "weeklyRank": "N/A",
+      "weeklyTotal": 0,
+      "weeklySuccess": 0,
+      "weeklyFailure": 0,
+      "weeklySuccessRate": "0.00",
+      "weeklyFailureRate": "0.00",
+      "overallRank": 331,
+      "overallTotal": 1,
+      "overallSuccess": 0,
+      "overallFailure": 1,
+      "overallSuccessRate": "0.00",
+      "overallFailureRate": "100.00",
+      "weeklyShareOfOverallPct": "0.00"
     }
   ],
   "newAndEmerging": [
     {
+      "ovseId": "novelpatterns",
+      "status": "Surging / High Growth",
+      "weeklyRank": 5,
+      "weeklyTotal": 2397,
+      "weeklySuccess": 873,
+      "weeklyFailure": 1524,
+      "weeklySuccessRate": "36.42",
+      "weeklyFailureRate": "63.58",
+      "overallRank": 27,
+      "overallTotal": 3244,
+      "overallSuccess": 1394,
+      "overallFailure": 1850,
+      "overallSuccessRate": "42.97",
+      "overallFailureRate": "57.03",
+      "weeklyShareOfOverallPct": "73.89"
+    },
+    {
+      "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "status": "Surging / High Growth",
+      "weeklyRank": 12,
+      "weeklyTotal": 1948,
+      "weeklySuccess": 1224,
+      "weeklyFailure": 724,
+      "weeklySuccessRate": "62.83",
+      "weeklyFailureRate": "37.17",
+      "overallRank": 30,
+      "overallTotal": 2608,
+      "overallSuccess": 1659,
+      "overallFailure": 949,
+      "overallSuccessRate": "63.61",
+      "overallFailureRate": "36.39",
+      "weeklyShareOfOverallPct": "74.69"
+    },
+    {
       "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "status": "Surging / High Growth",
       "weeklyRank": 18,
-      "weeklyTotal": 343,
-      "weeklySuccess": 159,
-      "weeklyFailure": 184,
-      "weeklySuccessRate": "46.36",
-      "weeklyFailureRate": "53.64",
-      "overallRank": 35,
-      "overallTotal": 888,
-      "overallSuccess": 395,
-      "overallFailure": 493,
-      "overallSuccessRate": "44.48",
-      "overallFailureRate": "55.52",
-      "weeklyShareOfOverallPct": "38.63"
-    },
-    {
-      "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-      "status": "Surging / High Growth",
-      "weeklyRank": 27,
-      "weeklyTotal": 86,
-      "weeklySuccess": 43,
-      "weeklyFailure": 43,
+      "weeklyTotal": 438,
+      "weeklySuccess": 219,
+      "weeklyFailure": 219,
       "weeklySuccessRate": "50.00",
       "weeklyFailureRate": "50.00",
-      "overallRank": 63,
-      "overallTotal": 222,
-      "overallSuccess": 46,
-      "overallFailure": 176,
-      "overallSuccessRate": "20.72",
-      "overallFailureRate": "79.28",
-      "weeklyShareOfOverallPct": "38.74"
+      "overallRank": 35,
+      "overallTotal": 1199,
+      "overallSuccess": 548,
+      "overallFailure": 651,
+      "overallSuccessRate": "45.70",
+      "overallFailureRate": "54.30",
+      "weeklyShareOfOverallPct": "36.53"
     },
     {
-      "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
       "status": "Surging / High Growth",
-      "weeklyRank": 34,
-      "weeklyTotal": 43,
-      "weeklySuccess": 11,
-      "weeklyFailure": 32,
-      "weeklySuccessRate": "25.58",
-      "weeklyFailureRate": "74.42",
-      "overallRank": 101,
-      "overallTotal": 111,
-      "overallSuccess": 14,
-      "overallFailure": 97,
-      "overallSuccessRate": "12.61",
-      "overallFailureRate": "87.39",
-      "weeklyShareOfOverallPct": "38.74"
+      "weeklyRank": 23,
+      "weeklyTotal": 265,
+      "weeklySuccess": 166,
+      "weeklyFailure": 99,
+      "weeklySuccessRate": "62.64",
+      "weeklyFailureRate": "37.36",
+      "overallRank": 58,
+      "overallTotal": 278,
+      "overallSuccess": 176,
+      "overallFailure": 102,
+      "overallSuccessRate": "63.31",
+      "overallFailureRate": "36.69",
+      "weeklyShareOfOverallPct": "95.32"
     },
     {
-      "ovseId": "navadhan",
+      "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "status": "New Entrant",
+      "weeklyRank": 29,
+      "weeklyTotal": 78,
+      "weeklySuccess": 55,
+      "weeklyFailure": 23,
+      "weeklySuccessRate": "70.51",
+      "weeklyFailureRate": "29.49",
+      "overallRank": 117,
+      "overallTotal": 78,
+      "overallSuccess": 55,
+      "overallFailure": 23,
+      "overallSuccessRate": "70.51",
+      "overallFailureRate": "29.49",
+      "weeklyShareOfOverallPct": "100.00"
+    },
+    {
+      "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
       "status": "Surging / High Growth",
-      "weeklyRank": 38,
-      "weeklyTotal": 38,
-      "weeklySuccess": 7,
-      "weeklyFailure": 31,
-      "weeklySuccessRate": "18.42",
-      "weeklyFailureRate": "81.58",
+      "weeklyRank": 35,
+      "weeklyTotal": 47,
+      "weeklySuccess": 18,
+      "weeklyFailure": 29,
+      "weeklySuccessRate": "38.30",
+      "weeklyFailureRate": "61.70",
       "overallRank": 119,
-      "overallTotal": 66,
-      "overallSuccess": 7,
-      "overallFailure": 59,
-      "overallSuccessRate": "10.61",
-      "overallFailureRate": "89.39",
-      "weeklyShareOfOverallPct": "57.58"
+      "overallTotal": 69,
+      "overallSuccess": 29,
+      "overallFailure": 40,
+      "overallSuccessRate": "42.03",
+      "overallFailureRate": "57.97",
+      "weeklyShareOfOverallPct": "68.12"
     },
     {
-      "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
+      "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
       "status": "Surging / High Growth",
-      "weeklyRank": 39,
-      "weeklyTotal": 27,
-      "weeklySuccess": 1,
-      "weeklyFailure": 26,
-      "weeklySuccessRate": "3.70",
-      "weeklyFailureRate": "96.30",
-      "overallRank": 135,
-      "overallTotal": 49,
-      "overallSuccess": 2,
-      "overallFailure": 47,
-      "overallSuccessRate": "4.08",
-      "overallFailureRate": "95.92",
-      "weeklyShareOfOverallPct": "55.10"
+      "weeklyRank": 36,
+      "weeklyTotal": 47,
+      "weeklySuccess": 18,
+      "weeklyFailure": 29,
+      "weeklySuccessRate": "38.30",
+      "weeklyFailureRate": "61.70",
+      "overallRank": 121,
+      "overallTotal": 69,
+      "overallSuccess": 31,
+      "overallFailure": 38,
+      "overallSuccessRate": "44.93",
+      "overallFailureRate": "55.07",
+      "weeklyShareOfOverallPct": "68.12"
     },
     {
       "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
       "status": "New Entrant",
-      "weeklyRank": 41,
+      "weeklyRank": 40,
       "weeklyTotal": 23,
       "weeklySuccess": 19,
       "weeklyFailure": 4,
       "weeklySuccessRate": "82.61",
       "weeklyFailureRate": "17.39",
-      "overallRank": 168,
+      "overallRank": 172,
       "overallTotal": 23,
       "overallSuccess": 19,
       "overallFailure": 4,
@@ -9963,271 +9974,237 @@ const BUNDLED_DATA = {
       "weeklyShareOfOverallPct": "100.00"
     },
     {
-      "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-      "status": "Surging / High Growth",
+      "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+      "status": "New Entrant",
       "weeklyRank": 49,
       "weeklyTotal": 14,
-      "weeklySuccess": 7,
-      "weeklyFailure": 7,
-      "weeklySuccessRate": "50.00",
-      "weeklyFailureRate": "50.00",
-      "overallRank": 172,
-      "overallTotal": 22,
-      "overallSuccess": 11,
-      "overallFailure": 11,
-      "overallSuccessRate": "50.00",
-      "overallFailureRate": "50.00",
-      "weeklyShareOfOverallPct": "63.64"
-    },
-    {
-      "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-      "status": "New Entrant",
-      "weeklyRank": 48,
-      "weeklyTotal": 14,
-      "weeklySuccess": 11,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "78.57",
-      "weeklyFailureRate": "21.43",
-      "overallRank": 189,
+      "weeklySuccess": 6,
+      "weeklyFailure": 8,
+      "weeklySuccessRate": "42.86",
+      "weeklyFailureRate": "57.14",
+      "overallRank": 198,
       "overallTotal": 14,
-      "overallSuccess": 11,
-      "overallFailure": 3,
-      "overallSuccessRate": "78.57",
-      "overallFailureRate": "21.43",
+      "overallSuccess": 6,
+      "overallFailure": 8,
+      "overallSuccessRate": "42.86",
+      "overallFailureRate": "57.14",
       "weeklyShareOfOverallPct": "100.00"
     },
     {
-      "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
+      "ovseId": "urn:uidai:client:verismart:202612218516",
       "status": "New Entrant",
-      "weeklyRank": 53,
-      "weeklyTotal": 11,
-      "weeklySuccess": 8,
-      "weeklyFailure": 3,
-      "weeklySuccessRate": "72.73",
-      "weeklyFailureRate": "27.27",
-      "overallRank": 205,
-      "overallTotal": 11,
-      "overallSuccess": 8,
-      "overallFailure": 3,
-      "overallSuccessRate": "72.73",
-      "overallFailureRate": "27.27",
-      "weeklyShareOfOverallPct": "100.00"
-    },
-    {
-      "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-      "status": "Surging / High Growth",
-      "weeklyRank": 54,
-      "weeklyTotal": 10,
-      "weeklySuccess": 8,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "80.00",
-      "weeklyFailureRate": "20.00",
-      "overallRank": 171,
-      "overallTotal": 22,
-      "overallSuccess": 13,
+      "weeklyRank": 50,
+      "weeklyTotal": 13,
+      "weeklySuccess": 4,
+      "weeklyFailure": 9,
+      "weeklySuccessRate": "30.77",
+      "weeklyFailureRate": "69.23",
+      "overallRank": 200,
+      "overallTotal": 13,
+      "overallSuccess": 4,
       "overallFailure": 9,
-      "overallSuccessRate": "59.09",
-      "overallFailureRate": "40.91",
-      "weeklyShareOfOverallPct": "45.45"
+      "overallSuccessRate": "30.77",
+      "overallFailureRate": "69.23",
+      "weeklyShareOfOverallPct": "100.00"
     },
     {
       "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
       "status": "New Entrant",
-      "weeklyRank": 83,
-      "weeklyTotal": 3,
+      "weeklyRank": 66,
+      "weeklyTotal": 4,
       "weeklySuccess": 1,
-      "weeklyFailure": 2,
-      "weeklySuccessRate": "33.33",
-      "weeklyFailureRate": "66.67",
-      "overallRank": 265,
-      "overallTotal": 3,
+      "weeklyFailure": 3,
+      "weeklySuccessRate": "25.00",
+      "weeklyFailureRate": "75.00",
+      "overallRank": 256,
+      "overallTotal": 4,
       "overallSuccess": 1,
-      "overallFailure": 2,
-      "overallSuccessRate": "33.33",
-      "overallFailureRate": "66.67",
+      "overallFailure": 3,
+      "overallSuccessRate": "25.00",
+      "overallFailureRate": "75.00",
       "weeklyShareOfOverallPct": "100.00"
     }
   ],
   "errors": {
     "overall": {
-      "totalErrors": 2271464,
-      "totalSuccesses": 6781277,
+      "totalErrors": 2288385,
+      "totalSuccesses": 7195798,
       "codeList": [
         {
           "code": "SDJWT_CALLBACK_NETWORK_ERROR",
           "description": "Network timeout or connection drop during callback reporting to OVSE backend.",
           "category": "Network / Connectivity Timeout",
-          "count": 641696,
-          "pctOfErrors": 28.250326661571567
+          "count": 642947,
+          "pctOfErrors": 28.096102709989797
         },
         {
           "code": "INVALID_JWT",
           "description": "Malformed, invalid token payload, or expired token during handshake.",
           "category": "Cryptographic / Security Error",
-          "count": 416223,
-          "pctOfErrors": 18.323997210609544
+          "count": 417067,
+          "pctOfErrors": 18.22538602551581
         },
         {
           "code": "SDJWT_USER_DENIED_CONSENT",
           "description": "Citizen actively declined or cancelled the consent prompt on mAadhaar app.",
           "category": "User Consent Denial",
-          "count": 393266,
-          "pctOfErrors": 17.31332743992421
+          "count": 400425,
+          "pctOfErrors": 17.4981482573955
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_731",
           "description": "Face authentication match failed (Threshold score not met, code 731).",
           "category": "Biometric Face Auth Failure",
-          "count": 388422,
-          "pctOfErrors": 17.100072904523252
+          "count": 392496,
+          "pctOfErrors": 17.151659358018865
         },
         {
           "code": "0",
           "description": "Generic connection reset, client drop, or unspecified timeout error.",
           "category": "Generic Timeout / Client Drop",
-          "count": 251794,
-          "pctOfErrors": 11.085097540616976
+          "count": 251796,
+          "pctOfErrors": 11.003218426969239
         },
         {
           "code": "SDJWT_SIGN_VALIDATION_FAILED",
           "description": "Cryptographic signature validation failure between OVSE and UIDAI.",
           "category": "Cryptographic / Security Error",
-          "count": 81040,
-          "pctOfErrors": 3.5677430943215476
+          "count": 83743,
+          "pctOfErrors": 3.6594803758982866
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_304",
           "description": "Face capture / lighting / sensor error during camera acquisition.",
           "category": "Biometric Face Auth Failure",
-          "count": 57354,
-          "pctOfErrors": 2.524979484596718
+          "count": 57794,
+          "pctOfErrors": 2.5255365683659
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_737",
           "description": "Low biometric confidence / quality score during facial matching.",
           "category": "Biometric Face Auth Failure",
-          "count": 22676,
-          "pctOfErrors": 0.9982988944574953
+          "count": 23106,
+          "pctOfErrors": 1.0097077196363375
         },
         {
           "code": "731",
           "description": "Biometric verification threshold score not achieved (Code 731).",
           "category": "Biometric Face Auth Failure",
           "count": 14104,
-          "pctOfErrors": 0.620921132802457
+          "pctOfErrors": 0.616329857082615
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED",
           "description": "General facial authentication failure.",
           "category": "Biometric Face Auth Failure",
           "count": 3593,
-          "pctOfErrors": 0.15817992272824927
+          "pctOfErrors": 0.1570102932854393
         },
         {
           "code": "SDJWT_ZIP_CREATION_FAILED",
           "description": "Failure during local credential zip extraction or compression.",
           "category": "System / Payload Processing",
-          "count": 704,
-          "pctOfErrors": 0.030993227275448784
+          "count": 722,
+          "pctOfErrors": 0.031550635054853095
         },
         {
           "code": "737",
           "description": "UIDAI error code 737",
           "category": "Other System Errors",
           "count": 569,
-          "pctOfErrors": 0.025049923749616988
+          "pctOfErrors": 0.024864697155417465
         },
         {
           "code": "undefined",
           "description": "UIDAI error code undefined",
           "category": "Other System Errors",
           "count": 11,
-          "pctOfErrors": 0.00048426917617888724
+          "pctOfErrors": 0.0004806883457110582
         },
         {
           "code": "Unauthorized access",
           "description": "UIDAI error code Unauthorized access",
           "category": "Other System Errors",
           "count": 6,
-          "pctOfErrors": 0.00026414682337030216
+          "pctOfErrors": 0.00026219364311512265
         },
         {
           "code": "No data received",
           "description": "UIDAI error code No data received",
           "category": "Other System Errors",
           "count": 2,
-          "pctOfErrors": 0.00008804894112343405
+          "pctOfErrors": 0.00008739788103837423
         },
         {
           "code": "400",
           "description": "UIDAI error code 400",
           "category": "Other System Errors",
           "count": 1,
-          "pctOfErrors": 0.000044024470561717024
+          "pctOfErrors": 0.000043698940519187116
         },
         {
           "code": "500",
           "description": "UIDAI error code 500",
           "category": "Other System Errors",
           "count": 1,
-          "pctOfErrors": 0.000044024470561717024
+          "pctOfErrors": 0.000043698940519187116
         },
         {
           "code": "Request failed: The request timed out.",
           "description": "UIDAI error code Request failed: The request timed out.",
           "category": "Other System Errors",
           "count": 1,
-          "pctOfErrors": 0.000044024470561717024
+          "pctOfErrors": 0.000043698940519187116
         },
         {
           "code": "Request failed: The resource could not be loaded because the App Transport Security policy requires the use of a secure connection.",
           "description": "UIDAI error code Request failed: The resource could not be loaded because the App Transport Security policy requires the use of a secure connection.",
           "category": "Other System Errors",
           "count": 1,
-          "pctOfErrors": 0.000044024470561717024
+          "pctOfErrors": 0.000043698940519187116
         }
       ],
       "categoryList": [
         {
           "category": "Network / Connectivity Timeout",
-          "count": 641696,
-          "pct": 28.250326661571567
+          "count": 642947,
+          "pct": 28.096102709989797
         },
         {
           "category": "Cryptographic / Security Error",
-          "count": 497263,
-          "pct": 21.891740304931094
+          "count": 500810,
+          "pct": 21.884866401414097
         },
         {
           "category": "Biometric Face Auth Failure",
-          "count": 486149,
-          "pct": 21.40245233910817
+          "count": 491093,
+          "pct": 21.460243796389157
         },
         {
           "category": "User Consent Denial",
-          "count": 393266,
-          "pct": 17.31332743992421
+          "count": 400425,
+          "pct": 17.4981482573955
         },
         {
           "category": "Generic Timeout / Client Drop",
-          "count": 251794,
-          "pct": 11.085097540616976
+          "count": 251796,
+          "pct": 11.003218426969239
         },
         {
           "category": "System / Payload Processing",
-          "count": 704,
-          "pct": 0.030993227275448784
+          "count": 722,
+          "pct": 0.031550635054853095
         },
         {
           "category": "Other System Errors",
           "count": 592,
-          "pct": 0.026062486572536483
+          "pct": 0.025869772787358768
         }
       ],
       "ovseErrorList": [
         {
           "ovseId": "tspolice",
-          "totalErrors": 1603493,
+          "totalErrors": 1603500,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
           "topErrorCount": 608908,
           "codes": {
@@ -10236,99 +10213,99 @@ const BUNDLED_DATA = {
             "SDJWT_CALLBACK_NETWORK_ERROR": 608908,
             "INVALID_JWT": 389187,
             "SDJWT_FACEAUTH_FAILED_731": 277823,
-            "SDJWT_USER_DENIED_CONSENT": 225943,
+            "SDJWT_USER_DENIED_CONSENT": 225949,
             "SDJWT_SIGN_VALIDATION_FAILED": 46060,
-            "SDJWT_FACEAUTH_FAILED_304": 42545,
+            "SDJWT_FACEAUTH_FAILED_304": 42546,
             "SDJWT_FACEAUTH_FAILED_737": 12961,
             "SDJWT_FACEAUTH_FAILED": 2
           }
         },
         {
           "ovseId": "000",
-          "totalErrors": 242835,
+          "totalErrors": 242924,
           "topErrorCode": "0",
-          "topErrorCount": 241504,
+          "topErrorCount": 241506,
           "codes": {
-            "0": 241504,
+            "0": 241506,
             "500": 1,
             "731": 2,
             "SDJWT_ZIP_CREATION_FAILED": 190,
-            "SDJWT_USER_DENIED_CONSENT": 288,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 312,
-            "INVALID_JWT": 121,
-            "SDJWT_FACEAUTH_FAILED_731": 123,
-            "SDJWT_SIGN_VALIDATION_FAILED": 200,
+            "SDJWT_USER_DENIED_CONSENT": 306,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 314,
+            "INVALID_JWT": 128,
+            "SDJWT_FACEAUTH_FAILED_731": 137,
+            "SDJWT_SIGN_VALIDATION_FAILED": 225,
+            "SDJWT_FACEAUTH_FAILED_737": 37,
             "SDJWT_FACEAUTH_FAILED": 61,
-            "SDJWT_FACEAUTH_FAILED_737": 21,
-            "SDJWT_FACEAUTH_FAILED_304": 12
+            "SDJWT_FACEAUTH_FAILED_304": 17
           }
         },
         {
           "ovseId": "urbancompany",
-          "totalErrors": 167947,
+          "totalErrors": 172705,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 96223,
+          "topErrorCount": 99006,
           "codes": {
             "731": 3516,
             "737": 56,
-            "SDJWT_SIGN_VALIDATION_FAILED": 8607,
-            "SDJWT_USER_DENIED_CONSENT": 96223,
-            "SDJWT_FACEAUTH_FAILED_731": 47386,
-            "INVALID_JWT": 8964,
-            "SDJWT_FACEAUTH_FAILED_304": 1895,
-            "SDJWT_FACEAUTH_FAILED_737": 1300
+            "SDJWT_SIGN_VALIDATION_FAILED": 9503,
+            "SDJWT_USER_DENIED_CONSENT": 99006,
+            "SDJWT_FACEAUTH_FAILED_731": 48188,
+            "INVALID_JWT": 9166,
+            "SDJWT_FACEAUTH_FAILED_304": 1923,
+            "SDJWT_FACEAUTH_FAILED_737": 1347
           }
         },
         {
           "ovseId": "gridlines",
-          "totalErrors": 35095,
+          "totalErrors": 36071,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 10531,
+          "topErrorCount": 10755,
           "codes": {
             "0": 261,
             "731": 633,
             "737": 35,
-            "SDJWT_SIGN_VALIDATION_FAILED": 4223,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 10531,
-            "SDJWT_FACEAUTH_FAILED_731": 8445,
-            "SDJWT_USER_DENIED_CONSENT": 6822,
-            "INVALID_JWT": 1676,
-            "SDJWT_FACEAUTH_FAILED_304": 1329,
+            "SDJWT_SIGN_VALIDATION_FAILED": 4485,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 10755,
+            "SDJWT_FACEAUTH_FAILED_731": 8664,
+            "SDJWT_USER_DENIED_CONSENT": 7011,
+            "INVALID_JWT": 1709,
+            "SDJWT_FACEAUTH_FAILED_304": 1348,
             "SDJWT_FACEAUTH_FAILED": 200,
-            "SDJWT_FACEAUTH_FAILED_737": 940
+            "SDJWT_FACEAUTH_FAILED_737": 970
           }
         },
         {
           "ovseId": "tnmc",
-          "totalErrors": 27215,
+          "totalErrors": 27831,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 6368,
+          "topErrorCount": 6512,
           "codes": {
             "0": 3819,
             "731": 770,
             "737": 11,
-            "SDJWT_SIGN_VALIDATION_FAILED": 2749,
-            "SDJWT_FACEAUTH_FAILED_304": 3389,
-            "SDJWT_FACEAUTH_FAILED_731": 6368,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2828,
+            "SDJWT_FACEAUTH_FAILED_304": 3477,
+            "SDJWT_FACEAUTH_FAILED_731": 6512,
             "SDJWT_FACEAUTH_FAILED": 2292,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 2346,
-            "SDJWT_FACEAUTH_FAILED_737": 1302,
-            "SDJWT_USER_DENIED_CONSENT": 3826,
-            "INVALID_JWT": 343
+            "SDJWT_CALLBACK_NETWORK_ERROR": 2533,
+            "SDJWT_FACEAUTH_FAILED_737": 1330,
+            "SDJWT_USER_DENIED_CONSENT": 3912,
+            "INVALID_JWT": 347
           }
         },
         {
           "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-          "totalErrors": 19677,
+          "totalErrors": 20906,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 7942,
+          "topErrorCount": 8440,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 7942,
-            "SDJWT_USER_DENIED_CONSENT": 6635,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 3275,
-            "SDJWT_SIGN_VALIDATION_FAILED": 751,
-            "SDJWT_FACEAUTH_FAILED_737": 608,
-            "SDJWT_FACEAUTH_FAILED_304": 465,
+            "SDJWT_FACEAUTH_FAILED_731": 8440,
+            "SDJWT_USER_DENIED_CONSENT": 7073,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 3438,
+            "SDJWT_SIGN_VALIDATION_FAILED": 825,
+            "SDJWT_FACEAUTH_FAILED_737": 647,
+            "SDJWT_FACEAUTH_FAILED_304": 482,
             "INVALID_JWT": 1
           }
         },
@@ -10350,90 +10327,90 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "procam",
-          "totalErrors": 15673,
+          "totalErrors": 15703,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 5617,
+          "topErrorCount": 5630,
           "codes": {
             "0": 106,
             "731": 6,
-            "SDJWT_FACEAUTH_FAILED_731": 5617,
+            "SDJWT_FACEAUTH_FAILED_731": 5630,
             "SDJWT_FACEAUTH_FAILED_304": 2571,
-            "SDJWT_FACEAUTH_FAILED_737": 1898,
-            "SDJWT_USER_DENIED_CONSENT": 2637,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1071,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1152,
+            "SDJWT_FACEAUTH_FAILED_737": 1901,
+            "SDJWT_USER_DENIED_CONSENT": 2645,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1075,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1154,
             "INVALID_JWT": 540,
             "SDJWT_FACEAUTH_FAILED": 75
           }
         },
         {
           "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-          "totalErrors": 14781,
+          "totalErrors": 15411,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 5689,
+          "topErrorCount": 5923,
           "codes": {
             "731": 2,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1103,
-            "SDJWT_FACEAUTH_FAILED_731": 5573,
-            "SDJWT_USER_DENIED_CONSENT": 5689,
-            "INVALID_JWT": 1336,
-            "SDJWT_SIGN_VALIDATION_FAILED": 762,
-            "SDJWT_FACEAUTH_FAILED_737": 159,
-            "SDJWT_FACEAUTH_FAILED_304": 150,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1168,
+            "SDJWT_FACEAUTH_FAILED_731": 5801,
+            "SDJWT_USER_DENIED_CONSENT": 5923,
+            "INVALID_JWT": 1382,
+            "SDJWT_SIGN_VALIDATION_FAILED": 800,
+            "SDJWT_FACEAUTH_FAILED_737": 172,
+            "SDJWT_FACEAUTH_FAILED_304": 156,
             "SDJWT_FACEAUTH_FAILED": 7
           }
         },
         {
           "ovseId": "dexit",
-          "totalErrors": 14152,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 3655,
+          "totalErrors": 14750,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 3822,
           "codes": {
             "0": 17,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1828,
-            "INVALID_JWT": 3363,
-            "SDJWT_FACEAUTH_FAILED_731": 3655,
-            "SDJWT_USER_DENIED_CONSENT": 3647,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1070,
-            "SDJWT_FACEAUTH_FAILED_304": 380,
-            "SDJWT_FACEAUTH_FAILED_737": 179,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1930,
+            "INVALID_JWT": 3497,
+            "SDJWT_FACEAUTH_FAILED_731": 3785,
+            "SDJWT_USER_DENIED_CONSENT": 3822,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1121,
+            "SDJWT_FACEAUTH_FAILED_304": 382,
+            "SDJWT_FACEAUTH_FAILED_737": 183,
             "SDJWT_FACEAUTH_FAILED": 13
           }
         },
         {
+          "ovseId": "arattai",
+          "totalErrors": 14366,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 7156,
+          "codes": {
+            "0": 73,
+            "731": 3,
+            "SDJWT_USER_DENIED_CONSENT": 7156,
+            "SDJWT_FACEAUTH_FAILED_731": 5449,
+            "SDJWT_SIGN_VALIDATION_FAILED": 730,
+            "INVALID_JWT": 701,
+            "SDJWT_FACEAUTH_FAILED_304": 120,
+            "SDJWT_FACEAUTH_FAILED": 25,
+            "SDJWT_FACEAUTH_FAILED_737": 87,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 22
+          }
+        },
+        {
           "ovseId": "(Blank / Unknown)",
-          "totalErrors": 14080,
+          "totalErrors": 14317,
           "topErrorCode": "731",
           "topErrorCount": 4782,
           "codes": {
             "731": 4782,
             "737": 340,
             "SDJWT_CALLBACK_NETWORK_ERROR": 2010,
-            "SDJWT_USER_DENIED_CONSENT": 3157,
-            "SDJWT_FACEAUTH_FAILED_304": 2052,
+            "SDJWT_USER_DENIED_CONSENT": 3222,
+            "SDJWT_FACEAUTH_FAILED_304": 2173,
             "SDJWT_FACEAUTH_FAILED": 303,
-            "SDJWT_FACEAUTH_FAILED_737": 1020,
-            "SDJWT_FACEAUTH_FAILED_731": 283,
-            "INVALID_JWT": 98,
+            "SDJWT_FACEAUTH_FAILED_737": 1063,
+            "SDJWT_FACEAUTH_FAILED_731": 290,
+            "INVALID_JWT": 99,
             "SDJWT_SIGN_VALIDATION_FAILED": 35
-          }
-        },
-        {
-          "ovseId": "arattai",
-          "totalErrors": 13999,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 6969,
-          "codes": {
-            "0": 73,
-            "731": 3,
-            "SDJWT_USER_DENIED_CONSENT": 6969,
-            "SDJWT_FACEAUTH_FAILED_731": 5322,
-            "SDJWT_SIGN_VALIDATION_FAILED": 702,
-            "INVALID_JWT": 683,
-            "SDJWT_FACEAUTH_FAILED_304": 120,
-            "SDJWT_FACEAUTH_FAILED": 25,
-            "SDJWT_FACEAUTH_FAILED_737": 80,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 22
           }
         },
         {
@@ -10453,145 +10430,162 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+          "totalErrors": 10634,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 3406,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 3406,
+            "SDJWT_USER_DENIED_CONSENT": 2788,
+            "SDJWT_FACEAUTH_FAILED_731": 2817,
+            "INVALID_JWT": 928,
+            "SDJWT_FACEAUTH_FAILED_737": 423,
+            "SDJWT_FACEAUTH_FAILED_304": 157,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 115
+          }
+        },
+        {
           "ovseId": "surepass",
-          "totalErrors": 9262,
+          "totalErrors": 10044,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 3874,
+          "topErrorCount": 4202,
           "codes": {
             "0": 18,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1697,
-            "SDJWT_FACEAUTH_FAILED_731": 3874,
-            "SDJWT_USER_DENIED_CONSENT": 2154,
-            "SDJWT_FACEAUTH_FAILED_304": 589,
-            "INVALID_JWT": 414,
-            "SDJWT_FACEAUTH_FAILED_737": 270,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 238,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1839,
+            "SDJWT_FACEAUTH_FAILED_731": 4202,
+            "SDJWT_USER_DENIED_CONSENT": 2308,
+            "SDJWT_FACEAUTH_FAILED_304": 633,
+            "INVALID_JWT": 454,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 276,
+            "SDJWT_FACEAUTH_FAILED_737": 306,
             "SDJWT_FACEAUTH_FAILED": 8
           }
         },
         {
-          "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-          "totalErrors": 8922,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 3181,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 3181,
-            "SDJWT_USER_DENIED_CONSENT": 2240,
-            "SDJWT_FACEAUTH_FAILED_731": 2213,
-            "INVALID_JWT": 765,
-            "SDJWT_FACEAUTH_FAILED_737": 323,
-            "SDJWT_FACEAUTH_FAILED_304": 108,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 92
-          }
-        },
-        {
           "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-          "totalErrors": 8758,
+          "totalErrors": 9570,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 5810,
+          "topErrorCount": 6132,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 5810,
-            "SDJWT_SIGN_VALIDATION_FAILED": 728,
-            "SDJWT_USER_DENIED_CONSENT": 1596,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 6132,
+            "SDJWT_SIGN_VALIDATION_FAILED": 965,
+            "SDJWT_USER_DENIED_CONSENT": 1766,
             "INVALID_JWT": 53,
-            "SDJWT_FACEAUTH_FAILED_731": 403,
-            "SDJWT_FACEAUTH_FAILED_304": 117,
-            "SDJWT_FACEAUTH_FAILED_737": 51
-          }
-        },
-        {
-          "ovseId": "trustt",
-          "totalErrors": 6304,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 2291,
-          "codes": {
-            "INVALID_JWT": 1578,
-            "SDJWT_USER_DENIED_CONSENT": 2291,
-            "SDJWT_FACEAUTH_FAILED_731": 1179,
-            "SDJWT_SIGN_VALIDATION_FAILED": 900,
-            "SDJWT_FACEAUTH_FAILED_304": 76,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 165,
-            "SDJWT_FACEAUTH_FAILED_737": 115
+            "SDJWT_FACEAUTH_FAILED_731": 468,
+            "SDJWT_FACEAUTH_FAILED_304": 133,
+            "SDJWT_FACEAUTH_FAILED_737": 53
           }
         },
         {
           "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-          "totalErrors": 6242,
+          "totalErrors": 6772,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 2896,
+          "topErrorCount": 3118,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 745,
-            "SDJWT_USER_DENIED_CONSENT": 2896,
-            "SDJWT_FACEAUTH_FAILED_731": 1921,
-            "INVALID_JWT": 276,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 159,
-            "SDJWT_FACEAUTH_FAILED_304": 156,
-            "SDJWT_FACEAUTH_FAILED_737": 89
+            "SDJWT_SIGN_VALIDATION_FAILED": 844,
+            "SDJWT_USER_DENIED_CONSENT": 3118,
+            "SDJWT_FACEAUTH_FAILED_731": 2087,
+            "INVALID_JWT": 292,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 168,
+            "SDJWT_FACEAUTH_FAILED_304": 171,
+            "SDJWT_FACEAUTH_FAILED_737": 92
+          }
+        },
+        {
+          "ovseId": "trustt",
+          "totalErrors": 6350,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 2297,
+          "codes": {
+            "INVALID_JWT": 1578,
+            "SDJWT_USER_DENIED_CONSENT": 2297,
+            "SDJWT_FACEAUTH_FAILED_731": 1188,
+            "SDJWT_SIGN_VALIDATION_FAILED": 924,
+            "SDJWT_FACEAUTH_FAILED_304": 77,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 168,
+            "SDJWT_FACEAUTH_FAILED_737": 118
           }
         },
         {
           "ovseId": "cisf",
-          "totalErrors": 4418,
+          "totalErrors": 4476,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 1647,
+          "topErrorCount": 1685,
           "codes": {
             "731": 321,
             "737": 4,
-            "SDJWT_FACEAUTH_FAILED_731": 1647,
-            "SDJWT_USER_DENIED_CONSENT": 954,
-            "INVALID_JWT": 473,
-            "SDJWT_SIGN_VALIDATION_FAILED": 507,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 226,
+            "SDJWT_FACEAUTH_FAILED_731": 1685,
+            "SDJWT_USER_DENIED_CONSENT": 960,
+            "INVALID_JWT": 475,
+            "SDJWT_SIGN_VALIDATION_FAILED": 513,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 231,
             "SDJWT_FACEAUTH_FAILED_304": 131,
-            "SDJWT_FACEAUTH_FAILED_737": 145,
+            "SDJWT_FACEAUTH_FAILED_737": 146,
             "SDJWT_FACEAUTH_FAILED": 10
           }
         },
         {
           "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-          "totalErrors": 3295,
+          "totalErrors": 3422,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 1139,
+          "topErrorCount": 1196,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 456,
-            "SDJWT_FACEAUTH_FAILED_731": 993,
-            "SDJWT_USER_DENIED_CONSENT": 1139,
-            "INVALID_JWT": 354,
-            "SDJWT_FACEAUTH_FAILED_737": 147,
-            "SDJWT_FACEAUTH_FAILED_304": 98,
+            "SDJWT_SIGN_VALIDATION_FAILED": 463,
+            "SDJWT_FACEAUTH_FAILED_731": 1034,
+            "SDJWT_USER_DENIED_CONSENT": 1196,
+            "INVALID_JWT": 364,
+            "SDJWT_FACEAUTH_FAILED_737": 153,
+            "SDJWT_FACEAUTH_FAILED_304": 104,
             "SDJWT_CALLBACK_NETWORK_ERROR": 108
           }
         },
         {
           "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-          "totalErrors": 3202,
+          "totalErrors": 3403,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 1324,
+          "topErrorCount": 1404,
           "codes": {
-            "INVALID_JWT": 403,
-            "SDJWT_USER_DENIED_CONSENT": 1324,
-            "SDJWT_FACEAUTH_FAILED_731": 955,
-            "SDJWT_FACEAUTH_FAILED_737": 154,
-            "SDJWT_SIGN_VALIDATION_FAILED": 271,
+            "INVALID_JWT": 405,
+            "SDJWT_USER_DENIED_CONSENT": 1404,
+            "SDJWT_FACEAUTH_FAILED_731": 1017,
+            "SDJWT_FACEAUTH_FAILED_737": 156,
+            "SDJWT_SIGN_VALIDATION_FAILED": 325,
             "SDJWT_CALLBACK_NETWORK_ERROR": 47,
-            "SDJWT_FACEAUTH_FAILED_304": 48
+            "SDJWT_FACEAUTH_FAILED_304": 49
           }
         },
         {
           "ovseId": "protean",
-          "totalErrors": 3097,
+          "totalErrors": 3179,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1457,
+          "topErrorCount": 1478,
           "codes": {
             "0": 1,
             "731": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1457,
-            "SDJWT_USER_DENIED_CONSENT": 1184,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 226,
-            "INVALID_JWT": 186,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1478,
+            "SDJWT_USER_DENIED_CONSENT": 1232,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 232,
+            "INVALID_JWT": 193,
             "SDJWT_FACEAUTH_FAILED_731": 38,
             "SDJWT_FACEAUTH_FAILED": 2,
             "SDJWT_FACEAUTH_FAILED_737": 2
+          }
+        },
+        {
+          "ovseId": "novelpatterns",
+          "totalErrors": 1852,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 979,
+          "codes": {
+            "0": 2,
+            "SDJWT_USER_DENIED_CONSENT": 979,
+            "SDJWT_FACEAUTH_FAILED_731": 445,
+            "SDJWT_SIGN_VALIDATION_FAILED": 227,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 57,
+            "INVALID_JWT": 83,
+            "SDJWT_FACEAUTH_FAILED_304": 36,
+            "SDJWT_FACEAUTH_FAILED_737": 21,
+            "SDJWT_FACEAUTH_FAILED": 2
           }
         },
         {
@@ -10611,41 +10605,55 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+          "totalErrors": 1296,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 338,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_731": 338,
+            "SDJWT_USER_DENIED_CONSENT": 288,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 132,
+            "SDJWT_SIGN_VALIDATION_FAILED": 187,
+            "SDJWT_FACEAUTH_FAILED_737": 127,
+            "SDJWT_FACEAUTH_FAILED_304": 183,
+            "INVALID_JWT": 41
+          }
+        },
+        {
           "ovseId": "truscholar",
-          "totalErrors": 1285,
+          "totalErrors": 1292,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 587,
+          "topErrorCount": 593,
           "codes": {
             "0": 2,
             "731": 25,
-            "SDJWT_USER_DENIED_CONSENT": 587,
+            "SDJWT_USER_DENIED_CONSENT": 593,
             "SDJWT_FACEAUTH_FAILED_731": 190,
             "SDJWT_FACEAUTH_FAILED_737": 37,
             "SDJWT_FACEAUTH_FAILED_304": 42,
             "INVALID_JWT": 212,
-            "SDJWT_SIGN_VALIDATION_FAILED": 123,
+            "SDJWT_SIGN_VALIDATION_FAILED": 124,
             "SDJWT_CALLBACK_NETWORK_ERROR": 65,
             "SDJWT_FACEAUTH_FAILED": 2
           }
         },
         {
-          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-          "totalErrors": 1259,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 332,
+          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+          "totalErrors": 949,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 582,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 332,
-            "SDJWT_USER_DENIED_CONSENT": 286,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 131,
-            "SDJWT_SIGN_VALIDATION_FAILED": 173,
-            "SDJWT_FACEAUTH_FAILED_737": 120,
-            "SDJWT_FACEAUTH_FAILED_304": 176,
-            "INVALID_JWT": 41
+            "SDJWT_USER_DENIED_CONSENT": 582,
+            "SDJWT_SIGN_VALIDATION_FAILED": 142,
+            "INVALID_JWT": 92,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 101,
+            "SDJWT_FACEAUTH_FAILED_731": 30,
+            "SDJWT_FACEAUTH_FAILED_304": 2
           }
         },
         {
           "ovseId": "ooru_digital",
-          "totalErrors": 921,
+          "totalErrors": 922,
           "topErrorCode": "0",
           "topErrorCount": 167,
           "codes": {
@@ -10656,7 +10664,7 @@ const BUNDLED_DATA = {
             "SDJWT_FACEAUTH_FAILED": 115,
             "SDJWT_SIGN_VALIDATION_FAILED": 134,
             "INVALID_JWT": 49,
-            "SDJWT_FACEAUTH_FAILED_737": 52,
+            "SDJWT_FACEAUTH_FAILED_737": 53,
             "SDJWT_CALLBACK_NETWORK_ERROR": 42,
             "SDJWT_FACEAUTH_FAILED_731": 39,
             "Request failed: The request timed out.": 1
@@ -10664,13 +10672,13 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-          "totalErrors": 891,
+          "totalErrors": 893,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
           "topErrorCount": 350,
           "codes": {
             "SDJWT_FACEAUTH_FAILED_731": 350,
             "SDJWT_CALLBACK_NETWORK_ERROR": 108,
-            "SDJWT_USER_DENIED_CONSENT": 190,
+            "SDJWT_USER_DENIED_CONSENT": 192,
             "SDJWT_FACEAUTH_FAILED_304": 36,
             "SDJWT_FACEAUTH_FAILED_737": 57,
             "INVALID_JWT": 106,
@@ -10678,44 +10686,81 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "SelectiveShare",
-          "totalErrors": 514,
-          "topErrorCode": "SDJWT_ZIP_CREATION_FAILED",
-          "topErrorCount": 514,
+          "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+          "totalErrors": 651,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 243,
           "codes": {
-            "SDJWT_ZIP_CREATION_FAILED": 514
+            "SDJWT_SIGN_VALIDATION_FAILED": 120,
+            "SDJWT_FACEAUTH_FAILED_731": 243,
+            "SDJWT_USER_DENIED_CONSENT": 136,
+            "INVALID_JWT": 105,
+            "SDJWT_FACEAUTH_FAILED_304": 14,
+            "SDJWT_FACEAUTH_FAILED_737": 11,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 22
           }
         },
         {
-          "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-          "totalErrors": 493,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 177,
+          "ovseId": "SelectiveShare",
+          "totalErrors": 532,
+          "topErrorCode": "SDJWT_ZIP_CREATION_FAILED",
+          "topErrorCount": 532,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 76,
-            "SDJWT_FACEAUTH_FAILED_731": 177,
-            "INVALID_JWT": 92,
-            "SDJWT_USER_DENIED_CONSENT": 103,
-            "SDJWT_FACEAUTH_FAILED_304": 13,
-            "SDJWT_FACEAUTH_FAILED_737": 11,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 21
+            "SDJWT_ZIP_CREATION_FAILED": 532
           }
         },
         {
           "ovseId": "vsign",
-          "totalErrors": 435,
+          "totalErrors": 499,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 144,
+          "topErrorCount": 165,
           "codes": {
             "0": 12,
-            "SDJWT_SIGN_VALIDATION_FAILED": 144,
-            "INVALID_JWT": 87,
-            "SDJWT_USER_DENIED_CONSENT": 124,
+            "SDJWT_SIGN_VALIDATION_FAILED": 165,
+            "INVALID_JWT": 116,
+            "SDJWT_USER_DENIED_CONSENT": 136,
             "SDJWT_FACEAUTH_FAILED": 15,
-            "SDJWT_FACEAUTH_FAILED_731": 23,
+            "SDJWT_FACEAUTH_FAILED_731": 25,
             "SDJWT_CALLBACK_NETWORK_ERROR": 26,
             "SDJWT_FACEAUTH_FAILED_737": 3,
             "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "dreamcast",
+          "totalErrors": 476,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 247,
+          "codes": {
+            "0": 25,
+            "731": 2,
+            "737": 1,
+            "SDJWT_USER_DENIED_CONSENT": 247,
+            "SDJWT_SIGN_VALIDATION_FAILED": 116,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 45,
+            "SDJWT_FACEAUTH_FAILED_731": 18,
+            "SDJWT_FACEAUTH_FAILED": 8,
+            "INVALID_JWT": 12,
+            "SDJWT_FACEAUTH_FAILED_304": 2
+          }
+        },
+        {
+          "ovseId": "entityiq",
+          "totalErrors": 398,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 79,
+          "codes": {
+            "0": 63,
+            "731": 1,
+            "SDJWT_FACEAUTH_FAILED": 60,
+            "SDJWT_USER_DENIED_CONSENT": 56,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 79,
+            "SDJWT_SIGN_VALIDATION_FAILED": 73,
+            "INVALID_JWT": 15,
+            "SDJWT_FACEAUTH_FAILED_731": 18,
+            "SDJWT_FACEAUTH_FAILED_737": 21,
+            "SDJWT_FACEAUTH_FAILED_304": 11,
+            "Request failed: The resource could not be loaded because the App Transport Security policy requires the use of a secure connection.": 1
           }
         },
         {
@@ -10752,60 +10797,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "entityiq",
-          "totalErrors": 389,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 76,
-          "codes": {
-            "0": 63,
-            "731": 1,
-            "SDJWT_FACEAUTH_FAILED": 60,
-            "SDJWT_USER_DENIED_CONSENT": 54,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 76,
-            "SDJWT_SIGN_VALIDATION_FAILED": 71,
-            "INVALID_JWT": 15,
-            "SDJWT_FACEAUTH_FAILED_731": 16,
-            "SDJWT_FACEAUTH_FAILED_737": 21,
-            "SDJWT_FACEAUTH_FAILED_304": 11,
-            "Request failed: The resource could not be loaded because the App Transport Security policy requires the use of a secure connection.": 1
-          }
-        },
-        {
-          "ovseId": "dreamcast",
-          "totalErrors": 352,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 150,
-          "codes": {
-            "0": 25,
-            "731": 2,
-            "737": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 101,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 43,
-            "SDJWT_USER_DENIED_CONSENT": 150,
-            "SDJWT_FACEAUTH_FAILED_731": 9,
-            "SDJWT_FACEAUTH_FAILED": 8,
-            "INVALID_JWT": 11,
-            "SDJWT_FACEAUTH_FAILED_304": 2
-          }
-        },
-        {
-          "ovseId": "novelpatterns",
-          "totalErrors": 348,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 117,
-          "codes": {
-            "0": 2,
-            "SDJWT_SIGN_VALIDATION_FAILED": 117,
-            "SDJWT_USER_DENIED_CONSENT": 98,
-            "INVALID_JWT": 60,
-            "SDJWT_FACEAUTH_FAILED_304": 32,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 17,
-            "SDJWT_FACEAUTH_FAILED_737": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 11,
-            "SDJWT_FACEAUTH_FAILED": 2
-          }
-        },
-        {
           "ovseId": "urn:uidai:client:chandigarh-housing-board:202609023966",
           "totalErrors": 309,
           "topErrorCode": "INVALID_JWT",
@@ -10820,30 +10811,16 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-          "totalErrors": 243,
+          "totalErrors": 257,
           "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 113,
+          "topErrorCount": 121,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 24,
-            "SDJWT_FACEAUTH_FAILED_731": 62,
+            "SDJWT_SIGN_VALIDATION_FAILED": 29,
+            "SDJWT_FACEAUTH_FAILED_731": 63,
             "SDJWT_CALLBACK_NETWORK_ERROR": 12,
             "SDJWT_USER_DENIED_CONSENT": 30,
-            "INVALID_JWT": 113,
+            "INVALID_JWT": 121,
             "SDJWT_FACEAUTH_FAILED_304": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-          "totalErrors": 232,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 76,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 76,
-            "INVALID_JWT": 48,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 61,
-            "SDJWT_USER_DENIED_CONSENT": 40,
-            "SDJWT_FACEAUTH_FAILED_731": 6,
-            "SDJWT_FACEAUTH_FAILED_304": 1
           }
         },
         {
@@ -10861,6 +10838,20 @@ const BUNDLED_DATA = {
             "SDJWT_USER_DENIED_CONSENT": 24,
             "SDJWT_FACEAUTH_FAILED_731": 3,
             "INVALID_JWT": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+          "totalErrors": 225,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 91,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 91,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 46,
+            "SDJWT_SIGN_VALIDATION_FAILED": 48,
+            "SDJWT_FACEAUTH_FAILED_731": 12,
+            "INVALID_JWT": 25,
+            "SDJWT_FACEAUTH_FAILED_304": 3
           }
         },
         {
@@ -10895,19 +10886,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-          "totalErrors": 194,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 77,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 77,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 45,
-            "SDJWT_SIGN_VALIDATION_FAILED": 39,
-            "SDJWT_FACEAUTH_FAILED_731": 12,
-            "INVALID_JWT": 21
-          }
-        },
-        {
           "ovseId": "frslabs",
           "totalErrors": 193,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -10938,6 +10916,19 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+          "totalErrors": 186,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 137,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 137,
+            "SDJWT_SIGN_VALIDATION_FAILED": 22,
+            "SDJWT_USER_DENIED_CONSENT": 17,
+            "INVALID_JWT": 5,
+            "SDJWT_FACEAUTH_FAILED_731": 5
+          }
+        },
+        {
           "ovseId": "sber",
           "totalErrors": 186,
           "topErrorCode": "INVALID_JWT",
@@ -10953,16 +10944,17 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-          "totalErrors": 176,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 133,
+          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+          "totalErrors": 179,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCount": 50,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 133,
-            "SDJWT_SIGN_VALIDATION_FAILED": 20,
-            "SDJWT_USER_DENIED_CONSENT": 15,
-            "INVALID_JWT": 4,
-            "SDJWT_FACEAUTH_FAILED_731": 4
+            "SDJWT_FACEAUTH_FAILED_737": 50,
+            "SDJWT_SIGN_VALIDATION_FAILED": 28,
+            "INVALID_JWT": 34,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 46,
+            "SDJWT_FACEAUTH_FAILED_304": 16,
+            "SDJWT_FACEAUTH_FAILED_731": 5
           }
         },
         {
@@ -11029,6 +11021,21 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "transaction_analysts",
+          "totalErrors": 166,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 56,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 56,
+            "SDJWT_FACEAUTH_FAILED_737": 19,
+            "SDJWT_SIGN_VALIDATION_FAILED": 43,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 9,
+            "SDJWT_FACEAUTH_FAILED_731": 33,
+            "INVALID_JWT": 4,
+            "SDJWT_FACEAUTH_FAILED_304": 2
+          }
+        },
+        {
           "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
           "totalErrors": 164,
           "topErrorCode": "INVALID_JWT",
@@ -11044,32 +11051,18 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "transaction_analysts",
-          "totalErrors": 161,
+          "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
+          "totalErrors": 162,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 54,
+          "topErrorCount": 49,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 54,
-            "SDJWT_FACEAUTH_FAILED_737": 19,
-            "SDJWT_SIGN_VALIDATION_FAILED": 42,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 31,
+            "SDJWT_USER_DENIED_CONSENT": 49,
+            "SDJWT_FACEAUTH_FAILED_731": 27,
+            "SDJWT_SIGN_VALIDATION_FAILED": 39,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 32,
+            "SDJWT_FACEAUTH_FAILED_737": 9,
             "INVALID_JWT": 4,
             "SDJWT_FACEAUTH_FAILED_304": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-          "totalErrors": 160,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 42,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_737": 36,
-            "SDJWT_SIGN_VALIDATION_FAILED": 28,
-            "INVALID_JWT": 34,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 42,
-            "SDJWT_FACEAUTH_FAILED_304": 16,
-            "SDJWT_FACEAUTH_FAILED_731": 4
           }
         },
         {
@@ -11087,23 +11080,8 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
-          "totalErrors": 159,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 49,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 49,
-            "SDJWT_FACEAUTH_FAILED_731": 26,
-            "SDJWT_SIGN_VALIDATION_FAILED": 37,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 32,
-            "SDJWT_FACEAUTH_FAILED_737": 9,
-            "INVALID_JWT": 4,
-            "SDJWT_FACEAUTH_FAILED_304": 2
-          }
-        },
-        {
           "ovseId": "rjil",
-          "totalErrors": 140,
+          "totalErrors": 143,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
           "topErrorCount": 44,
           "codes": {
@@ -11111,11 +11089,11 @@ const BUNDLED_DATA = {
             "SDJWT_CALLBACK_NETWORK_ERROR": 44,
             "SDJWT_FACEAUTH_FAILED": 10,
             "INVALID_JWT": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 16,
+            "SDJWT_FACEAUTH_FAILED_731": 17,
             "SDJWT_SIGN_VALIDATION_FAILED": 11,
             "SDJWT_FACEAUTH_FAILED_737": 10,
             "SDJWT_FACEAUTH_FAILED_304": 4,
-            "SDJWT_USER_DENIED_CONSENT": 22
+            "SDJWT_USER_DENIED_CONSENT": 24
           }
         },
         {
@@ -11169,6 +11147,19 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "digio",
+          "totalErrors": 129,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 45,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 32,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 45,
+            "SDJWT_USER_DENIED_CONSENT": 27,
+            "INVALID_JWT": 23,
+            "SDJWT_FACEAUTH_FAILED_731": 2
+          }
+        },
+        {
           "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
           "totalErrors": 129,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -11181,19 +11172,6 @@ const BUNDLED_DATA = {
             "SDJWT_FACEAUTH_FAILED_737": 7,
             "SDJWT_FACEAUTH_FAILED_731": 10,
             "SDJWT_FACEAUTH_FAILED_304": 5
-          }
-        },
-        {
-          "ovseId": "digio",
-          "totalErrors": 127,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 45,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 32,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 45,
-            "SDJWT_USER_DENIED_CONSENT": 27,
-            "INVALID_JWT": 21,
-            "SDJWT_FACEAUTH_FAILED_731": 2
           }
         },
         {
@@ -11210,6 +11188,21 @@ const BUNDLED_DATA = {
             "SDJWT_FACEAUTH_FAILED": 3,
             "SDJWT_FACEAUTH_FAILED_731": 1,
             "SDJWT_FACEAUTH_FAILED_304": 2
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
+          "totalErrors": 126,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 49,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 49,
+            "SDJWT_SIGN_VALIDATION_FAILED": 22,
+            "SDJWT_FACEAUTH_FAILED_731": 10,
+            "INVALID_JWT": 31,
+            "SDJWT_USER_DENIED_CONSENT": 9,
+            "SDJWT_FACEAUTH_FAILED_304": 3,
+            "SDJWT_FACEAUTH_FAILED_737": 2
           }
         },
         {
@@ -11256,30 +11249,42 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-          "totalErrors": 115,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 49,
+          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+          "totalErrors": 118,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 34,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 49,
-            "SDJWT_SIGN_VALIDATION_FAILED": 22,
-            "SDJWT_FACEAUTH_FAILED_731": 10,
-            "INVALID_JWT": 20,
-            "SDJWT_USER_DENIED_CONSENT": 9,
-            "SDJWT_FACEAUTH_FAILED_304": 3,
-            "SDJWT_FACEAUTH_FAILED_737": 2
+            "SDJWT_CALLBACK_NETWORK_ERROR": 33,
+            "SDJWT_USER_DENIED_CONSENT": 34,
+            "SDJWT_SIGN_VALIDATION_FAILED": 17,
+            "INVALID_JWT": 18,
+            "SDJWT_FACEAUTH_FAILED_731": 16
           }
         },
         {
           "ovseId": "urn:uidai:client:paynearby:08092026",
-          "totalErrors": 114,
+          "totalErrors": 116,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 58,
+          "topErrorCount": 60,
           "codes": {
             "SDJWT_SIGN_VALIDATION_FAILED": 23,
-            "SDJWT_USER_DENIED_CONSENT": 58,
+            "SDJWT_USER_DENIED_CONSENT": 60,
             "INVALID_JWT": 18,
             "SDJWT_FACEAUTH_FAILED_731": 15
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+          "totalErrors": 116,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 50,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 50,
+            "SDJWT_USER_DENIED_CONSENT": 33,
+            "SDJWT_FACEAUTH_FAILED_731": 14,
+            "INVALID_JWT": 10,
+            "SDJWT_SIGN_VALIDATION_FAILED": 8,
+            "SDJWT_FACEAUTH_FAILED_737": 1
           }
         },
         {
@@ -11298,30 +11303,18 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-          "totalErrors": 112,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 32,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 29,
-            "SDJWT_USER_DENIED_CONSENT": 32,
-            "SDJWT_SIGN_VALIDATION_FAILED": 17,
-            "INVALID_JWT": 18,
-            "SDJWT_FACEAUTH_FAILED_731": 16
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
           "totalErrors": 111,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 50,
+          "topErrorCount": 39,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 50,
-            "SDJWT_USER_DENIED_CONSENT": 30,
-            "SDJWT_FACEAUTH_FAILED_731": 12,
-            "INVALID_JWT": 10,
-            "SDJWT_SIGN_VALIDATION_FAILED": 8,
-            "SDJWT_FACEAUTH_FAILED_737": 1
+            "SDJWT_USER_DENIED_CONSENT": 14,
+            "SDJWT_SIGN_VALIDATION_FAILED": 31,
+            "INVALID_JWT": 13,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 39,
+            "SDJWT_FACEAUTH_FAILED_737": 7,
+            "SDJWT_FACEAUTH_FAILED_731": 5,
+            "SDJWT_FACEAUTH_FAILED_304": 2
           }
         },
         {
@@ -11371,6 +11364,20 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "totalErrors": 102,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 42,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 36,
+            "SDJWT_USER_DENIED_CONSENT": 42,
+            "SDJWT_FACEAUTH_FAILED_731": 19,
+            "INVALID_JWT": 3,
+            "SDJWT_FACEAUTH_FAILED_304": 1,
+            "SDJWT_FACEAUTH_FAILED_737": 1
+          }
+        },
+        {
           "ovseId": "pinelabs",
           "totalErrors": 100,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -11385,18 +11392,20 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-          "totalErrors": 97,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 39,
+          "ovseId": "pathikgp",
+          "totalErrors": 99,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 31,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 30,
-            "INVALID_JWT": 13,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 39,
-            "SDJWT_FACEAUTH_FAILED_737": 7,
-            "SDJWT_FACEAUTH_FAILED_731": 4,
-            "SDJWT_USER_DENIED_CONSENT": 2,
-            "SDJWT_FACEAUTH_FAILED_304": 2
+            "0": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 31,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 23,
+            "SDJWT_USER_DENIED_CONSENT": 17,
+            "INVALID_JWT": 5,
+            "SDJWT_FACEAUTH_FAILED_731": 13,
+            "SDJWT_FACEAUTH_FAILED_737": 5,
+            "SDJWT_FACEAUTH_FAILED_304": 2,
+            "SDJWT_FACEAUTH_FAILED": 1
           }
         },
         {
@@ -11411,6 +11420,20 @@ const BUNDLED_DATA = {
             "SDJWT_SIGN_VALIDATION_FAILED": 12,
             "SDJWT_FACEAUTH_FAILED_737": 6,
             "INVALID_JWT": 5
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
+          "totalErrors": 93,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 55,
+          "codes": {
+            "INVALID_JWT": 55,
+            "SDJWT_SIGN_VALIDATION_FAILED": 20,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
+            "SDJWT_FACEAUTH_FAILED_304": 8,
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 1
           }
         },
         {
@@ -11429,34 +11452,31 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
-          "totalErrors": 92,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 55,
+          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "totalErrors": 91,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 23,
           "codes": {
-            "INVALID_JWT": 55,
-            "SDJWT_SIGN_VALIDATION_FAILED": 19,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
-            "SDJWT_FACEAUTH_FAILED_304": 8,
-            "SDJWT_USER_DENIED_CONSENT": 2,
-            "SDJWT_FACEAUTH_FAILED_731": 1
+            "INVALID_JWT": 10,
+            "SDJWT_SIGN_VALIDATION_FAILED": 23,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 23,
+            "SDJWT_FACEAUTH_FAILED_304": 16,
+            "SDJWT_FACEAUTH_FAILED_731": 6,
+            "SDJWT_USER_DENIED_CONSENT": 8,
+            "SDJWT_FACEAUTH_FAILED_737": 5
           }
         },
         {
-          "ovseId": "pathikgp",
-          "totalErrors": 90,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 31,
+          "ovseId": "navadhan",
+          "totalErrors": 85,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 43,
           "codes": {
-            "0": 2,
-            "SDJWT_SIGN_VALIDATION_FAILED": 31,
-            "SDJWT_USER_DENIED_CONSENT": 17,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 16,
-            "INVALID_JWT": 5,
-            "SDJWT_FACEAUTH_FAILED_731": 11,
-            "SDJWT_FACEAUTH_FAILED_737": 5,
-            "SDJWT_FACEAUTH_FAILED_304": 2,
-            "SDJWT_FACEAUTH_FAILED": 1
+            "SDJWT_CALLBACK_NETWORK_ERROR": 43,
+            "INVALID_JWT": 16,
+            "SDJWT_USER_DENIED_CONSENT": 23,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 1
           }
         },
         {
@@ -11517,21 +11537,6 @@ const BUNDLED_DATA = {
             "SDJWT_FACEAUTH_FAILED_731": 4,
             "SDJWT_FACEAUTH_FAILED_737": 2,
             "SDJWT_FACEAUTH_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
-          "totalErrors": 79,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 22,
-          "codes": {
-            "INVALID_JWT": 10,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 22,
-            "SDJWT_FACEAUTH_FAILED_304": 15,
-            "SDJWT_SIGN_VALIDATION_FAILED": 13,
-            "SDJWT_FACEAUTH_FAILED_731": 6,
-            "SDJWT_USER_DENIED_CONSENT": 8,
-            "SDJWT_FACEAUTH_FAILED_737": 5
           }
         },
         {
@@ -11672,16 +11677,37 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "navadhan",
-          "totalErrors": 59,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 27,
+          "ovseId": "bioenable",
+          "totalErrors": 57,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 12,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 27,
-            "INVALID_JWT": 16,
-            "SDJWT_USER_DENIED_CONSENT": 13,
-            "SDJWT_SIGN_VALIDATION_FAILED": 2,
-            "SDJWT_FACEAUTH_FAILED_731": 1
+            "0": 4,
+            "731": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 12,
+            "INVALID_JWT": 9,
+            "SDJWT_FACEAUTH_FAILED_731": 9,
+            "SDJWT_USER_DENIED_CONSENT": 9,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 6,
+            "SDJWT_FACEAUTH_FAILED_304": 2,
+            "No data received": 1,
+            "SDJWT_FACEAUTH_FAILED": 2,
+            "SDJWT_FACEAUTH_FAILED_737": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+          "totalErrors": 57,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCount": 21,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_737": 21,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 11,
+            "SDJWT_FACEAUTH_FAILED_731": 8,
+            "SDJWT_USER_DENIED_CONSENT": 5,
+            "SDJWT_SIGN_VALIDATION_FAILED": 3,
+            "SDJWT_FACEAUTH_FAILED_304": 8,
+            "INVALID_JWT": 1
           }
         },
         {
@@ -11692,21 +11718,6 @@ const BUNDLED_DATA = {
           "codes": {
             "INVALID_JWT": 53,
             "SDJWT_SIGN_VALIDATION_FAILED": 3
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-          "totalErrors": 56,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
-          "topErrorCount": 21,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_737": 21,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 11,
-            "SDJWT_FACEAUTH_FAILED_731": 7,
-            "SDJWT_USER_DENIED_CONSENT": 5,
-            "SDJWT_SIGN_VALIDATION_FAILED": 3,
-            "SDJWT_FACEAUTH_FAILED_304": 8,
-            "INVALID_JWT": 1
           }
         },
         {
@@ -11794,23 +11805,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "bioenable",
-          "totalErrors": 52,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 12,
-          "codes": {
-            "0": 4,
-            "731": 2,
-            "SDJWT_SIGN_VALIDATION_FAILED": 12,
-            "INVALID_JWT": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 7,
-            "SDJWT_USER_DENIED_CONSENT": 9,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 6,
-            "No data received": 1,
-            "SDJWT_FACEAUTH_FAILED": 2
-          }
-        },
-        {
           "ovseId": "urn:uidai:client:tadoba-andhari-tiger-reserve-conservation-foundation:202606125139",
           "totalErrors": 52,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -11866,6 +11860,19 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "totalErrors": 50,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 19,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 19,
+            "SDJWT_USER_DENIED_CONSENT": 16,
+            "SDJWT_FACEAUTH_FAILED_731": 11,
+            "INVALID_JWT": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2
+          }
+        },
+        {
           "ovseId": "evolvecortex",
           "totalErrors": 50,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -11877,18 +11884,6 @@ const BUNDLED_DATA = {
             "INVALID_JWT": 9,
             "SDJWT_FACEAUTH_FAILED_304": 2,
             "SDJWT_USER_DENIED_CONSENT": 6
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
-          "totalErrors": 48,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 19,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 19,
-            "SDJWT_USER_DENIED_CONSENT": 16,
-            "SDJWT_FACEAUTH_FAILED_731": 11,
-            "INVALID_JWT": 2
           }
         },
         {
@@ -11916,6 +11911,19 @@ const BUNDLED_DATA = {
             "SDJWT_USER_DENIED_CONSENT": 16,
             "SDJWT_SIGN_VALIDATION_FAILED": 8,
             "SDJWT_FACEAUTH_FAILED_731": 3
+          }
+        },
+        {
+          "ovseId": "isolve",
+          "totalErrors": 47,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 11,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 6,
+            "SDJWT_USER_DENIED_CONSENT": 10,
+            "SDJWT_FACEAUTH_FAILED_731": 10,
+            "SDJWT_SIGN_VALIDATION_FAILED": 10,
+            "INVALID_JWT": 11
           }
         },
         {
@@ -11983,19 +11991,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "isolve",
-          "totalErrors": 42,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 10,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 5,
-            "SDJWT_USER_DENIED_CONSENT": 10,
-            "SDJWT_FACEAUTH_FAILED_731": 10,
-            "SDJWT_SIGN_VALIDATION_FAILED": 9,
-            "INVALID_JWT": 8
-          }
-        },
-        {
           "ovseId": "urn:uidai:client:ican-bpo-private-limited:202608272078",
           "totalErrors": 41,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
@@ -12042,6 +12037,19 @@ const BUNDLED_DATA = {
             "SDJWT_SIGN_VALIDATION_FAILED": 3,
             "SDJWT_USER_DENIED_CONSENT": 3,
             "INVALID_JWT": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+          "totalErrors": 40,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 25,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 25,
+            "SDJWT_USER_DENIED_CONSENT": 11,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 1,
+            "SDJWT_FACEAUTH_FAILED_737": 1
           }
         },
         {
@@ -12104,6 +12112,21 @@ const BUNDLED_DATA = {
             "SDJWT_USER_DENIED_CONSENT": 4,
             "SDJWT_FACEAUTH_FAILED_731": 1,
             "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "totalErrors": 38,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 20,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_737": 10,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 20,
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 2,
+            "INVALID_JWT": 1,
+            "SDJWT_FACEAUTH_FAILED_304": 1
           }
         },
         {
@@ -12299,6 +12322,17 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+          "totalErrors": 23,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 19,
+          "codes": {
+            "INVALID_JWT": 19,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_USER_DENIED_CONSENT": 2
+          }
+        },
+        {
           "ovseId": "urn:uidai:client:mahalaxmi-parivahan-private-limited:202608108563",
           "totalErrors": 23,
           "topErrorCode": "INVALID_JWT",
@@ -12318,6 +12352,16 @@ const BUNDLED_DATA = {
             "SDJWT_SIGN_VALIDATION_FAILED": 8,
             "SDJWT_FACEAUTH_FAILED": 9,
             "SDJWT_CALLBACK_NETWORK_ERROR": 4
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
+          "totalErrors": 22,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 15,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 15,
+            "INVALID_JWT": 7
           }
         },
         {
@@ -12354,6 +12398,16 @@ const BUNDLED_DATA = {
             "SDJWT_USER_DENIED_CONSENT": 5,
             "SDJWT_CALLBACK_NETWORK_ERROR": 2,
             "SDJWT_FACEAUTH_FAILED_731": 1
+          }
+        },
+        {
+          "ovseId": "public",
+          "totalErrors": 20,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 12,
+          "codes": {
+            "INVALID_JWT": 12,
+            "SDJWT_SIGN_VALIDATION_FAILED": 8
           }
         },
         {
@@ -12434,32 +12488,12 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "public",
-          "totalErrors": 18,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 12,
-          "codes": {
-            "INVALID_JWT": 12,
-            "SDJWT_SIGN_VALIDATION_FAILED": 6
-          }
-        },
-        {
           "ovseId": "urn:uidai:client:zongovita-tech-private-limited:202605220440",
           "totalErrors": 17,
           "topErrorCode": "INVALID_JWT",
           "topErrorCount": 17,
           "codes": {
             "INVALID_JWT": 17
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-          "totalErrors": 17,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 10,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 10,
-            "INVALID_JWT": 7
           }
         },
         {
@@ -12780,17 +12814,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-          "totalErrors": 11,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 9,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 9,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
-            "SDJWT_FACEAUTH_FAILED_731": 1
-          }
-        },
-        {
           "ovseId": "avigma",
           "totalErrors": 11,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
@@ -12872,6 +12895,16 @@ const BUNDLED_DATA = {
           }
         },
         {
+          "ovseId": "urn:uidai:client:verismart:202612218516",
+          "totalErrors": 9,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 8,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 8,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
           "ovseId": "urn:uidai:client:lilac-professional-services-(opc)-private-limited:202609172802",
           "totalErrors": 9,
           "topErrorCode": "INVALID_JWT",
@@ -12888,16 +12921,6 @@ const BUNDLED_DATA = {
           "codes": {
             "INVALID_JWT": 6,
             "SDJWT_SIGN_VALIDATION_FAILED": 3
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-          "totalErrors": 9,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 8,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 8,
-            "INVALID_JWT": 1
           }
         },
         {
@@ -12991,6 +13014,18 @@ const BUNDLED_DATA = {
             "SDJWT_FACEAUTH_FAILED_731": 4,
             "INVALID_JWT": 3,
             "SDJWT_CALLBACK_NETWORK_ERROR": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+          "totalErrors": 8,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 4,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 4,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 2,
+            "INVALID_JWT": 1,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
           }
         },
         {
@@ -13409,15 +13444,6 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-          "totalErrors": 3,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 3,
-          "codes": {
-            "INVALID_JWT": 3
-          }
-        },
-        {
           "ovseId": "demo-client-id",
           "totalErrors": 3,
           "topErrorCode": "INVALID_JWT",
@@ -13471,6 +13497,15 @@ const BUNDLED_DATA = {
           "topErrorCount": 3,
           "codes": {
             "SDJWT_SIGN_VALIDATION_FAILED": 3
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+          "totalErrors": 3,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 3,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 3
           }
         },
         {
@@ -13651,15 +13686,6 @@ const BUNDLED_DATA = {
           "topErrorCount": 2,
           "codes": {
             "SDJWT_SIGN_VALIDATION_FAILED": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 2
           }
         },
         {
@@ -14077,626 +14103,656 @@ const BUNDLED_DATA = {
           "codes": {
             "SDJWT_SIGN_VALIDATION_FAILED": 1
           }
+        },
+        {
+          "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+          "totalErrors": 1,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 1,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1
+          }
+        },
+        {
+          "ovseId": "OR44850980",
+          "totalErrors": 1,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 1,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
         }
       ]
     },
     "weekly": {
-      "totalErrors": 19003,
-      "totalSuccesses": 475441,
+      "totalErrors": 20886,
+      "totalSuccesses": 568975,
       "codeList": [
         {
           "code": "SDJWT_USER_DENIED_CONSENT",
           "description": "Citizen actively declined or cancelled the consent prompt on mAadhaar app.",
           "category": "User Consent Denial",
-          "count": 7065,
-          "pctOfErrors": 37.178340262063884
+          "count": 8904,
+          "pctOfErrors": 42.63142775064637
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_731",
           "description": "Face authentication match failed (Threshold score not met, code 731).",
           "category": "Biometric Face Auth Failure",
-          "count": 4749,
-          "pctOfErrors": 24.99079092774825
+          "count": 5160,
+          "pctOfErrors": 24.705544383797758
         },
         {
           "code": "SDJWT_SIGN_VALIDATION_FAILED",
           "description": "Cryptographic signature validation failure between OVSE and UIDAI.",
           "category": "Cryptographic / Security Error",
-          "count": 3621,
-          "pctOfErrors": 19.054886070620427
+          "count": 3116,
+          "pctOfErrors": 14.919084554246865
         },
         {
           "code": "SDJWT_CALLBACK_NETWORK_ERROR",
           "description": "Network timeout or connection drop during callback reporting to OVSE backend.",
           "category": "Network / Connectivity Timeout",
-          "count": 1469,
-          "pctOfErrors": 7.730358364468769
+          "count": 1494,
+          "pctOfErrors": 7.153116920425165
         },
         {
           "code": "INVALID_JWT",
           "description": "Malformed, invalid token payload, or expired token during handshake.",
           "category": "Cryptographic / Security Error",
-          "count": 1013,
-          "pctOfErrors": 5.33073725201284
+          "count": 1132,
+          "pctOfErrors": 5.419898496600593
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_304",
           "description": "Face capture / lighting / sensor error during camera acquisition.",
           "category": "Biometric Face Auth Failure",
-          "count": 624,
-          "pctOfErrors": 3.283692048623901
+          "count": 533,
+          "pctOfErrors": 2.551948673752753
         },
         {
           "code": "SDJWT_FACEAUTH_FAILED_737",
           "description": "Low biometric confidence / quality score during facial matching.",
           "category": "Biometric Face Auth Failure",
-          "count": 453,
-          "pctOfErrors": 2.3838341314529283
-        },
-        {
-          "code": "0",
-          "description": "Generic connection reset, client drop, or unspecified timeout error.",
-          "category": "Generic Timeout / Client Drop",
-          "count": 8,
-          "pctOfErrors": 0.04209861600799874
+          "count": 525,
+          "pctOfErrors": 2.5136455041654697
         },
         {
           "code": "SDJWT_ZIP_CREATION_FAILED",
           "description": "Failure during local credential zip extraction or compression.",
           "category": "System / Payload Processing",
-          "count": 1,
-          "pctOfErrors": 0.005262327000999842
+          "count": 18,
+          "pctOfErrors": 0.08618213157138753
+        },
+        {
+          "code": "0",
+          "description": "Generic connection reset, client drop, or unspecified timeout error.",
+          "category": "Generic Timeout / Client Drop",
+          "count": 4,
+          "pctOfErrors": 0.019151584793641672
         }
       ],
       "categoryList": [
         {
           "category": "User Consent Denial",
-          "count": 7065,
-          "pct": 37.178340262063884
+          "count": 8904,
+          "pct": 42.63142775064637
         },
         {
           "category": "Biometric Face Auth Failure",
-          "count": 5826,
-          "pct": 30.658317107825077
+          "count": 6218,
+          "pct": 29.771138561715983
         },
         {
           "category": "Cryptographic / Security Error",
-          "count": 4634,
-          "pct": 24.38562332263327
+          "count": 4248,
+          "pct": 20.33898305084746
         },
         {
           "category": "Network / Connectivity Timeout",
-          "count": 1469,
-          "pct": 7.730358364468769
-        },
-        {
-          "category": "Generic Timeout / Client Drop",
-          "count": 8,
-          "pct": 0.04209861600799874
+          "count": 1494,
+          "pct": 7.153116920425165
         },
         {
           "category": "System / Payload Processing",
-          "count": 1,
-          "pct": 0.005262327000999842
+          "count": 18,
+          "pct": 0.08618213157138753
+        },
+        {
+          "category": "Generic Timeout / Client Drop",
+          "count": 4,
+          "pct": 0.019151584793641672
         }
       ],
       "ovseErrorList": [
         {
           "ovseId": "urbancompany",
-          "totalErrors": 6026,
+          "totalErrors": 6091,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 3393,
+          "topErrorCount": 3594,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 3393,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1093,
-            "SDJWT_FACEAUTH_FAILED_731": 1302,
-            "INVALID_JWT": 159,
-            "SDJWT_FACEAUTH_FAILED_304": 41,
-            "SDJWT_FACEAUTH_FAILED_737": 38
+            "SDJWT_USER_DENIED_CONSENT": 3594,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1034,
+            "SDJWT_FACEAUTH_FAILED_731": 1118,
+            "INVALID_JWT": 250,
+            "SDJWT_FACEAUTH_FAILED_737": 57,
+            "SDJWT_FACEAUTH_FAILED_304": 38
           }
         },
         {
           "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-          "totalErrors": 2531,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 804,
+          "totalErrors": 2211,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 759,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 804,
-            "SDJWT_FACEAUTH_FAILED_731": 640,
-            "SDJWT_USER_DENIED_CONSENT": 682,
-            "INVALID_JWT": 231,
-            "SDJWT_FACEAUTH_FAILED_737": 113,
-            "SDJWT_FACEAUTH_FAILED_304": 34,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 27
+            "SDJWT_FACEAUTH_FAILED_731": 759,
+            "SDJWT_USER_DENIED_CONSENT": 745,
+            "SDJWT_SIGN_VALIDATION_FAILED": 277,
+            "INVALID_JWT": 219,
+            "SDJWT_FACEAUTH_FAILED_737": 129,
+            "SDJWT_FACEAUTH_FAILED_304": 51,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 31
+          }
+        },
+        {
+          "ovseId": "novelpatterns",
+          "totalErrors": 1524,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 887,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 887,
+            "SDJWT_FACEAUTH_FAILED_731": 435,
+            "SDJWT_SIGN_VALIDATION_FAILED": 110,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 41,
+            "INVALID_JWT": 35,
+            "SDJWT_FACEAUTH_FAILED_737": 12,
+            "SDJWT_FACEAUTH_FAILED_304": 4
           }
         },
         {
           "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-          "totalErrors": 1470,
+          "totalErrors": 1272,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 595,
+          "topErrorCount": 515,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 595,
-            "SDJWT_USER_DENIED_CONSENT": 536,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 194,
-            "SDJWT_SIGN_VALIDATION_FAILED": 49,
-            "SDJWT_FACEAUTH_FAILED_737": 69,
-            "SDJWT_FACEAUTH_FAILED_304": 27
+            "SDJWT_FACEAUTH_FAILED_731": 515,
+            "SDJWT_USER_DENIED_CONSENT": 452,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 168,
+            "SDJWT_SIGN_VALIDATION_FAILED": 77,
+            "SDJWT_FACEAUTH_FAILED_737": 42,
+            "SDJWT_FACEAUTH_FAILED_304": 18
           }
         },
         {
           "ovseId": "gridlines",
-          "totalErrors": 1410,
+          "totalErrors": 1238,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 363,
+          "topErrorCount": 311,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 363,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 358,
-            "SDJWT_USER_DENIED_CONSENT": 257,
-            "SDJWT_FACEAUTH_FAILED_731": 322,
-            "INVALID_JWT": 49,
-            "SDJWT_FACEAUTH_FAILED_304": 32,
-            "SDJWT_FACEAUTH_FAILED_737": 29
+            "SDJWT_SIGN_VALIDATION_FAILED": 311,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 306,
+            "SDJWT_FACEAUTH_FAILED_731": 285,
+            "SDJWT_USER_DENIED_CONSENT": 229,
+            "INVALID_JWT": 43,
+            "SDJWT_FACEAUTH_FAILED_737": 38,
+            "SDJWT_FACEAUTH_FAILED_304": 26
           }
         },
         {
           "ovseId": "surepass",
-          "totalErrors": 1293,
+          "totalErrors": 989,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 472,
+          "topErrorCount": 433,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 282,
-            "SDJWT_FACEAUTH_FAILED_731": 472,
-            "SDJWT_USER_DENIED_CONSENT": 265,
-            "SDJWT_FACEAUTH_FAILED_304": 122,
-            "INVALID_JWT": 78,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 48,
-            "SDJWT_FACEAUTH_FAILED_737": 26
-          }
-        },
-        {
-          "ovseId": "tnmc",
-          "totalErrors": 918,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 228,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 196,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 228,
-            "SDJWT_SIGN_VALIDATION_FAILED": 160,
-            "SDJWT_FACEAUTH_FAILED_304": 176,
-            "SDJWT_USER_DENIED_CONSENT": 93,
-            "SDJWT_FACEAUTH_FAILED_737": 60,
-            "INVALID_JWT": 5
-          }
-        },
-        {
-          "ovseId": "arattai",
-          "totalErrors": 765,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 381,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 381,
-            "SDJWT_FACEAUTH_FAILED_731": 303,
-            "SDJWT_SIGN_VALIDATION_FAILED": 47,
-            "INVALID_JWT": 25,
-            "SDJWT_FACEAUTH_FAILED_737": 8,
-            "SDJWT_FACEAUTH_FAILED_304": 1
-          }
-        },
-        {
-          "ovseId": "dexit",
-          "totalErrors": 757,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 215,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 215,
-            "SDJWT_FACEAUTH_FAILED_731": 150,
-            "INVALID_JWT": 173,
-            "SDJWT_SIGN_VALIDATION_FAILED": 131,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 62,
-            "SDJWT_FACEAUTH_FAILED_304": 22,
-            "SDJWT_FACEAUTH_FAILED_737": 4
+            "SDJWT_FACEAUTH_FAILED_731": 433,
+            "SDJWT_USER_DENIED_CONSENT": 209,
+            "SDJWT_SIGN_VALIDATION_FAILED": 151,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 43,
+            "SDJWT_FACEAUTH_FAILED_304": 48,
+            "INVALID_JWT": 63,
+            "SDJWT_FACEAUTH_FAILED_737": 42
           }
         },
         {
           "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-          "totalErrors": 708,
+          "totalErrors": 976,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 342,
+          "topErrorCount": 393,
           "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 342,
-            "SDJWT_USER_DENIED_CONSENT": 152,
-            "SDJWT_SIGN_VALIDATION_FAILED": 138,
-            "SDJWT_FACEAUTH_FAILED_731": 59,
-            "SDJWT_FACEAUTH_FAILED_304": 11,
-            "SDJWT_FACEAUTH_FAILED_737": 6
+            "SDJWT_SIGN_VALIDATION_FAILED": 260,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 393,
+            "SDJWT_USER_DENIED_CONSENT": 215,
+            "SDJWT_FACEAUTH_FAILED_731": 86,
+            "SDJWT_FACEAUTH_FAILED_304": 17,
+            "SDJWT_FACEAUTH_FAILED_737": 5
+          }
+        },
+        {
+          "ovseId": "dexit",
+          "totalErrors": 810,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 243,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 243,
+            "SDJWT_SIGN_VALIDATION_FAILED": 132,
+            "SDJWT_FACEAUTH_FAILED_731": 164,
+            "INVALID_JWT": 188,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 75,
+            "SDJWT_FACEAUTH_FAILED_304": 4,
+            "SDJWT_FACEAUTH_FAILED_737": 4
+          }
+        },
+        {
+          "ovseId": "tnmc",
+          "totalErrors": 749,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 209,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 112,
+            "SDJWT_FACEAUTH_FAILED_731": 181,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 209,
+            "SDJWT_SIGN_VALIDATION_FAILED": 90,
+            "SDJWT_FACEAUTH_FAILED_304": 119,
+            "SDJWT_FACEAUTH_FAILED_737": 34,
+            "INVALID_JWT": 4
           }
         },
         {
           "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-          "totalErrors": 652,
+          "totalErrors": 736,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 291,
+          "topErrorCount": 315,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 291,
-            "SDJWT_FACEAUTH_FAILED_731": 213,
-            "SDJWT_SIGN_VALIDATION_FAILED": 88,
-            "INVALID_JWT": 22,
-            "SDJWT_FACEAUTH_FAILED_304": 16,
-            "SDJWT_FACEAUTH_FAILED_737": 12,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 10
+            "SDJWT_USER_DENIED_CONSENT": 315,
+            "SDJWT_FACEAUTH_FAILED_731": 246,
+            "SDJWT_SIGN_VALIDATION_FAILED": 121,
+            "SDJWT_FACEAUTH_FAILED_304": 15,
+            "INVALID_JWT": 20,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 13,
+            "SDJWT_FACEAUTH_FAILED_737": 6
           }
         },
         {
           "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-          "totalErrors": 357,
+          "totalErrors": 726,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 161,
+          "topErrorCount": 277,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 161,
-            "SDJWT_FACEAUTH_FAILED_731": 115,
-            "INVALID_JWT": 40,
-            "SDJWT_SIGN_VALIDATION_FAILED": 11,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 21,
-            "SDJWT_FACEAUTH_FAILED_304": 8,
-            "SDJWT_FACEAUTH_FAILED_737": 1
+            "SDJWT_FACEAUTH_FAILED_731": 263,
+            "SDJWT_USER_DENIED_CONSENT": 277,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 74,
+            "SDJWT_SIGN_VALIDATION_FAILED": 38,
+            "INVALID_JWT": 55,
+            "SDJWT_FACEAUTH_FAILED_737": 13,
+            "SDJWT_FACEAUTH_FAILED_304": 6
           }
         },
         {
-          "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-          "totalErrors": 257,
+          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+          "totalErrors": 724,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 138,
+          "topErrorCount": 546,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 138,
-            "SDJWT_FACEAUTH_FAILED_731": 88,
-            "SDJWT_SIGN_VALIDATION_FAILED": 18,
-            "INVALID_JWT": 10,
-            "SDJWT_FACEAUTH_FAILED_737": 3
+            "SDJWT_USER_DENIED_CONSENT": 546,
+            "SDJWT_SIGN_VALIDATION_FAILED": 66,
+            "INVALID_JWT": 44,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 43,
+            "SDJWT_FACEAUTH_FAILED_731": 24,
+            "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "arattai",
+          "totalErrors": 676,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 355,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 355,
+            "SDJWT_FACEAUTH_FAILED_731": 247,
+            "SDJWT_SIGN_VALIDATION_FAILED": 33,
+            "INVALID_JWT": 31,
+            "SDJWT_FACEAUTH_FAILED_737": 10
           }
         },
         {
           "ovseId": "(Blank / Unknown)",
-          "totalErrors": 226,
+          "totalErrors": 312,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_304",
-          "topErrorCount": 94,
+          "topErrorCount": 150,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_304": 94,
-            "SDJWT_USER_DENIED_CONSENT": 81,
-            "SDJWT_FACEAUTH_FAILED_737": 44,
-            "SDJWT_FACEAUTH_FAILED_731": 7
+            "SDJWT_FACEAUTH_FAILED_304": 150,
+            "SDJWT_USER_DENIED_CONSENT": 89,
+            "SDJWT_FACEAUTH_FAILED_737": 61,
+            "SDJWT_FACEAUTH_FAILED_731": 11,
+            "INVALID_JWT": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-          "totalErrors": 184,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 77,
+          "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
+          "totalErrors": 291,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 126,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 77,
-            "SDJWT_SIGN_VALIDATION_FAILED": 19,
-            "INVALID_JWT": 28,
-            "SDJWT_USER_DENIED_CONSENT": 52,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 8
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-          "totalErrors": 171,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 59,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 59,
-            "SDJWT_USER_DENIED_CONSENT": 55,
-            "SDJWT_SIGN_VALIDATION_FAILED": 29,
-            "INVALID_JWT": 19,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_SIGN_VALIDATION_FAILED": 61,
+            "SDJWT_USER_DENIED_CONSENT": 126,
+            "SDJWT_FACEAUTH_FAILED_731": 93,
+            "INVALID_JWT": 6,
             "SDJWT_FACEAUTH_FAILED_737": 4,
             "SDJWT_FACEAUTH_FAILED_304": 1
           }
         },
         {
-          "ovseId": "protean",
-          "totalErrors": 111,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 50,
+          "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+          "totalErrors": 219,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 80,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 50,
-            "SDJWT_SIGN_VALIDATION_FAILED": 32,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 10,
-            "INVALID_JWT": 14,
-            "SDJWT_FACEAUTH_FAILED_731": 5
+            "SDJWT_SIGN_VALIDATION_FAILED": 56,
+            "SDJWT_FACEAUTH_FAILED_731": 80,
+            "SDJWT_USER_DENIED_CONSENT": 55,
+            "INVALID_JWT": 26,
+            "SDJWT_FACEAUTH_FAILED_304": 1,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-          "totalErrors": 95,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 40,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 27,
-            "SDJWT_SIGN_VALIDATION_FAILED": 40,
-            "SDJWT_USER_DENIED_CONSENT": 8,
-            "SDJWT_FACEAUTH_FAILED_304": 9,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
-            "SDJWT_FACEAUTH_FAILED_737": 2,
-            "INVALID_JWT": 2
-          }
-        },
-        {
-          "ovseId": "vsign",
-          "totalErrors": 88,
+          "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
+          "totalErrors": 189,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 30,
+          "topErrorCount": 74,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 30,
-            "SDJWT_SIGN_VALIDATION_FAILED": 30,
-            "INVALID_JWT": 20,
-            "SDJWT_FACEAUTH_FAILED_731": 6,
-            "SDJWT_FACEAUTH_FAILED_737": 2
+            "SDJWT_USER_DENIED_CONSENT": 74,
+            "SDJWT_FACEAUTH_FAILED_731": 72,
+            "SDJWT_SIGN_VALIDATION_FAILED": 15,
+            "INVALID_JWT": 15,
+            "SDJWT_FACEAUTH_FAILED_737": 6,
+            "SDJWT_FACEAUTH_FAILED_304": 7
           }
         },
         {
           "ovseId": "dreamcast",
-          "totalErrors": 86,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 73,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 73,
-            "SDJWT_USER_DENIED_CONSENT": 10,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
-            "INVALID_JWT": 1,
-            "SDJWT_FACEAUTH_FAILED_731": 1
-          }
-        },
-        {
-          "ovseId": "trustt",
-          "totalErrors": 81,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 41,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 41,
-            "SDJWT_FACEAUTH_FAILED_731": 20,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
-            "INVALID_JWT": 5,
-            "SDJWT_USER_DENIED_CONSENT": 8
-          }
-        },
-        {
-          "ovseId": "novelpatterns",
-          "totalErrors": 77,
+          "totalErrors": 128,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 46,
+          "topErrorCount": 101,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 46,
-            "INVALID_JWT": 21,
-            "SDJWT_FACEAUTH_FAILED_731": 3,
-            "SDJWT_SIGN_VALIDATION_FAILED": 3,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 3,
-            "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "procam",
-          "totalErrors": 73,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 29,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 29,
-            "SDJWT_FACEAUTH_FAILED_304": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 14,
-            "SDJWT_USER_DENIED_CONSENT": 11,
-            "SDJWT_FACEAUTH_FAILED_737": 6,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 4
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
-          "totalErrors": 50,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 24,
-          "codes": {
-            "INVALID_JWT": 24,
-            "SDJWT_SIGN_VALIDATION_FAILED": 12,
-            "SDJWT_FACEAUTH_FAILED_731": 7,
-            "SDJWT_USER_DENIED_CONSENT": 6,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-          "totalErrors": 46,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 19,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 19,
-            "SDJWT_SIGN_VALIDATION_FAILED": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 8,
-            "SDJWT_USER_DENIED_CONSENT": 10
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-          "totalErrors": 43,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 38,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 38,
-            "SDJWT_USER_DENIED_CONSENT": 2,
-            "SDJWT_FACEAUTH_FAILED_731": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1,
+            "SDJWT_USER_DENIED_CONSENT": 101,
+            "SDJWT_SIGN_VALIDATION_FAILED": 15,
+            "SDJWT_FACEAUTH_FAILED_731": 9,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 2,
             "INVALID_JWT": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-          "totalErrors": 34,
+          "ovseId": "protean",
+          "totalErrors": 116,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 12,
+          "topErrorCount": 68,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 12,
-            "SDJWT_FACEAUTH_FAILED_731": 6,
-            "INVALID_JWT": 6,
-            "SDJWT_SIGN_VALIDATION_FAILED": 9,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-          "totalErrors": 32,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 17,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 17,
-            "SDJWT_FACEAUTH_FAILED_737": 7,
-            "SDJWT_FACEAUTH_FAILED_731": 4,
-            "SDJWT_USER_DENIED_CONSENT": 2,
-            "SDJWT_FACEAUTH_FAILED_304": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "cisf",
-          "totalErrors": 31,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 12,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 12,
-            "SDJWT_FACEAUTH_FAILED_731": 9,
-            "SDJWT_USER_DENIED_CONSENT": 6,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 3,
-            "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "navadhan",
-          "totalErrors": 31,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 15,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 15,
-            "SDJWT_USER_DENIED_CONSENT": 13,
-            "INVALID_JWT": 2,
-            "SDJWT_FACEAUTH_FAILED_731": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-          "totalErrors": 30,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 17,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 17,
-            "SDJWT_FACEAUTH_FAILED_304": 7,
-            "INVALID_JWT": 2,
+            "SDJWT_USER_DENIED_CONSENT": 68,
+            "SDJWT_SIGN_VALIDATION_FAILED": 25,
+            "INVALID_JWT": 13,
             "SDJWT_FACEAUTH_FAILED_731": 3,
-            "SDJWT_FACEAUTH_FAILED_737": 1
+            "SDJWT_CALLBACK_NETWORK_ERROR": 7
           }
         },
         {
-          "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-          "totalErrors": 29,
+          "ovseId": "vsign",
+          "totalErrors": 116,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 48,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 28,
+            "SDJWT_SIGN_VALIDATION_FAILED": 34,
+            "INVALID_JWT": 48,
+            "SDJWT_FACEAUTH_FAILED_737": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 4
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "totalErrors": 99,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 8,
+          "topErrorCount": 42,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 8,
-            "INVALID_JWT": 8,
-            "SDJWT_FACEAUTH_FAILED_731": 7,
-            "SDJWT_FACEAUTH_FAILED_304": 5,
+            "SDJWT_SIGN_VALIDATION_FAILED": 36,
+            "SDJWT_USER_DENIED_CONSENT": 42,
+            "SDJWT_FACEAUTH_FAILED_731": 19,
+            "SDJWT_FACEAUTH_FAILED_304": 1,
             "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "entityiq",
-          "totalErrors": 29,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 19,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 19,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
-            "SDJWT_FACEAUTH_FAILED_304": 3
           }
         },
         {
           "ovseId": "000",
-          "totalErrors": 27,
-          "topErrorCode": "0",
-          "topErrorCount": 8,
-          "codes": {
-            "0": 8,
-            "SDJWT_FACEAUTH_FAILED_731": 8,
-            "SDJWT_USER_DENIED_CONSENT": 4,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 2,
-            "INVALID_JWT": 2,
-            "SDJWT_SIGN_VALIDATION_FAILED": 2,
-            "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
-          "totalErrors": 26,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 22,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 22,
-            "SDJWT_FACEAUTH_FAILED_731": 3,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:paynearby:08092026",
-          "totalErrors": 22,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 14,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 14,
-            "INVALID_JWT": 4,
-            "SDJWT_FACEAUTH_FAILED_731": 3,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-          "totalErrors": 22,
+          "totalErrors": 91,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 9,
+          "topErrorCount": 25,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 9,
-            "SDJWT_FACEAUTH_FAILED_731": 4,
-            "SDJWT_USER_DENIED_CONSENT": 6,
-            "INVALID_JWT": 2,
-            "SDJWT_FACEAUTH_FAILED_304": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-          "totalErrors": 17,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 10,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 10,
-            "INVALID_JWT": 7
-          }
-        },
-        {
-          "ovseId": "truscholar",
-          "totalErrors": 17,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 9,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 9,
-            "SDJWT_USER_DENIED_CONSENT": 6,
+            "0": 4,
+            "SDJWT_SIGN_VALIDATION_FAILED": 25,
+            "SDJWT_FACEAUTH_FAILED_731": 14,
+            "SDJWT_USER_DENIED_CONSENT": 18,
+            "SDJWT_FACEAUTH_FAILED_737": 16,
+            "SDJWT_FACEAUTH_FAILED_304": 5,
+            "INVALID_JWT": 7,
             "SDJWT_CALLBACK_NETWORK_ERROR": 2
           }
         },
         {
-          "ovseId": "secureedge",
+          "ovseId": "cisf",
+          "totalErrors": 58,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 38,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_731": 38,
+            "SDJWT_SIGN_VALIDATION_FAILED": 6,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 5,
+            "SDJWT_USER_DENIED_CONSENT": 6,
+            "INVALID_JWT": 2,
+            "SDJWT_FACEAUTH_FAILED_737": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+          "totalErrors": 55,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 20,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 20,
+            "SDJWT_FACEAUTH_FAILED_737": 9,
+            "SDJWT_FACEAUTH_FAILED_731": 11,
+            "SDJWT_FACEAUTH_FAILED_304": 9,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_USER_DENIED_CONSENT": 2
+          }
+        },
+        {
+          "ovseId": "trustt",
+          "totalErrors": 50,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 24,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 24,
+            "SDJWT_FACEAUTH_FAILED_737": 3,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_USER_DENIED_CONSENT": 8,
+            "SDJWT_FACEAUTH_FAILED_731": 9,
+            "INVALID_JWT": 1,
+            "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+          "totalErrors": 40,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 18,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 13,
+            "INVALID_JWT": 4,
+            "SDJWT_USER_DENIED_CONSENT": 18,
+            "SDJWT_FACEAUTH_FAILED_304": 3,
+            "SDJWT_FACEAUTH_FAILED_731": 1,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1
+          }
+        },
+        {
+          "ovseId": "procam",
+          "totalErrors": 38,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 14,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_731": 14,
+            "SDJWT_SIGN_VALIDATION_FAILED": 6,
+            "SDJWT_USER_DENIED_CONSENT": 8,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
+            "SDJWT_FACEAUTH_FAILED_737": 3
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+          "totalErrors": 29,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 25,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 25,
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
+            "SDJWT_FACEAUTH_FAILED_737": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "totalErrors": 29,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 12,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_737": 10,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 12,
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 2,
+            "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "navadhan",
+          "totalErrors": 26,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 16,
+          "codes": {
+            "SDJWT_CALLBACK_NETWORK_ERROR": 16,
+            "SDJWT_USER_DENIED_CONSENT": 10
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+          "totalErrors": 23,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 19,
+          "codes": {
+            "INVALID_JWT": 19,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_USER_DENIED_CONSENT": 2
+          }
+        },
+        {
+          "ovseId": "entityiq",
+          "totalErrors": 22,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 12,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 12,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_FACEAUTH_FAILED_304": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 2,
+            "SDJWT_USER_DENIED_CONSENT": 2
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+          "totalErrors": 21,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 9,
+          "codes": {
+            "INVALID_JWT": 9,
+            "SDJWT_SIGN_VALIDATION_FAILED": 5,
+            "SDJWT_USER_DENIED_CONSENT": 4,
+            "SDJWT_FACEAUTH_FAILED_304": 1,
+            "SDJWT_FACEAUTH_FAILED_731": 2
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+          "totalErrors": 19,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCount": 14,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_737": 14,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_FACEAUTH_FAILED_731": 1
+          }
+        },
+        {
+          "ovseId": "SelectiveShare",
+          "totalErrors": 18,
+          "topErrorCode": "SDJWT_ZIP_CREATION_FAILED",
+          "topErrorCount": 18,
+          "codes": {
+            "SDJWT_ZIP_CREATION_FAILED": 18
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+          "totalErrors": 14,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 12,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 12,
+            "SDJWT_FACEAUTH_FAILED_731": 1,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "totalErrors": 13,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 10,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 10,
+            "SDJWT_FACEAUTH_FAILED_731": 1,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
+            "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "tspolice",
           "totalErrors": 11,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
           "topErrorCount": 10,
           "codes": {
             "SDJWT_USER_DENIED_CONSENT": 10,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
+            "SDJWT_FACEAUTH_FAILED_304": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
+          "totalErrors": 11,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 11,
+          "codes": {
+            "INVALID_JWT": 11
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+          "totalErrors": 11,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 4,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "INVALID_JWT": 2,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_SIGN_VALIDATION_FAILED": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 1
           }
         },
         {
@@ -14710,128 +14766,108 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "202611261268",
+          "ovseId": "urn:uidai:client:verismart:202612218516",
           "totalErrors": 9,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 7,
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "topErrorCount": 8,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 7,
-            "INVALID_JWT": 2
+            "SDJWT_CALLBACK_NETWORK_ERROR": 8,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
+          "ovseId": "pathikgp",
           "totalErrors": 9,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 6,
-          "codes": {
-            "INVALID_JWT": 6,
-            "SDJWT_SIGN_VALIDATION_FAILED": 3
-          }
-        },
-        {
-          "ovseId": "bfhl",
-          "totalErrors": 8,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
           "topErrorCount": 7,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 7,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1
+            "SDJWT_CALLBACK_NETWORK_ERROR": 7,
+            "SDJWT_FACEAUTH_FAILED_731": 2
           }
         },
         {
-          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-          "totalErrors": 8,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 4,
-          "codes": {
-            "INVALID_JWT": 4,
-            "SDJWT_FACEAUTH_FAILED_731": 2,
-            "SDJWT_USER_DENIED_CONSENT": 2
-          }
-        },
-        {
-          "ovseId": "1a2f",
-          "totalErrors": 7,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 7,
-          "codes": {
-            "INVALID_JWT": 7
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-          "totalErrors": 7,
+          "ovseId": "truscholar",
+          "totalErrors": 9,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 7,
+          "topErrorCount": 8,
           "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 7
+            "SDJWT_USER_DENIED_CONSENT": 8,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-          "totalErrors": 7,
+          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+          "totalErrors": 9,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
           "topErrorCount": 4,
           "codes": {
             "SDJWT_USER_DENIED_CONSENT": 4,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 3
+            "SDJWT_CALLBACK_NETWORK_ERROR": 4,
+            "SDJWT_FACEAUTH_FAILED_731": 1
           }
         },
         {
-          "ovseId": "frslabs",
-          "totalErrors": 6,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
+          "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+          "totalErrors": 8,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
           "topErrorCount": 4,
           "codes": {
-            "INVALID_JWT": 2,
-            "SDJWT_CALLBACK_NETWORK_ERROR": 4
+            "SDJWT_USER_DENIED_CONSENT": 4,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 2,
+            "INVALID_JWT": 1,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
           }
         },
         {
-          "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
+          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
           "totalErrors": 5,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
           "topErrorCount": 5,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_737": 5
+            "SDJWT_SIGN_VALIDATION_FAILED": 5
           }
         },
         {
-          "ovseId": "202611177252",
+          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
           "totalErrors": 5,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 5,
-          "codes": {
-            "INVALID_JWT": 5
-          }
-        },
-        {
-          "ovseId": "TESTONLY",
-          "totalErrors": 5,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 5,
-          "codes": {
-            "INVALID_JWT": 5
-          }
-        },
-        {
-          "ovseId": "ooru_digital",
-          "totalErrors": 5,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
           "topErrorCount": 3,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_737": 3,
-            "SDJWT_SIGN_VALIDATION_FAILED": 2
+            "SDJWT_USER_DENIED_CONSENT": 3,
+            "SDJWT_FACEAUTH_FAILED_731": 2
           }
         },
         {
-          "ovseId": "evaluit",
-          "totalErrors": 4,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
-          "topErrorCount": 4,
+          "ovseId": "transaction_analysts",
+          "totalErrors": 5,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
+          "topErrorCount": 2,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_737": 4
+            "SDJWT_FACEAUTH_FAILED_731": 2,
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "isolve",
+          "totalErrors": 5,
+          "topErrorCode": "INVALID_JWT",
+          "topErrorCount": 3,
+          "codes": {
+            "INVALID_JWT": 3,
+            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "bioenable",
+          "totalErrors": 5,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_304",
+          "topErrorCount": 2,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_304": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 2,
+            "SDJWT_FACEAUTH_FAILED_737": 1
           }
         },
         {
@@ -14853,43 +14889,26 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "tspolice",
-          "totalErrors": 4,
+          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+          "totalErrors": 3,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 4,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 4
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
-          "totalErrors": 4,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 4,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 4
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
-          "totalErrors": 3,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_304",
           "topErrorCount": 3,
           "codes": {
-            "SDJWT_FACEAUTH_FAILED_304": 3
+            "SDJWT_USER_DENIED_CONSENT": 3
           }
         },
         {
-          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "ovseId": "rjil",
           "totalErrors": 3,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 3,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 2,
           "codes": {
-            "INVALID_JWT": 3
+            "SDJWT_USER_DENIED_CONSENT": 2,
+            "SDJWT_FACEAUTH_FAILED_731": 1
           }
         },
         {
-          "ovseId": "digitapai",
+          "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
           "totalErrors": 3,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
           "topErrorCount": 2,
@@ -14899,26 +14918,43 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "vidal",
-          "totalErrors": 3,
+          "ovseId": "apiclub",
+          "totalErrors": 2,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 3,
+          "topErrorCount": 2,
           "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 3
+            "SDJWT_SIGN_VALIDATION_FAILED": 2
           }
         },
         {
-          "ovseId": "ebitaus",
-          "totalErrors": 3,
+          "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+          "totalErrors": 2,
+          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
+          "topErrorCount": 2,
+          "codes": {
+            "SDJWT_USER_DENIED_CONSENT": 2
+          }
+        },
+        {
+          "ovseId": "digio",
+          "totalErrors": 2,
           "topErrorCode": "INVALID_JWT",
           "topErrorCount": 2,
           "codes": {
-            "INVALID_JWT": 2,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
+            "INVALID_JWT": 2
           }
         },
         {
-          "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "totalErrors": 2,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 2,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 2
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:paynearby:08092026",
           "totalErrors": 2,
           "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
           "topErrorCount": 2,
@@ -14936,121 +14972,7 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "275577371119",
-          "totalErrors": 2,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 2,
-          "codes": {
-            "INVALID_JWT": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 2
-          }
-        },
-        {
-          "ovseId": "digio",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 2
-          }
-        },
-        {
-          "ovseId": "${UIDAI_CLIENT_ID}",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 2
-          }
-        },
-        {
-          "ovseId": "apiclub",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_USER_DENIED_CONSENT",
-          "topErrorCount": 2,
-          "codes": {
-            "SDJWT_USER_DENIED_CONSENT": 2
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1,
-            "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
-          "totalErrors": 2,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 1,
-          "codes": {
-            "INVALID_JWT": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 1,
-            "SDJWT_FACEAUTH_FAILED_737": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 1,
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_CALLBACK_NETWORK_ERROR": 1,
-            "SDJWT_FACEAUTH_FAILED_304": 1
-          }
-        },
-        {
-          "ovseId": "mantra",
-          "totalErrors": 2,
-          "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_FACEAUTH_FAILED_731": 1,
-            "INVALID_JWT": 1
-          }
-        },
-        {
-          "ovseId": "AF70074650",
+          "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
           "totalErrors": 1,
           "topErrorCode": "INVALID_JWT",
           "topErrorCount": 1,
@@ -15059,7 +14981,34 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
+          "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
+          "totalErrors": 1,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 1,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "ooru_digital",
+          "totalErrors": 1,
+          "topErrorCode": "SDJWT_FACEAUTH_FAILED_737",
+          "topErrorCount": 1,
+          "codes": {
+            "SDJWT_FACEAUTH_FAILED_737": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
+          "totalErrors": 1,
+          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
+          "topErrorCount": 1,
+          "codes": {
+            "SDJWT_SIGN_VALIDATION_FAILED": 1
+          }
+        },
+        {
+          "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
           "totalErrors": 1,
           "topErrorCode": "SDJWT_CALLBACK_NETWORK_ERROR",
           "topErrorCount": 1,
@@ -15068,115 +15017,7 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "Pending",
-          "totalErrors": 1,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 1,
-          "codes": {
-            "INVALID_JWT": 1
-          }
-        },
-        {
-          "ovseId": "YOUR_CLIENT_ID_HERE",
-          "totalErrors": 1,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 1,
-          "codes": {
-            "INVALID_JWT": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "0000",
-          "totalErrors": 1,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 1,
-          "codes": {
-            "INVALID_JWT": 1
-          }
-        },
-        {
-          "ovseId": "VHC",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "VHMEDCARE",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "VIDAL",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
-          "totalErrors": 1,
-          "topErrorCode": "INVALID_JWT",
-          "topErrorCount": 1,
-          "codes": {
-            "INVALID_JWT": 1
-          }
-        },
-        {
-          "ovseId": "vhspl",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "vidal-healthcare-services-private-limited",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "vidal-healthcare-services-private-limited:202611048980",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_SIGN_VALIDATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "SelectiveShare",
-          "totalErrors": 1,
-          "topErrorCode": "SDJWT_ZIP_CREATION_FAILED",
-          "topErrorCount": 1,
-          "codes": {
-            "SDJWT_ZIP_CREATION_FAILED": 1
-          }
-        },
-        {
-          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
           "totalErrors": 1,
           "topErrorCode": "SDJWT_FACEAUTH_FAILED_731",
           "topErrorCount": 1,
@@ -15185,7 +15026,7 @@ const BUNDLED_DATA = {
           }
         },
         {
-          "ovseId": "urn:uidai:client:threemates-tech-venture:202612232797",
+          "ovseId": "OR44850980",
           "totalErrors": 1,
           "topErrorCode": "SDJWT_SIGN_VALIDATION_FAILED",
           "topErrorCount": 1,
@@ -15200,91 +15041,91 @@ const BUNDLED_DATA = {
         "code": "SDJWT_USER_DENIED_CONSENT",
         "description": "Citizen actively declined or cancelled the consent prompt on mAadhaar app.",
         "category": "User Consent Denial",
-        "overallCount": 393266,
-        "overallPct": "17.31",
-        "weeklyCount": 7065,
-        "weeklyPct": "37.18",
-        "pctPointDelta": "19.87"
+        "overallCount": 400425,
+        "overallPct": "17.50",
+        "weeklyCount": 8904,
+        "weeklyPct": "42.63",
+        "pctPointDelta": "25.13"
       },
       {
         "code": "SDJWT_FACEAUTH_FAILED_731",
         "description": "Face authentication match failed (Threshold score not met, code 731).",
         "category": "Biometric Face Auth Failure",
-        "overallCount": 388422,
-        "overallPct": "17.10",
-        "weeklyCount": 4749,
-        "weeklyPct": "24.99",
-        "pctPointDelta": "7.89"
+        "overallCount": 392496,
+        "overallPct": "17.15",
+        "weeklyCount": 5160,
+        "weeklyPct": "24.71",
+        "pctPointDelta": "7.55"
       },
       {
         "code": "SDJWT_SIGN_VALIDATION_FAILED",
         "description": "Cryptographic signature validation failure between OVSE and UIDAI.",
         "category": "Cryptographic / Security Error",
-        "overallCount": 81040,
-        "overallPct": "3.57",
-        "weeklyCount": 3621,
-        "weeklyPct": "19.05",
-        "pctPointDelta": "15.49"
+        "overallCount": 83743,
+        "overallPct": "3.66",
+        "weeklyCount": 3116,
+        "weeklyPct": "14.92",
+        "pctPointDelta": "11.26"
       },
       {
         "code": "SDJWT_CALLBACK_NETWORK_ERROR",
         "description": "Network timeout or connection drop during callback reporting to OVSE backend.",
         "category": "Network / Connectivity Timeout",
-        "overallCount": 641696,
-        "overallPct": "28.25",
-        "weeklyCount": 1469,
-        "weeklyPct": "7.73",
-        "pctPointDelta": "-20.52"
+        "overallCount": 642947,
+        "overallPct": "28.10",
+        "weeklyCount": 1494,
+        "weeklyPct": "7.15",
+        "pctPointDelta": "-20.94"
       },
       {
         "code": "INVALID_JWT",
         "description": "Malformed, invalid token payload, or expired token during handshake.",
         "category": "Cryptographic / Security Error",
-        "overallCount": 416223,
-        "overallPct": "18.32",
-        "weeklyCount": 1013,
-        "weeklyPct": "5.33",
-        "pctPointDelta": "-12.99"
+        "overallCount": 417067,
+        "overallPct": "18.23",
+        "weeklyCount": 1132,
+        "weeklyPct": "5.42",
+        "pctPointDelta": "-12.81"
       },
       {
         "code": "SDJWT_FACEAUTH_FAILED_304",
         "description": "Face capture / lighting / sensor error during camera acquisition.",
         "category": "Biometric Face Auth Failure",
-        "overallCount": 57354,
-        "overallPct": "2.52",
-        "weeklyCount": 624,
-        "weeklyPct": "3.28",
-        "pctPointDelta": "0.76"
+        "overallCount": 57794,
+        "overallPct": "2.53",
+        "weeklyCount": 533,
+        "weeklyPct": "2.55",
+        "pctPointDelta": "0.03"
       },
       {
         "code": "SDJWT_FACEAUTH_FAILED_737",
         "description": "Low biometric confidence / quality score during facial matching.",
         "category": "Biometric Face Auth Failure",
-        "overallCount": 22676,
-        "overallPct": "1.00",
-        "weeklyCount": 453,
-        "weeklyPct": "2.38",
-        "pctPointDelta": "1.39"
-      },
-      {
-        "code": "0",
-        "description": "Generic connection reset, client drop, or unspecified timeout error.",
-        "category": "Generic Timeout / Client Drop",
-        "overallCount": 251794,
-        "overallPct": "11.09",
-        "weeklyCount": 8,
-        "weeklyPct": "0.04",
-        "pctPointDelta": "-11.04"
+        "overallCount": 23106,
+        "overallPct": "1.01",
+        "weeklyCount": 525,
+        "weeklyPct": "2.51",
+        "pctPointDelta": "1.50"
       },
       {
         "code": "SDJWT_ZIP_CREATION_FAILED",
         "description": "Failure during local credential zip extraction or compression.",
         "category": "System / Payload Processing",
-        "overallCount": 704,
+        "overallCount": 722,
         "overallPct": "0.03",
-        "weeklyCount": 1,
-        "weeklyPct": "0.01",
-        "pctPointDelta": "-0.03"
+        "weeklyCount": 18,
+        "weeklyPct": "0.09",
+        "pctPointDelta": "0.05"
+      },
+      {
+        "code": "0",
+        "description": "Generic connection reset, client drop, or unspecified timeout error.",
+        "category": "Generic Timeout / Client Drop",
+        "overallCount": 251796,
+        "overallPct": "11.00",
+        "weeklyCount": 4,
+        "weeklyPct": "0.02",
+        "pctPointDelta": "-10.98"
       },
       {
         "code": "731",
@@ -15311,10 +15152,10 @@ const BUNDLED_DATA = {
         "description": "UIDAI error code 737",
         "category": "Other System Errors",
         "overallCount": 569,
-        "overallPct": "0.03",
+        "overallPct": "0.02",
         "weeklyCount": 0,
         "weeklyPct": "0.00",
-        "pctPointDelta": "-0.03"
+        "pctPointDelta": "-0.02"
       },
       {
         "code": "undefined",
@@ -15390,37 +15231,37 @@ const BUNDLED_DATA = {
   },
   "channels": {
     "overall": {
-      "total": 9052741,
+      "total": 9484183,
       "channelMap": {
-        "APP_INTENT": 8292401,
-        "QR_SCAN": 652050,
-        "WEB_INTENT": 108290
+        "APP_INTENT": 8711559,
+        "QR_SCAN": 656707,
+        "WEB_INTENT": 115917
       },
       "channelList": [
         {
           "channel": "APP_INTENT",
           "displayName": "App-to-App (App Intent)",
-          "count": 8292401,
-          "pct": 91.60099686934599
+          "count": 8711559,
+          "pct": 91.8535523829517
         },
         {
           "channel": "QR_SCAN",
           "displayName": "Cross-Device QR (QR Scan)",
-          "count": 652050,
-          "pct": 7.202790845336236
+          "count": 656707,
+          "pct": 6.924233747914818
         },
         {
           "channel": "WEB_INTENT",
           "displayName": "Web-to-App (Web Intent)",
-          "count": 108290,
-          "pct": 1.1962122853177837
+          "count": 115917,
+          "pct": 1.2222138691334825
         }
       ],
       "ovseList": [
         {
           "ovseId": "SelectiveShare",
-          "total": 4564331,
-          "appIntent": 4564331,
+          "total": 4958568,
+          "appIntent": 4958568,
           "webIntent": 0,
           "qrScan": 0,
           "appIntentPct": "100.0",
@@ -15429,28 +15270,28 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "tspolice",
-          "total": 2248711,
+          "total": 2248720,
           "appIntent": 1721665,
-          "webIntent": 234,
-          "qrScan": 526812,
+          "webIntent": 240,
+          "qrScan": 526815,
           "appIntentPct": "76.6",
           "webIntentPct": "0.0",
           "qrScanPct": "23.4"
         },
         {
           "ovseId": "000",
-          "total": 1220346,
-          "appIntent": 1219605,
+          "total": 1220472,
+          "appIntent": 1219708,
           "webIntent": 0,
-          "qrScan": 741,
+          "qrScan": 764,
           "appIntentPct": "99.9",
           "webIntentPct": "0.0",
           "qrScanPct": "0.1"
         },
         {
           "ovseId": "urbancompany",
-          "total": 392040,
-          "appIntent": 392039,
+          "total": 401384,
+          "appIntent": 401383,
           "webIntent": 0,
           "qrScan": 1,
           "appIntentPct": "100.0",
@@ -15459,83 +15300,83 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "gridlines",
-          "total": 75927,
-          "appIntent": 47867,
-          "webIntent": 18624,
-          "qrScan": 9436,
+          "total": 77923,
+          "appIntent": 49073,
+          "webIntent": 19040,
+          "qrScan": 9810,
           "appIntentPct": "63.0",
-          "webIntentPct": "24.5",
-          "qrScanPct": "12.4"
+          "webIntentPct": "24.4",
+          "qrScanPct": "12.6"
         },
         {
           "ovseId": "tnmc",
-          "total": 72507,
-          "appIntent": 43124,
+          "total": 74061,
+          "appIntent": 44125,
           "webIntent": 0,
-          "qrScan": 29383,
-          "appIntentPct": "59.5",
+          "qrScan": 29936,
+          "appIntentPct": "59.6",
           "webIntentPct": "0.0",
-          "qrScanPct": "40.5"
+          "qrScanPct": "40.4"
         },
         {
           "ovseId": "procam",
-          "total": 59563,
-          "appIntent": 36016,
+          "total": 59640,
+          "appIntent": 36071,
           "webIntent": 0,
-          "qrScan": 23547,
+          "qrScan": 23569,
           "appIntentPct": "60.5",
           "webIntentPct": "0.0",
           "qrScanPct": "39.5"
         },
         {
           "ovseId": "protean",
-          "total": 46694,
+          "total": 48470,
           "appIntent": 65,
-          "webIntent": 44957,
-          "qrScan": 1672,
+          "webIntent": 46705,
+          "qrScan": 1700,
           "appIntentPct": "0.1",
-          "webIntentPct": "96.3",
-          "qrScanPct": "3.6"
+          "webIntentPct": "96.4",
+          "qrScanPct": "3.5"
         },
         {
           "ovseId": "arattai",
-          "total": 42259,
-          "appIntent": 41821,
+          "total": 43276,
+          "appIntent": 42831,
           "webIntent": 0,
-          "qrScan": 438,
+          "qrScan": 445,
           "appIntentPct": "99.0",
           "webIntentPct": "0.0",
           "qrScanPct": "1.0"
         },
         {
           "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-          "total": 33320,
-          "appIntent": 28764,
+          "total": 35612,
+          "appIntent": 30693,
           "webIntent": 0,
-          "qrScan": 4556,
-          "appIntentPct": "86.3",
+          "qrScan": 4919,
+          "appIntentPct": "86.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "13.7"
+          "qrScanPct": "13.8"
         },
         {
           "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-          "total": 32873,
-          "appIntent": 11030,
-          "webIntent": 18526,
-          "qrScan": 3317,
-          "appIntentPct": "33.6",
-          "webIntentPct": "56.4",
-          "qrScanPct": "10.1"
+          "total": 34450,
+          "appIntent": 11423,
+          "webIntent": 19568,
+          "qrScan": 3459,
+          "appIntentPct": "33.2",
+          "webIntentPct": "56.8",
+          "qrScanPct": "10.0"
         },
         {
           "ovseId": "dexit",
-          "total": 32067,
-          "appIntent": 25365,
+          "total": 33493,
+          "appIntent": 26515,
           "webIntent": 0,
-          "qrScan": 6702,
-          "appIntentPct": "79.1",
+          "qrScan": 6978,
+          "appIntentPct": "79.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "20.9"
+          "qrScanPct": "20.8"
         },
         {
           "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
@@ -15549,53 +15390,63 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "(Blank / Unknown)",
-          "total": 28009,
+          "total": 28246,
           "appIntent": 21679,
           "webIntent": 1074,
-          "qrScan": 5256,
-          "appIntentPct": "77.4",
+          "qrScan": 5493,
+          "appIntentPct": "76.8",
           "webIntentPct": "3.8",
-          "qrScanPct": "18.8"
-        },
-        {
-          "ovseId": "trustt",
-          "total": 19294,
-          "appIntent": 9504,
-          "webIntent": 6308,
-          "qrScan": 3482,
-          "appIntentPct": "49.3",
-          "webIntentPct": "32.7",
-          "qrScanPct": "18.0"
+          "qrScanPct": "19.4"
         },
         {
           "ovseId": "surepass",
-          "total": 18876,
-          "appIntent": 14862,
-          "webIntent": 77,
-          "qrScan": 3937,
-          "appIntentPct": "78.7",
+          "total": 20590,
+          "appIntent": 16187,
+          "webIntent": 79,
+          "qrScan": 4324,
+          "appIntentPct": "78.6",
           "webIntentPct": "0.4",
-          "qrScanPct": "20.9"
+          "qrScanPct": "21.0"
         },
         {
-          "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-          "total": 17552,
-          "appIntent": 15845,
-          "webIntent": 14,
-          "qrScan": 1693,
-          "appIntentPct": "90.3",
-          "webIntentPct": "0.1",
-          "qrScanPct": "9.6"
+          "ovseId": "trustt",
+          "total": 19561,
+          "appIntent": 9725,
+          "webIntent": 6319,
+          "qrScan": 3517,
+          "appIntentPct": "49.7",
+          "webIntentPct": "32.3",
+          "qrScanPct": "18.0"
         },
         {
           "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-          "total": 17286,
-          "appIntent": 11524,
-          "webIntent": 195,
-          "qrScan": 5567,
-          "appIntentPct": "66.7",
-          "webIntentPct": "1.1",
-          "qrScanPct": "32.2"
+          "total": 19140,
+          "appIntent": 12683,
+          "webIntent": 196,
+          "qrScan": 6261,
+          "appIntentPct": "66.3",
+          "webIntentPct": "1.0",
+          "qrScanPct": "32.7"
+        },
+        {
+          "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
+          "total": 18932,
+          "appIntent": 17082,
+          "webIntent": 14,
+          "qrScan": 1836,
+          "appIntentPct": "90.2",
+          "webIntentPct": "0.1",
+          "qrScanPct": "9.7"
+        },
+        {
+          "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+          "total": 16932,
+          "appIntent": 5548,
+          "webIntent": 6639,
+          "qrScan": 4745,
+          "appIntentPct": "32.8",
+          "webIntentPct": "39.2",
+          "qrScanPct": "28.0"
         },
         {
           "ovseId": "0",
@@ -15608,49 +15459,39 @@ const BUNDLED_DATA = {
           "qrScanPct": "3.5"
         },
         {
-          "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-          "total": 13913,
-          "appIntent": 4331,
-          "webIntent": 5300,
-          "qrScan": 4282,
-          "appIntentPct": "31.1",
-          "webIntentPct": "38.1",
-          "qrScanPct": "30.8"
+          "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
+          "total": 7850,
+          "appIntent": 6954,
+          "webIntent": 0,
+          "qrScan": 896,
+          "appIntentPct": "88.6",
+          "webIntentPct": "0.0",
+          "qrScanPct": "11.4"
         },
         {
           "ovseId": "cisf",
-          "total": 7622,
-          "appIntent": 6399,
+          "total": 7739,
+          "appIntent": 6507,
           "webIntent": 0,
-          "qrScan": 1223,
-          "appIntentPct": "84.0",
+          "qrScan": 1232,
+          "appIntentPct": "84.1",
           "webIntentPct": "0.0",
-          "qrScanPct": "16.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-          "total": 7417,
-          "appIntent": 6521,
-          "webIntent": 0,
-          "qrScan": 896,
-          "appIntentPct": "87.9",
-          "webIntentPct": "0.0",
-          "qrScanPct": "12.1"
+          "qrScanPct": "15.9"
         },
         {
           "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-          "total": 6914,
-          "appIntent": 5285,
+          "total": 7199,
+          "appIntent": 5523,
           "webIntent": 0,
-          "qrScan": 1629,
-          "appIntentPct": "76.4",
+          "qrScan": 1676,
+          "appIntentPct": "76.7",
           "webIntentPct": "0.0",
-          "qrScanPct": "23.6"
+          "qrScanPct": "23.3"
         },
         {
           "ovseId": "truscholar",
-          "total": 6539,
-          "appIntent": 6282,
+          "total": 6584,
+          "appIntent": 6327,
           "webIntent": 0,
           "qrScan": 257,
           "appIntentPct": "96.1",
@@ -15658,30 +15499,40 @@ const BUNDLED_DATA = {
           "qrScanPct": "3.9"
         },
         {
+          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+          "total": 3559,
+          "appIntent": 2081,
+          "webIntent": 0,
+          "qrScan": 1478,
+          "appIntentPct": "58.5",
+          "webIntentPct": "0.0",
+          "qrScanPct": "41.5"
+        },
+        {
           "ovseId": "ooru_digital",
-          "total": 3445,
-          "appIntent": 1408,
+          "total": 3476,
+          "appIntent": 1423,
           "webIntent": 314,
-          "qrScan": 1723,
+          "qrScan": 1739,
           "appIntentPct": "40.9",
-          "webIntentPct": "9.1",
+          "webIntentPct": "9.0",
           "qrScanPct": "50.0"
         },
         {
-          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-          "total": 3429,
-          "appIntent": 2021,
-          "webIntent": 0,
-          "qrScan": 1408,
-          "appIntentPct": "58.9",
-          "webIntentPct": "0.0",
-          "qrScanPct": "41.1"
+          "ovseId": "novelpatterns",
+          "total": 3244,
+          "appIntent": 1704,
+          "webIntent": 1050,
+          "qrScan": 490,
+          "appIntentPct": "52.5",
+          "webIntentPct": "32.4",
+          "qrScanPct": "15.1"
         },
         {
           "ovseId": "trackwizz",
-          "total": 3189,
+          "total": 3191,
           "appIntent": 67,
-          "webIntent": 3121,
+          "webIntent": 3123,
           "qrScan": 1,
           "appIntentPct": "2.1",
           "webIntentPct": "97.9",
@@ -15689,18 +15540,28 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "vsign",
-          "total": 2339,
-          "appIntent": 1767,
+          "total": 2878,
+          "appIntent": 2169,
           "webIntent": 0,
-          "qrScan": 572,
-          "appIntentPct": "75.5",
+          "qrScan": 709,
+          "appIntentPct": "75.4",
           "webIntentPct": "0.0",
-          "qrScanPct": "24.5"
+          "qrScanPct": "24.6"
+        },
+        {
+          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+          "total": 2608,
+          "appIntent": 393,
+          "webIntent": 1911,
+          "qrScan": 304,
+          "appIntentPct": "15.1",
+          "webIntentPct": "73.3",
+          "qrScanPct": "11.7"
         },
         {
           "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-          "total": 2045,
-          "appIntent": 1752,
+          "total": 2051,
+          "appIntent": 1758,
           "webIntent": 0,
           "qrScan": 293,
           "appIntentPct": "85.7",
@@ -15709,133 +15570,113 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "entityiq",
-          "total": 1433,
-          "appIntent": 667,
+          "total": 1451,
+          "appIntent": 681,
           "webIntent": 0,
-          "qrScan": 766,
-          "appIntentPct": "46.5",
+          "qrScan": 770,
+          "appIntentPct": "46.9",
           "webIntentPct": "0.0",
-          "qrScanPct": "53.5"
+          "qrScanPct": "53.1"
         },
         {
           "ovseId": "dreamcast",
-          "total": 1076,
-          "appIntent": 344,
-          "webIntent": 358,
-          "qrScan": 374,
-          "appIntentPct": "32.0",
-          "webIntentPct": "33.3",
-          "qrScanPct": "34.8"
+          "total": 1394,
+          "appIntent": 374,
+          "webIntent": 603,
+          "qrScan": 417,
+          "appIntentPct": "26.8",
+          "webIntentPct": "43.3",
+          "qrScanPct": "29.9"
         },
         {
           "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-          "total": 1063,
-          "appIntent": 838,
+          "total": 1206,
+          "appIntent": 941,
           "webIntent": 0,
-          "qrScan": 225,
-          "appIntentPct": "78.8",
+          "qrScan": 265,
+          "appIntentPct": "78.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "21.2"
-        },
-        {
-          "ovseId": "rjil",
-          "total": 973,
-          "appIntent": 824,
-          "webIntent": 38,
-          "qrScan": 111,
-          "appIntentPct": "84.7",
-          "webIntentPct": "3.9",
-          "qrScanPct": "11.4"
-        },
-        {
-          "ovseId": "novelpatterns",
-          "total": 904,
-          "appIntent": 373,
-          "webIntent": 203,
-          "qrScan": 328,
-          "appIntentPct": "41.3",
-          "webIntentPct": "22.5",
-          "qrScanPct": "36.3"
+          "qrScanPct": "22.0"
         },
         {
           "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-          "total": 888,
-          "appIntent": 332,
-          "webIntent": 349,
-          "qrScan": 207,
-          "appIntentPct": "37.4",
-          "webIntentPct": "39.3",
-          "qrScanPct": "23.3"
+          "total": 1199,
+          "appIntent": 520,
+          "webIntent": 410,
+          "qrScan": 269,
+          "appIntentPct": "43.4",
+          "webIntentPct": "34.2",
+          "qrScanPct": "22.4"
+        },
+        {
+          "ovseId": "rjil",
+          "total": 987,
+          "appIntent": 838,
+          "webIntent": 38,
+          "qrScan": 111,
+          "appIntentPct": "84.9",
+          "webIntentPct": "3.9",
+          "qrScanPct": "11.2"
         },
         {
           "ovseId": "transaction_analysts",
-          "total": 884,
-          "appIntent": 721,
+          "total": 907,
+          "appIntent": 742,
           "webIntent": 0,
-          "qrScan": 163,
-          "appIntentPct": "81.6",
+          "qrScan": 165,
+          "appIntentPct": "81.8",
           "webIntentPct": "0.0",
-          "qrScanPct": "18.4"
+          "qrScanPct": "18.2"
         },
         {
           "ovseId": "signzytech",
-          "total": 683,
-          "appIntent": 457,
+          "total": 684,
+          "appIntent": 458,
           "webIntent": 50,
           "qrScan": 176,
-          "appIntentPct": "66.9",
+          "appIntentPct": "67.0",
           "webIntentPct": "7.3",
-          "qrScanPct": "25.8"
-        },
-        {
-          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
-          "total": 671,
-          "appIntent": 386,
-          "webIntent": 93,
-          "qrScan": 192,
-          "appIntentPct": "57.5",
-          "webIntentPct": "13.9",
-          "qrScanPct": "28.6"
+          "qrScanPct": "25.7"
         },
         {
           "ovseId": "mantra",
-          "total": 669,
-          "appIntent": 504,
+          "total": 672,
+          "appIntent": 507,
           "webIntent": 4,
           "qrScan": 161,
-          "appIntentPct": "75.3",
+          "appIntentPct": "75.4",
           "webIntentPct": "0.6",
-          "qrScanPct": "24.1"
+          "qrScanPct": "24.0"
         },
         {
           "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
-          "total": 629,
-          "appIntent": 453,
+          "total": 633,
+          "appIntent": 455,
           "webIntent": 20,
-          "qrScan": 156,
-          "appIntentPct": "72.0",
+          "qrScan": 158,
+          "appIntentPct": "71.9",
           "webIntentPct": "3.2",
-          "qrScanPct": "24.8"
-        },
-        {
-          "ovseId": "perfios",
-          "total": 600,
-          "appIntent": 273,
-          "webIntent": 10,
-          "qrScan": 317,
-          "appIntentPct": "45.5",
-          "webIntentPct": "1.7",
-          "qrScanPct": "52.8"
+          "qrScanPct": "25.0"
         },
         {
           "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-          "total": 589,
-          "appIntent": 11,
-          "webIntent": 441,
-          "qrScan": 137,
+          "total": 632,
+          "appIntent": 12,
+          "webIntent": 470,
+          "qrScan": 150,
           "appIntentPct": "1.9",
-          "webIntentPct": "74.9",
-          "qrScanPct": "23.3"
+          "webIntentPct": "74.4",
+          "qrScanPct": "23.7"
+        },
+        {
+          "ovseId": "perfios",
+          "total": 601,
+          "appIntent": 274,
+          "webIntent": 10,
+          "qrScan": 317,
+          "appIntentPct": "45.6",
+          "webIntentPct": "1.7",
+          "qrScanPct": "52.7"
         },
         {
           "ovseId": "evaluit",
@@ -15869,12 +15710,12 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "bel",
-          "total": 431,
+          "total": 432,
           "appIntent": 125,
-          "webIntent": 259,
+          "webIntent": 260,
           "qrScan": 47,
-          "appIntentPct": "29.0",
-          "webIntentPct": "60.1",
+          "appIntentPct": "28.9",
+          "webIntentPct": "60.2",
           "qrScanPct": "10.9"
         },
         {
@@ -15889,12 +15730,12 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "digio",
-          "total": 415,
-          "appIntent": 268,
-          "webIntent": 25,
-          "qrScan": 122,
-          "appIntentPct": "64.6",
-          "webIntentPct": "6.0",
+          "total": 422,
+          "appIntent": 272,
+          "webIntent": 26,
+          "qrScan": 124,
+          "appIntentPct": "64.5",
+          "webIntentPct": "6.2",
           "qrScanPct": "29.4"
         },
         {
@@ -15909,8 +15750,8 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
-          "total": 394,
-          "appIntent": 381,
+          "total": 399,
+          "appIntent": 386,
           "webIntent": 3,
           "qrScan": 10,
           "appIntentPct": "96.7",
@@ -15919,13 +15760,13 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "isolve",
-          "total": 346,
-          "appIntent": 209,
-          "webIntent": 118,
-          "qrScan": 19,
-          "appIntentPct": "60.4",
-          "webIntentPct": "34.1",
-          "qrScanPct": "5.5"
+          "total": 389,
+          "appIntent": 236,
+          "webIntent": 129,
+          "qrScan": 24,
+          "appIntentPct": "60.7",
+          "webIntentPct": "33.2",
+          "qrScanPct": "6.2"
         },
         {
           "ovseId": "urn:uidai:client:evolute-fintech-innovations-private-limited:202608271911",
@@ -15939,33 +15780,43 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "pathikgp",
-          "total": 322,
-          "appIntent": 158,
+          "total": 336,
+          "appIntent": 164,
           "webIntent": 0,
-          "qrScan": 164,
-          "appIntentPct": "49.1",
+          "qrScan": 172,
+          "appIntentPct": "48.8",
           "webIntentPct": "0.0",
-          "qrScanPct": "50.9"
+          "qrScanPct": "51.2"
         },
         {
           "ovseId": "digitapai",
-          "total": 306,
+          "total": 309,
           "appIntent": 146,
-          "webIntent": 90,
+          "webIntent": 93,
           "qrScan": 70,
-          "appIntentPct": "47.7",
-          "webIntentPct": "29.4",
-          "qrScanPct": "22.9"
+          "appIntentPct": "47.2",
+          "webIntentPct": "30.1",
+          "qrScanPct": "22.7"
         },
         {
           "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-          "total": 300,
+          "total": 301,
           "appIntent": 267,
           "webIntent": 0,
-          "qrScan": 33,
-          "appIntentPct": "89.0",
+          "qrScan": 34,
+          "appIntentPct": "88.7",
           "webIntentPct": "0.0",
-          "qrScanPct": "11.0"
+          "qrScanPct": "11.3"
+        },
+        {
+          "ovseId": "urn:uidai:client:paynearby:08092026",
+          "total": 291,
+          "appIntent": 287,
+          "webIntent": 0,
+          "qrScan": 4,
+          "appIntentPct": "98.6",
+          "webIntentPct": "0.0",
+          "qrScanPct": "1.4"
         },
         {
           "ovseId": "sber",
@@ -15978,14 +15829,14 @@ const BUNDLED_DATA = {
           "qrScanPct": "70.9"
         },
         {
-          "ovseId": "urn:uidai:client:paynearby:08092026",
-          "total": 280,
-          "appIntent": 276,
+          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "total": 278,
+          "appIntent": 278,
           "webIntent": 0,
-          "qrScan": 4,
-          "appIntentPct": "98.6",
+          "qrScan": 0,
+          "appIntentPct": "100.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "1.4"
+          "qrScanPct": "0.0"
         },
         {
           "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
@@ -16019,43 +15870,63 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "decentro",
-          "total": 264,
+          "total": 265,
           "appIntent": 162,
           "webIntent": 0,
-          "qrScan": 102,
-          "appIntentPct": "61.4",
+          "qrScan": 103,
+          "appIntentPct": "61.1",
           "webIntentPct": "0.0",
-          "qrScanPct": "38.6"
-        },
-        {
-          "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
-          "total": 250,
-          "appIntent": 142,
-          "webIntent": 0,
-          "qrScan": 108,
-          "appIntentPct": "56.8",
-          "webIntentPct": "0.0",
-          "qrScanPct": "43.2"
+          "qrScanPct": "38.9"
         },
         {
           "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-          "total": 222,
-          "appIntent": 132,
-          "webIntent": 64,
-          "qrScan": 26,
-          "appIntentPct": "59.5",
-          "webIntentPct": "28.8",
-          "qrScanPct": "11.7"
+          "total": 263,
+          "appIntent": 139,
+          "webIntent": 95,
+          "qrScan": 29,
+          "appIntentPct": "52.9",
+          "webIntentPct": "36.1",
+          "qrScanPct": "11.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+          "total": 257,
+          "appIntent": 149,
+          "webIntent": 0,
+          "qrScan": 108,
+          "appIntentPct": "58.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "42.0"
         },
         {
           "ovseId": "apiclub",
-          "total": 221,
-          "appIntent": 105,
+          "total": 225,
+          "appIntent": 108,
           "webIntent": 2,
-          "qrScan": 114,
-          "appIntentPct": "47.5",
+          "qrScan": 115,
+          "appIntentPct": "48.0",
           "webIntentPct": "0.9",
-          "qrScanPct": "51.6"
+          "qrScanPct": "51.1"
+        },
+        {
+          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+          "total": 220,
+          "appIntent": 201,
+          "webIntent": 0,
+          "qrScan": 19,
+          "appIntentPct": "91.4",
+          "webIntentPct": "0.0",
+          "qrScanPct": "8.6"
+        },
+        {
+          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+          "total": 214,
+          "appIntent": 48,
+          "webIntent": 13,
+          "qrScan": 153,
+          "appIntentPct": "22.4",
+          "webIntentPct": "6.1",
+          "qrScanPct": "71.5"
         },
         {
           "ovseId": "urn:uidai:client:virendrabadrinath-buildcon-enterprises-private-limited:202605131058",
@@ -16068,84 +15939,74 @@ const BUNDLED_DATA = {
           "qrScanPct": "14.5"
         },
         {
-          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-          "total": 212,
-          "appIntent": 193,
-          "webIntent": 0,
-          "qrScan": 19,
-          "appIntentPct": "91.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "9.0"
+          "ovseId": "bioenable",
+          "total": 206,
+          "appIntent": 156,
+          "webIntent": 1,
+          "qrScan": 49,
+          "appIntentPct": "75.7",
+          "webIntentPct": "0.5",
+          "qrScanPct": "23.8"
         },
         {
           "ovseId": "sandboxuidai",
-          "total": 205,
-          "appIntent": 152,
+          "total": 206,
+          "appIntent": 153,
           "webIntent": 0,
           "qrScan": 53,
-          "appIntentPct": "74.1",
+          "appIntentPct": "74.3",
           "webIntentPct": "0.0",
-          "qrScanPct": "25.9"
-        },
-        {
-          "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-          "total": 198,
-          "appIntent": 54,
-          "webIntent": 0,
-          "qrScan": 144,
-          "appIntentPct": "27.3",
-          "webIntentPct": "0.0",
-          "qrScanPct": "72.7"
-        },
-        {
-          "ovseId": "urn:uidai:client:kolkata-police:202608142816",
-          "total": 198,
-          "appIntent": 138,
-          "webIntent": 5,
-          "qrScan": 55,
-          "appIntentPct": "69.7",
-          "webIntentPct": "2.5",
-          "qrScanPct": "27.8"
-        },
-        {
-          "ovseId": "bioenable",
-          "total": 198,
-          "appIntent": 154,
-          "webIntent": 1,
-          "qrScan": 43,
-          "appIntentPct": "77.8",
-          "webIntentPct": "0.5",
-          "qrScanPct": "21.7"
-        },
-        {
-          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
-          "total": 195,
-          "appIntent": 173,
-          "webIntent": 0,
-          "qrScan": 22,
-          "appIntentPct": "88.7",
-          "webIntentPct": "0.0",
-          "qrScanPct": "11.3"
+          "qrScanPct": "25.7"
         },
         {
           "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-          "total": 194,
+          "total": 205,
           "appIntent": 143,
           "webIntent": 0,
-          "qrScan": 51,
-          "appIntentPct": "73.7",
+          "qrScan": 62,
+          "appIntentPct": "69.8",
           "webIntentPct": "0.0",
-          "qrScanPct": "26.3"
+          "qrScanPct": "30.2"
+        },
+        {
+          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
+          "total": 203,
+          "appIntent": 181,
+          "webIntent": 0,
+          "qrScan": 22,
+          "appIntentPct": "89.2",
+          "webIntentPct": "0.0",
+          "qrScanPct": "10.8"
+        },
+        {
+          "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
+          "total": 201,
+          "appIntent": 56,
+          "webIntent": 0,
+          "qrScan": 145,
+          "appIntentPct": "27.9",
+          "webIntentPct": "0.0",
+          "qrScanPct": "72.1"
+        },
+        {
+          "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+          "total": 199,
+          "appIntent": 139,
+          "webIntent": 5,
+          "qrScan": 55,
+          "appIntentPct": "69.8",
+          "webIntentPct": "2.5",
+          "qrScanPct": "27.6"
         },
         {
           "ovseId": "baldortpl",
-          "total": 191,
+          "total": 196,
           "appIntent": 78,
           "webIntent": 13,
-          "qrScan": 100,
-          "appIntentPct": "40.8",
-          "webIntentPct": "6.8",
-          "qrScanPct": "52.4"
+          "qrScan": 105,
+          "appIntentPct": "39.8",
+          "webIntentPct": "6.6",
+          "qrScanPct": "53.6"
         },
         {
           "ovseId": "urn:uidai:client:caratred-technologies-llp:202606040096",
@@ -16158,16 +16019,6 @@ const BUNDLED_DATA = {
           "qrScanPct": "19.4"
         },
         {
-          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-          "total": 190,
-          "appIntent": 48,
-          "webIntent": 9,
-          "qrScan": 133,
-          "appIntentPct": "25.3",
-          "webIntentPct": "4.7",
-          "qrScanPct": "70.0"
-        },
-        {
           "ovseId": "urn:uidai:client:assam-police:202606026852",
           "total": 189,
           "appIntent": 151,
@@ -16176,6 +16027,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "79.9",
           "webIntentPct": "0.0",
           "qrScanPct": "20.1"
+        },
+        {
+          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "total": 183,
+          "appIntent": 92,
+          "webIntent": 0,
+          "qrScan": 91,
+          "appIntentPct": "50.3",
+          "webIntentPct": "0.0",
+          "qrScanPct": "49.7"
         },
         {
           "ovseId": "urn:uidai:client:crystal-screening-services-private-limited:202605184362",
@@ -16198,14 +16059,24 @@ const BUNDLED_DATA = {
           "qrScanPct": "50.0"
         },
         {
+          "ovseId": "secureedge",
+          "total": 174,
+          "appIntent": 96,
+          "webIntent": 0,
+          "qrScan": 78,
+          "appIntentPct": "55.2",
+          "webIntentPct": "0.0",
+          "qrScanPct": "44.8"
+        },
+        {
           "ovseId": "pratiraksha",
-          "total": 170,
+          "total": 172,
           "appIntent": 86,
           "webIntent": 0,
-          "qrScan": 84,
-          "appIntentPct": "50.6",
+          "qrScan": 86,
+          "appIntentPct": "50.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "49.4"
+          "qrScanPct": "50.0"
         },
         {
           "ovseId": "urn:uidai:client:codetantra-tech-solutions-private-limited:202606124082",
@@ -16218,34 +16089,24 @@ const BUNDLED_DATA = {
           "qrScanPct": "17.9"
         },
         {
-          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
-          "total": 165,
-          "appIntent": 87,
-          "webIntent": 0,
-          "qrScan": 78,
-          "appIntentPct": "52.7",
-          "webIntentPct": "0.0",
-          "qrScanPct": "47.3"
-        },
-        {
-          "ovseId": "secureedge",
-          "total": 164,
-          "appIntent": 86,
-          "webIntent": 0,
-          "qrScan": 78,
-          "appIntentPct": "52.4",
-          "webIntentPct": "0.0",
-          "qrScanPct": "47.6"
-        },
-        {
           "ovseId": "ebitaus",
-          "total": 164,
-          "appIntent": 146,
+          "total": 166,
+          "appIntent": 148,
           "webIntent": 0,
           "qrScan": 18,
-          "appIntentPct": "89.0",
+          "appIntentPct": "89.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "11.0"
+          "qrScanPct": "10.8"
+        },
+        {
+          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+          "total": 166,
+          "appIntent": 84,
+          "webIntent": 0,
+          "qrScan": 82,
+          "appIntentPct": "50.6",
+          "webIntentPct": "0.0",
+          "qrScanPct": "49.4"
         },
         {
           "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
@@ -16268,6 +16129,16 @@ const BUNDLED_DATA = {
           "qrScanPct": "19.3"
         },
         {
+          "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
+          "total": 158,
+          "appIntent": 60,
+          "webIntent": 2,
+          "qrScan": 96,
+          "appIntentPct": "38.0",
+          "webIntentPct": "1.3",
+          "qrScanPct": "60.8"
+        },
+        {
           "ovseId": "bureauid",
           "total": 157,
           "appIntent": 0,
@@ -16278,26 +16149,6 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
-          "total": 156,
-          "appIntent": 59,
-          "webIntent": 2,
-          "qrScan": 95,
-          "appIntentPct": "37.8",
-          "webIntentPct": "1.3",
-          "qrScanPct": "60.9"
-        },
-        {
-          "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-          "total": 156,
-          "appIntent": 78,
-          "webIntent": 0,
-          "qrScan": 78,
-          "appIntentPct": "50.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "50.0"
-        },
-        {
           "ovseId": "urn:uidai:client:blue-sapphire-it-solutions-private-limited:202610086049",
           "total": 146,
           "appIntent": 38,
@@ -16306,6 +16157,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "26.0",
           "webIntentPct": "0.0",
           "qrScanPct": "74.0"
+        },
+        {
+          "ovseId": "as4",
+          "total": 144,
+          "appIntent": 34,
+          "webIntent": 0,
+          "qrScan": 110,
+          "appIntentPct": "23.6",
+          "webIntentPct": "0.0",
+          "qrScanPct": "76.4"
         },
         {
           "ovseId": "BankuIndialtd:05102026",
@@ -16319,23 +16180,13 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
-          "total": 140,
+          "total": 141,
           "appIntent": 22,
           "webIntent": 20,
-          "qrScan": 98,
-          "appIntentPct": "15.7",
-          "webIntentPct": "14.3",
-          "qrScanPct": "70.0"
-        },
-        {
-          "ovseId": "as4",
-          "total": 140,
-          "appIntent": 34,
-          "webIntent": 0,
-          "qrScan": 106,
-          "appIntentPct": "24.3",
-          "webIntentPct": "0.0",
-          "qrScanPct": "75.7"
+          "qrScan": 99,
+          "appIntentPct": "15.6",
+          "webIntentPct": "14.2",
+          "qrScanPct": "70.2"
         },
         {
           "ovseId": "urn:uidai:client:airpay-payment-services-private-limited:202608145985",
@@ -16369,13 +16220,13 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
-          "total": 132,
-          "appIntent": 8,
+          "total": 133,
+          "appIntent": 9,
           "webIntent": 62,
           "qrScan": 62,
-          "appIntentPct": "6.1",
-          "webIntentPct": "47.0",
-          "qrScanPct": "47.0"
+          "appIntentPct": "6.8",
+          "webIntentPct": "46.6",
+          "qrScanPct": "46.6"
         },
         {
           "ovseId": "dhiway",
@@ -16386,6 +16237,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "86.7",
           "webIntentPct": "0.0",
           "qrScanPct": "13.3"
+        },
+        {
+          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+          "total": 128,
+          "appIntent": 48,
+          "webIntent": 0,
+          "qrScan": 80,
+          "appIntentPct": "37.5",
+          "webIntentPct": "0.0",
+          "qrScanPct": "62.5"
         },
         {
           "ovseId": "evolvecortex",
@@ -16416,16 +16277,6 @@ const BUNDLED_DATA = {
           "appIntentPct": "58.9",
           "webIntentPct": "0.0",
           "qrScanPct": "41.1"
-        },
-        {
-          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-          "total": 111,
-          "appIntent": 32,
-          "webIntent": 0,
-          "qrScan": 79,
-          "appIntentPct": "28.8",
-          "webIntentPct": "0.0",
-          "qrScanPct": "71.2"
         },
         {
           "ovseId": "tartanhq",
@@ -16476,6 +16327,26 @@ const BUNDLED_DATA = {
           "appIntentPct": "67.7",
           "webIntentPct": "13.5",
           "qrScanPct": "18.8"
+        },
+        {
+          "ovseId": "navadhan",
+          "total": 95,
+          "appIntent": 92,
+          "webIntent": 0,
+          "qrScan": 3,
+          "appIntentPct": "96.8",
+          "webIntentPct": "0.0",
+          "qrScanPct": "3.2"
+        },
+        {
+          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "total": 94,
+          "appIntent": 89,
+          "webIntent": 0,
+          "qrScan": 5,
+          "appIntentPct": "94.7",
+          "webIntentPct": "0.0",
+          "qrScanPct": "5.3"
         },
         {
           "ovseId": "oneStack",
@@ -16548,14 +16419,14 @@ const BUNDLED_DATA = {
           "qrScanPct": "16.0"
         },
         {
-          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
           "total": 78,
-          "appIntent": 75,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "96.2",
-          "webIntentPct": "0.0",
-          "qrScanPct": "3.8"
+          "appIntent": 54,
+          "webIntent": 3,
+          "qrScan": 21,
+          "appIntentPct": "69.2",
+          "webIntentPct": "3.8",
+          "qrScanPct": "26.9"
         },
         {
           "ovseId": "urn:uidai:client:nagaland-police:202610092803",
@@ -16568,6 +16439,16 @@ const BUNDLED_DATA = {
           "qrScanPct": "19.4"
         },
         {
+          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+          "total": 69,
+          "appIntent": 30,
+          "webIntent": 3,
+          "qrScan": 36,
+          "appIntentPct": "43.5",
+          "webIntentPct": "4.3",
+          "qrScanPct": "52.2"
+        },
+        {
           "ovseId": "diovse",
           "total": 69,
           "appIntent": 0,
@@ -16576,6 +16457,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "total": 69,
+          "appIntent": 33,
+          "webIntent": 2,
+          "qrScan": 34,
+          "appIntentPct": "47.8",
+          "webIntentPct": "2.9",
+          "qrScanPct": "49.3"
         },
         {
           "ovseId": "documint",
@@ -16588,6 +16479,16 @@ const BUNDLED_DATA = {
           "qrScanPct": "1.5"
         },
         {
+          "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+          "total": 67,
+          "appIntent": 7,
+          "webIntent": 0,
+          "qrScan": 60,
+          "appIntentPct": "10.4",
+          "webIntentPct": "0.0",
+          "qrScanPct": "89.6"
+        },
+        {
           "ovseId": "urn:uidai:client:3i-consulting-private-limited:202608031319",
           "total": 66,
           "appIntent": 55,
@@ -16596,16 +16497,6 @@ const BUNDLED_DATA = {
           "appIntentPct": "83.3",
           "webIntentPct": "0.0",
           "qrScanPct": "16.7"
-        },
-        {
-          "ovseId": "navadhan",
-          "total": 66,
-          "appIntent": 63,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "95.5",
-          "webIntentPct": "0.0",
-          "qrScanPct": "4.5"
         },
         {
           "ovseId": "bfhl",
@@ -16618,14 +16509,14 @@ const BUNDLED_DATA = {
           "qrScanPct": "43.1"
         },
         {
-          "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
-          "total": 64,
-          "appIntent": 5,
+          "ovseId": "nict",
+          "total": 63,
+          "appIntent": 35,
           "webIntent": 0,
-          "qrScan": 59,
-          "appIntentPct": "7.8",
+          "qrScan": 28,
+          "appIntentPct": "55.6",
           "webIntentPct": "0.0",
-          "qrScanPct": "92.2"
+          "qrScanPct": "44.4"
         },
         {
           "ovseId": "urn:uidai:client:commissioner-esd-meeseva-telangana:202609174748",
@@ -16636,16 +16527,6 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "25.4",
           "qrScanPct": "74.6"
-        },
-        {
-          "ovseId": "nict",
-          "total": 62,
-          "appIntent": 34,
-          "webIntent": 0,
-          "qrScan": 28,
-          "appIntentPct": "54.8",
-          "webIntentPct": "0.0",
-          "qrScanPct": "45.2"
         },
         {
           "ovseId": "1a2f",
@@ -17118,24 +16999,14 @@ const BUNDLED_DATA = {
           "qrScanPct": "13.0"
         },
         {
-          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
           "total": 22,
-          "appIntent": 18,
-          "webIntent": 1,
-          "qrScan": 3,
-          "appIntentPct": "81.8",
-          "webIntentPct": "4.5",
-          "qrScanPct": "13.6"
-        },
-        {
-          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
-          "total": 22,
-          "appIntent": 16,
+          "appIntent": 0,
           "webIntent": 0,
-          "qrScan": 6,
-          "appIntentPct": "72.7",
+          "qrScan": 22,
+          "appIntentPct": "0.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "27.3"
+          "qrScanPct": "100.0"
         },
         {
           "ovseId": "urn:uidai:client:mist-it-services-private-limited:202607236224",
@@ -17146,6 +17017,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "76.2",
           "qrScanPct": "23.8"
+        },
+        {
+          "ovseId": "public",
+          "total": 20,
+          "appIntent": 0,
+          "webIntent": 0,
+          "qrScan": 20,
+          "appIntentPct": "0.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "100.0"
         },
         {
           "ovseId": "AF87538431",
@@ -17188,27 +17069,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "public",
-          "total": 18,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 18,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
           "ovseId": "urn:uidai:client:zongovita-tech-private-limited:202605220440",
-          "total": 17,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 17,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
           "total": 17,
           "appIntent": 0,
           "webIntent": 0,
@@ -17298,16 +17159,6 @@ const BUNDLED_DATA = {
           "qrScanPct": "21.4"
         },
         {
-          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
-          "total": 14,
-          "appIntent": 14,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
           "ovseId": "AF74531879",
           "total": 14,
           "appIntent": 0,
@@ -17378,6 +17229,16 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
+          "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+          "total": 14,
+          "appIntent": 12,
+          "webIntent": 0,
+          "qrScan": 2,
+          "appIntentPct": "85.7",
+          "webIntentPct": "0.0",
+          "qrScanPct": "14.3"
+        },
+        {
           "ovseId": "DEMO-CLIENT",
           "total": 13,
           "appIntent": 0,
@@ -17386,6 +17247,16 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:verismart:202612218516",
+          "total": 13,
+          "appIntent": 9,
+          "webIntent": 1,
+          "qrScan": 3,
+          "appIntentPct": "69.2",
+          "webIntentPct": "7.7",
+          "qrScanPct": "23.1"
         },
         {
           "ovseId": "AF88835766",
@@ -17938,6 +17809,16 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
+          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+          "total": 4,
+          "appIntent": 0,
+          "webIntent": 4,
+          "qrScan": 0,
+          "appIntentPct": "0.0",
+          "webIntentPct": "100.0",
+          "qrScanPct": "0.0"
+        },
+        {
           "ovseId": "dexit_ac",
           "total": 3,
           "appIntent": 0,
@@ -18056,16 +17937,6 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
-          "total": 3,
-          "appIntent": 0,
-          "webIntent": 3,
-          "qrScan": 0,
-          "appIntentPct": "0.0",
-          "webIntentPct": "100.0",
-          "qrScanPct": "0.0"
         },
         {
           "ovseId": "123456789",
@@ -18706,41 +18577,61 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+          "total": 1,
+          "appIntent": 0,
+          "webIntent": 0,
+          "qrScan": 1,
+          "appIntentPct": "0.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "100.0"
+        },
+        {
+          "ovseId": "OR44850980",
+          "total": 1,
+          "appIntent": 1,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
         }
       ]
     },
     "weekly": {
-      "total": 494444,
+      "total": 589861,
       "channelMap": {
-        "APP_INTENT": 482478,
-        "WEB_INTENT": 5643,
-        "QR_SCAN": 6323
+        "APP_INTENT": 575110,
+        "WEB_INTENT": 9096,
+        "QR_SCAN": 5655
       },
       "channelList": [
         {
           "channel": "APP_INTENT",
           "displayName": "App-to-App (App Intent)",
-          "count": 482478,
-          "pct": 97.57990793699591
-        },
-        {
-          "channel": "QR_SCAN",
-          "displayName": "Cross-Device QR (QR Scan)",
-          "count": 6323,
-          "pct": 1.278810138256304
+          "count": 575110,
+          "pct": 97.49924134669016
         },
         {
           "channel": "WEB_INTENT",
           "displayName": "Web-to-App (Web Intent)",
-          "count": 5643,
-          "pct": 1.1412819247477974
+          "count": 9096,
+          "pct": 1.5420582137147565
+        },
+        {
+          "channel": "QR_SCAN",
+          "displayName": "Cross-Device QR (QR Scan)",
+          "count": 5655,
+          "pct": 0.9587004395950911
         }
       ],
       "ovseList": [
         {
           "ovseId": "SelectiveShare",
-          "total": 450938,
-          "appIntent": 450938,
+          "total": 542808,
+          "appIntent": 542808,
           "webIntent": 0,
           "qrScan": 0,
           "appIntentPct": "100.0",
@@ -18749,8 +18640,8 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urbancompany",
-          "total": 12736,
-          "appIntent": 12736,
+          "total": 12236,
+          "appIntent": 12236,
           "webIntent": 0,
           "qrScan": 0,
           "appIntentPct": "100.0",
@@ -18759,128 +18650,148 @@ const BUNDLED_DATA = {
         },
         {
           "ovseId": "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-          "total": 4288,
-          "appIntent": 1601,
-          "webIntent": 1591,
-          "qrScan": 1096,
-          "appIntentPct": "37.3",
-          "webIntentPct": "37.1",
-          "qrScanPct": "25.6"
+          "total": 3986,
+          "appIntent": 1631,
+          "webIntent": 1767,
+          "qrScan": 588,
+          "appIntentPct": "40.9",
+          "webIntentPct": "44.3",
+          "qrScanPct": "14.8"
         },
         {
           "ovseId": "gridlines",
-          "total": 3002,
-          "appIntent": 1665,
-          "webIntent": 806,
-          "qrScan": 531,
-          "appIntentPct": "55.5",
-          "webIntentPct": "26.8",
-          "qrScanPct": "17.7"
+          "total": 2595,
+          "appIntent": 1535,
+          "webIntent": 621,
+          "qrScan": 439,
+          "appIntentPct": "59.2",
+          "webIntentPct": "23.9",
+          "qrScanPct": "16.9"
+        },
+        {
+          "ovseId": "novelpatterns",
+          "total": 2397,
+          "appIntent": 1358,
+          "webIntent": 865,
+          "qrScan": 174,
+          "appIntentPct": "56.7",
+          "webIntentPct": "36.1",
+          "qrScanPct": "7.3"
         },
         {
           "ovseId": "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
-          "total": 2832,
-          "appIntent": 2393,
+          "total": 2381,
+          "appIntent": 2004,
           "webIntent": 0,
-          "qrScan": 439,
-          "appIntentPct": "84.5",
+          "qrScan": 377,
+          "appIntentPct": "84.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "15.5"
-        },
-        {
-          "ovseId": "surepass",
-          "total": 2533,
-          "appIntent": 1874,
-          "webIntent": 1,
-          "qrScan": 658,
-          "appIntentPct": "74.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "26.0"
+          "qrScanPct": "15.8"
         },
         {
           "ovseId": "protean",
-          "total": 2202,
+          "total": 2335,
           "appIntent": 0,
-          "webIntent": 2156,
-          "qrScan": 46,
+          "webIntent": 2297,
+          "qrScan": 38,
           "appIntentPct": "0.0",
-          "webIntentPct": "97.9",
-          "qrScanPct": "2.1"
+          "webIntentPct": "98.4",
+          "qrScanPct": "1.6"
         },
         {
-          "ovseId": "tnmc",
-          "total": 2180,
-          "appIntent": 1272,
-          "webIntent": 0,
-          "qrScan": 908,
-          "appIntentPct": "58.3",
+          "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+          "total": 2287,
+          "appIntent": 1495,
+          "webIntent": 1,
+          "qrScan": 791,
+          "appIntentPct": "65.4",
           "webIntentPct": "0.0",
-          "qrScanPct": "41.7"
+          "qrScanPct": "34.6"
+        },
+        {
+          "ovseId": "surepass",
+          "total": 2175,
+          "appIntent": 1718,
+          "webIntent": 2,
+          "qrScan": 455,
+          "appIntentPct": "79.0",
+          "webIntentPct": "0.1",
+          "qrScanPct": "20.9"
         },
         {
           "ovseId": "dexit",
-          "total": 1967,
-          "appIntent": 1582,
+          "total": 2005,
+          "appIntent": 1624,
           "webIntent": 0,
-          "qrScan": 385,
-          "appIntentPct": "80.4",
+          "qrScan": 381,
+          "appIntentPct": "81.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "19.6"
+          "qrScanPct": "19.0"
         },
         {
           "ovseId": "urn:uidai:client:instantpay-india-limited:202606250788",
-          "total": 1956,
-          "appIntent": 1768,
+          "total": 1999,
+          "appIntent": 1804,
           "webIntent": 0,
-          "qrScan": 188,
-          "appIntentPct": "90.4",
+          "qrScan": 195,
+          "appIntentPct": "90.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "9.6"
+          "qrScanPct": "9.8"
+        },
+        {
+          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+          "total": 1948,
+          "appIntent": 7,
+          "webIntent": 1829,
+          "qrScan": 112,
+          "appIntentPct": "0.4",
+          "webIntentPct": "93.9",
+          "qrScanPct": "5.7"
+        },
+        {
+          "ovseId": "tnmc",
+          "total": 1899,
+          "appIntent": 1226,
+          "webIntent": 0,
+          "qrScan": 673,
+          "appIntentPct": "64.6",
+          "webIntentPct": "0.0",
+          "qrScanPct": "35.4"
+        },
+        {
+          "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+          "total": 1805,
+          "appIntent": 463,
+          "webIntent": 1188,
+          "qrScan": 154,
+          "appIntentPct": "25.7",
+          "webIntentPct": "65.8",
+          "qrScanPct": "8.5"
         },
         {
           "ovseId": "arattai",
-          "total": 1839,
-          "appIntent": 1831,
+          "total": 1759,
+          "appIntent": 1752,
           "webIntent": 0,
-          "qrScan": 8,
+          "qrScan": 7,
           "appIntentPct": "99.6",
           "webIntentPct": "0.0",
           "qrScanPct": "0.4"
         },
         {
-          "ovseId": "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-          "total": 1837,
-          "appIntent": 1267,
-          "webIntent": 0,
-          "qrScan": 570,
-          "appIntentPct": "69.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "31.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-          "total": 1030,
-          "appIntent": 272,
-          "webIntent": 675,
-          "qrScan": 83,
-          "appIntentPct": "26.4",
-          "webIntentPct": "65.5",
-          "qrScanPct": "8.1"
-        },
-        {
           "ovseId": "vsign",
-          "total": 813,
-          "appIntent": 653,
+          "total": 900,
+          "appIntent": 686,
           "webIntent": 0,
-          "qrScan": 160,
-          "appIntentPct": "80.3",
+          "qrScan": 214,
+          "appIntentPct": "76.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "19.7"
+          "qrScanPct": "23.8"
         },
         {
           "ovseId": "urn:uidai:client:hindon-mercantile-limited:202608105382",
-          "total": 523,
-          "appIntent": 522,
+          "total": 605,
+          "appIntent": 604,
           "webIntent": 0,
           "qrScan": 1,
           "appIntentPct": "99.8",
@@ -18888,129 +18799,59 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.2"
         },
         {
-          "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
-          "total": 408,
-          "appIntent": 322,
-          "webIntent": 0,
-          "qrScan": 86,
-          "appIntentPct": "78.9",
-          "webIntentPct": "0.0",
-          "qrScanPct": "21.1"
-        },
-        {
-          "ovseId": "trustt",
-          "total": 364,
-          "appIntent": 293,
-          "webIntent": 11,
-          "qrScan": 60,
-          "appIntentPct": "80.5",
-          "webIntentPct": "3.0",
-          "qrScanPct": "16.5"
-        },
-        {
           "ovseId": "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-          "total": 343,
-          "appIntent": 157,
-          "webIntent": 135,
-          "qrScan": 51,
-          "appIntentPct": "45.8",
-          "webIntentPct": "39.4",
-          "qrScanPct": "14.9"
+          "total": 438,
+          "appIntent": 249,
+          "webIntent": 102,
+          "qrScan": 87,
+          "appIntentPct": "56.8",
+          "webIntentPct": "23.3",
+          "qrScanPct": "19.9"
         },
         {
-          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
-          "total": 275,
-          "appIntent": 153,
+          "ovseId": "urn:uidai:client:punjab-school-educationboard:202608274954",
+          "total": 424,
+          "appIntent": 347,
           "webIntent": 0,
-          "qrScan": 122,
-          "appIntentPct": "55.6",
+          "qrScan": 77,
+          "appIntentPct": "81.8",
           "webIntentPct": "0.0",
-          "qrScanPct": "44.4"
+          "qrScanPct": "18.2"
         },
         {
-          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
-          "total": 240,
-          "appIntent": 176,
-          "webIntent": 0,
-          "qrScan": 64,
-          "appIntentPct": "73.3",
-          "webIntentPct": "0.0",
-          "qrScanPct": "26.7"
-        },
-        {
-          "ovseId": "novelpatterns",
-          "total": 234,
-          "appIntent": 140,
-          "webIntent": 62,
-          "qrScan": 32,
-          "appIntentPct": "59.8",
-          "webIntentPct": "26.5",
-          "qrScanPct": "13.7"
+          "ovseId": "dreamcast",
+          "total": 335,
+          "appIntent": 31,
+          "webIntent": 260,
+          "qrScan": 44,
+          "appIntentPct": "9.3",
+          "webIntentPct": "77.6",
+          "qrScanPct": "13.1"
         },
         {
           "ovseId": "(Blank / Unknown)",
-          "total": 226,
+          "total": 312,
           "appIntent": 0,
           "webIntent": 0,
-          "qrScan": 226,
+          "qrScan": 312,
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "procam",
-          "total": 188,
-          "appIntent": 93,
-          "webIntent": 0,
-          "qrScan": 95,
-          "appIntentPct": "49.5",
-          "webIntentPct": "0.0",
-          "qrScanPct": "50.5"
+          "ovseId": "trustt",
+          "total": 296,
+          "appIntent": 239,
+          "webIntent": 20,
+          "qrScan": 37,
+          "appIntentPct": "80.7",
+          "webIntentPct": "6.8",
+          "qrScanPct": "12.5"
         },
         {
-          "ovseId": "dreamcast",
-          "total": 136,
-          "appIntent": 7,
-          "webIntent": 44,
-          "qrScan": 85,
-          "appIntentPct": "5.1",
-          "webIntentPct": "32.4",
-          "qrScanPct": "62.5"
-        },
-        {
-          "ovseId": "cisf",
-          "total": 110,
-          "appIntent": 81,
-          "webIntent": 0,
-          "qrScan": 29,
-          "appIntentPct": "73.6",
-          "webIntentPct": "0.0",
-          "qrScanPct": "26.4"
-        },
-        {
-          "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
-          "total": 92,
-          "appIntent": 53,
-          "webIntent": 0,
-          "qrScan": 39,
-          "appIntentPct": "57.6",
-          "webIntentPct": "0.0",
-          "qrScanPct": "42.4"
-        },
-        {
-          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
-          "total": 86,
-          "appIntent": 36,
-          "webIntent": 48,
-          "qrScan": 2,
-          "appIntentPct": "41.9",
-          "webIntentPct": "55.8",
-          "qrScanPct": "2.3"
-        },
-        {
-          "ovseId": "urn:uidai:client:paynearby:08092026",
-          "total": 80,
-          "appIntent": 80,
+          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "total": 265,
+          "appIntent": 265,
           "webIntent": 0,
           "qrScan": 0,
           "appIntentPct": "100.0",
@@ -19018,124 +18859,164 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "truscholar",
-          "total": 76,
-          "appIntent": 74,
+          "ovseId": "urn:uidai:client:dc-office-tawang:202606230797",
+          "total": 221,
+          "appIntent": 111,
           "webIntent": 0,
-          "qrScan": 2,
-          "appIntentPct": "97.4",
+          "qrScan": 110,
+          "appIntentPct": "50.2",
           "webIntentPct": "0.0",
-          "qrScanPct": "2.6"
+          "qrScanPct": "49.8"
         },
         {
-          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
-          "total": 74,
-          "appIntent": 65,
+          "ovseId": "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+          "total": 214,
+          "appIntent": 158,
           "webIntent": 0,
-          "qrScan": 9,
-          "appIntentPct": "87.8",
+          "qrScan": 56,
+          "appIntentPct": "73.8",
           "webIntentPct": "0.0",
-          "qrScanPct": "12.2"
+          "qrScanPct": "26.2"
         },
         {
           "ovseId": "000",
-          "total": 56,
-          "appIntent": 43,
+          "total": 135,
+          "appIntent": 112,
           "webIntent": 0,
-          "qrScan": 13,
-          "appIntentPct": "76.8",
+          "qrScan": 23,
+          "appIntentPct": "83.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "23.2"
+          "qrScanPct": "17.0"
+        },
+        {
+          "ovseId": "cisf",
+          "total": 117,
+          "appIntent": 108,
+          "webIntent": 0,
+          "qrScan": 9,
+          "appIntentPct": "92.3",
+          "webIntentPct": "0.0",
+          "qrScanPct": "7.7"
+        },
+        {
+          "ovseId": "procam",
+          "total": 91,
+          "appIntent": 64,
+          "webIntent": 0,
+          "qrScan": 27,
+          "appIntentPct": "70.3",
+          "webIntentPct": "0.0",
+          "qrScanPct": "29.7"
+        },
+        {
+          "ovseId": "urn:uidai:client:rocketry-box-private-limited:202612227832",
+          "total": 78,
+          "appIntent": 54,
+          "webIntent": 3,
+          "qrScan": 21,
+          "appIntentPct": "69.2",
+          "webIntentPct": "3.8",
+          "qrScanPct": "26.9"
+        },
+        {
+          "ovseId": "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+          "total": 62,
+          "appIntent": 8,
+          "webIntent": 50,
+          "qrScan": 4,
+          "appIntentPct": "12.9",
+          "webIntentPct": "80.6",
+          "qrScanPct": "6.5"
+        },
+        {
+          "ovseId": "truscholar",
+          "total": 57,
+          "appIntent": 57,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+          "total": 57,
+          "appIntent": 2,
+          "webIntent": 41,
+          "qrScan": 14,
+          "appIntentPct": "3.5",
+          "webIntentPct": "71.9",
+          "qrScanPct": "24.6"
         },
         {
           "ovseId": "entityiq",
           "total": 51,
-          "appIntent": 1,
+          "appIntent": 15,
           "webIntent": 0,
-          "qrScan": 50,
-          "appIntentPct": "2.0",
+          "qrScan": 36,
+          "appIntentPct": "29.4",
           "webIntentPct": "0.0",
-          "qrScanPct": "98.0"
+          "qrScanPct": "70.6"
         },
         {
-          "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
-          "total": 43,
-          "appIntent": 35,
-          "webIntent": 0,
-          "qrScan": 8,
-          "appIntentPct": "81.4",
-          "webIntentPct": "0.0",
-          "qrScanPct": "18.6"
+          "ovseId": "isolve",
+          "total": 48,
+          "appIntent": 31,
+          "webIntent": 12,
+          "qrScan": 5,
+          "appIntentPct": "64.6",
+          "webIntentPct": "25.0",
+          "qrScanPct": "10.4"
         },
         {
-          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
-          "total": 43,
-          "appIntent": 13,
-          "webIntent": 0,
+          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+          "total": 47,
+          "appIntent": 14,
+          "webIntent": 3,
           "qrScan": 30,
-          "appIntentPct": "30.2",
-          "webIntentPct": "0.0",
-          "qrScanPct": "69.8"
+          "appIntentPct": "29.8",
+          "webIntentPct": "6.4",
+          "qrScanPct": "63.8"
         },
         {
-          "ovseId": "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
-          "total": 43,
-          "appIntent": 1,
-          "webIntent": 31,
-          "qrScan": 11,
-          "appIntentPct": "2.3",
-          "webIntentPct": "72.1",
-          "qrScanPct": "25.6"
+          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "total": 47,
+          "appIntent": 15,
+          "webIntent": 1,
+          "qrScan": 31,
+          "appIntentPct": "31.9",
+          "webIntentPct": "2.1",
+          "qrScanPct": "66.0"
         },
         {
           "ovseId": "ooru_digital",
-          "total": 42,
-          "appIntent": 3,
-          "webIntent": 2,
-          "qrScan": 37,
-          "appIntentPct": "7.1",
-          "webIntentPct": "4.8",
-          "qrScanPct": "88.1"
-        },
-        {
-          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
-          "total": 40,
-          "appIntent": 18,
-          "webIntent": 5,
+          "total": 33,
+          "appIntent": 16,
+          "webIntent": 0,
           "qrScan": 17,
-          "appIntentPct": "45.0",
-          "webIntentPct": "12.5",
-          "qrScanPct": "42.5"
+          "appIntentPct": "48.5",
+          "webIntentPct": "0.0",
+          "qrScanPct": "51.5"
         },
         {
           "ovseId": "navadhan",
-          "total": 38,
-          "appIntent": 37,
+          "total": 29,
+          "appIntent": 29,
           "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "97.4",
+          "qrScan": 0,
+          "appIntentPct": "100.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "2.6"
+          "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:vahi-technologies-private-limited:202610309233",
-          "total": 27,
-          "appIntent": 11,
-          "webIntent": 15,
-          "qrScan": 1,
-          "appIntentPct": "40.7",
-          "webIntentPct": "55.6",
-          "qrScanPct": "3.7"
-        },
-        {
-          "ovseId": "secureedge",
-          "total": 25,
-          "appIntent": 18,
-          "webIntent": 0,
-          "qrScan": 7,
-          "appIntentPct": "72.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "28.0"
+          "ovseId": "urn:uidai:client:hp-marketing-board:202611045503",
+          "total": 24,
+          "appIntent": 0,
+          "webIntent": 4,
+          "qrScan": 20,
+          "appIntentPct": "0.0",
+          "webIntentPct": "16.7",
+          "qrScanPct": "83.3"
         },
         {
           "ovseId": "urn:uidai:client:v-p-software-private-limited:202611103659",
@@ -19148,67 +19029,57 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "ebitaus",
-          "total": 22,
-          "appIntent": 19,
+          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "total": 23,
+          "appIntent": 10,
           "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "86.4",
+          "qrScan": 13,
+          "appIntentPct": "43.5",
           "webIntentPct": "0.0",
-          "qrScanPct": "13.6"
+          "qrScanPct": "56.5"
         },
         {
-          "ovseId": "isolve",
-          "total": 21,
-          "appIntent": 14,
-          "webIntent": 2,
-          "qrScan": 5,
-          "appIntentPct": "66.7",
-          "webIntentPct": "9.5",
-          "qrScanPct": "23.8"
-        },
-        {
-          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
-          "total": 17,
-          "appIntent": 0,
+          "ovseId": "transaction_analysts",
+          "total": 23,
+          "appIntent": 21,
           "webIntent": 0,
-          "qrScan": 17,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "digitapai",
-          "total": 16,
-          "appIntent": 0,
-          "webIntent": 14,
           "qrScan": 2,
-          "appIntentPct": "0.0",
-          "webIntentPct": "87.5",
+          "appIntentPct": "91.3",
+          "webIntentPct": "0.0",
+          "qrScanPct": "8.7"
+        },
+        {
+          "ovseId": "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+          "total": 17,
+          "appIntent": 16,
+          "webIntent": 0,
+          "qrScan": 1,
+          "appIntentPct": "94.1",
+          "webIntentPct": "0.0",
+          "qrScanPct": "5.9"
+        },
+        {
+          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "total": 16,
+          "appIntent": 14,
+          "webIntent": 0,
+          "qrScan": 2,
+          "appIntentPct": "87.5",
+          "webIntentPct": "0.0",
           "qrScanPct": "12.5"
         },
         {
-          "ovseId": "frslabs",
+          "ovseId": "tspolice",
           "total": 15,
           "appIntent": 0,
-          "webIntent": 13,
-          "qrScan": 2,
-          "appIntentPct": "0.0",
-          "webIntentPct": "86.7",
-          "qrScanPct": "13.3"
-        },
-        {
-          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
-          "total": 15,
-          "appIntent": 11,
-          "webIntent": 0,
+          "webIntent": 11,
           "qrScan": 4,
-          "appIntentPct": "73.3",
-          "webIntentPct": "0.0",
+          "appIntentPct": "0.0",
+          "webIntentPct": "73.3",
           "qrScanPct": "26.7"
         },
         {
-          "ovseId": "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+          "ovseId": "rjil",
           "total": 14,
           "appIntent": 14,
           "webIntent": 0,
@@ -19218,47 +19089,77 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+          "ovseId": "pathikgp",
           "total": 14,
-          "appIntent": 8,
+          "appIntent": 6,
           "webIntent": 0,
-          "qrScan": 6,
-          "appIntentPct": "57.1",
+          "qrScan": 8,
+          "appIntentPct": "42.9",
           "webIntentPct": "0.0",
-          "qrScanPct": "42.9"
+          "qrScanPct": "57.1"
         },
         {
-          "ovseId": "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+          "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
           "total": 14,
-          "appIntent": 0,
-          "webIntent": 14,
+          "appIntent": 8,
+          "webIntent": 2,
+          "qrScan": 4,
+          "appIntentPct": "57.1",
+          "webIntentPct": "14.3",
+          "qrScanPct": "28.6"
+        },
+        {
+          "ovseId": "urn:uidai:client:moneyview-limited:202611261357",
+          "total": 14,
+          "appIntent": 12,
+          "webIntent": 0,
+          "qrScan": 2,
+          "appIntentPct": "85.7",
+          "webIntentPct": "0.0",
+          "qrScanPct": "14.3"
+        },
+        {
+          "ovseId": "urn:uidai:client:verismart:202612218516",
+          "total": 13,
+          "appIntent": 9,
+          "webIntent": 1,
+          "qrScan": 3,
+          "appIntentPct": "69.2",
+          "webIntentPct": "7.7",
+          "qrScanPct": "23.1"
+        },
+        {
+          "ovseId": "urn:uidai:client:paynearby:08092026",
+          "total": 13,
+          "appIntent": 13,
+          "webIntent": 0,
           "qrScan": 0,
-          "appIntentPct": "0.0",
-          "webIntentPct": "100.0",
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
           "qrScanPct": "0.0"
         },
         {
           "ovseId": "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
-          "total": 14,
-          "appIntent": 7,
-          "webIntent": 0,
-          "qrScan": 7,
-          "appIntentPct": "50.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "50.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
           "total": 13,
-          "appIntent": 7,
-          "webIntent": 2,
-          "qrScan": 4,
-          "appIntentPct": "53.8",
-          "webIntentPct": "15.4",
-          "qrScanPct": "30.8"
+          "appIntent": 8,
+          "webIntent": 0,
+          "qrScan": 5,
+          "appIntentPct": "61.5",
+          "webIntentPct": "0.0",
+          "qrScanPct": "38.5"
         },
         {
-          "ovseId": "urn:uidai:client:trinav-spacetech-private-limited:202612181213",
+          "ovseId": "urn:uidai:client:centre-for-good-governance:202609037683",
+          "total": 12,
+          "appIntent": 12,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:jharkhand-police:202611264416",
           "total": 11,
           "appIntent": 0,
           "webIntent": 0,
@@ -19268,77 +19169,37 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "urn:uidai:client:quagga-tech-private-limited:202609242445",
+          "ovseId": "secureedge",
           "total": 10,
-          "appIntent": 7,
-          "webIntent": 1,
-          "qrScan": 2,
-          "appIntentPct": "70.0",
-          "webIntentPct": "10.0",
-          "qrScanPct": "20.0"
-        },
-        {
-          "ovseId": "202611261268",
-          "total": 9,
-          "appIntent": 0,
+          "appIntent": 10,
           "webIntent": 0,
-          "qrScan": 9,
-          "appIntentPct": "0.0",
+          "qrScan": 0,
+          "appIntentPct": "100.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
+          "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:infillion-global-private-limited:202611261268",
+          "ovseId": "apiclub",
           "total": 9,
-          "appIntent": 0,
+          "appIntent": 5,
           "webIntent": 0,
-          "qrScan": 9,
-          "appIntentPct": "0.0",
+          "qrScan": 4,
+          "appIntentPct": "55.6",
           "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
+          "qrScanPct": "44.4"
         },
         {
-          "ovseId": "urn:uidai:client:inferalgo-private-limited:202607177737",
-          "total": 9,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 9,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "decentro",
-          "total": 9,
-          "appIntent": 7,
-          "webIntent": 0,
-          "qrScan": 2,
-          "appIntentPct": "77.8",
-          "webIntentPct": "0.0",
-          "qrScanPct": "22.2"
-        },
-        {
-          "ovseId": "bfhl",
+          "ovseId": "urn:uidai:client:directorate-of-land-records:202607304388",
           "total": 8,
-          "appIntent": 0,
+          "appIntent": 8,
           "webIntent": 0,
-          "qrScan": 8,
-          "appIntentPct": "0.0",
+          "qrScan": 0,
+          "appIntentPct": "100.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
+          "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
-          "total": 8,
-          "appIntent": 6,
-          "webIntent": 0,
-          "qrScan": 2,
-          "appIntentPct": "75.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "25.0"
-        },
-        {
-          "ovseId": "evaluit",
+          "ovseId": "bioenable",
           "total": 8,
           "appIntent": 2,
           "webIntent": 0,
@@ -19348,57 +19209,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "75.0"
         },
         {
-          "ovseId": "tspolice",
-          "total": 8,
-          "appIntent": 0,
-          "webIntent": 7,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "87.5",
-          "qrScanPct": "12.5"
-        },
-        {
-          "ovseId": "mantra",
-          "total": 8,
-          "appIntent": 7,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "87.5",
-          "webIntentPct": "0.0",
-          "qrScanPct": "12.5"
-        },
-        {
-          "ovseId": "1a2f",
-          "total": 7,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 7,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:infoque-solution-(opc)-private-limited:202606124435",
-          "total": 7,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 7,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "perfios",
-          "total": 7,
-          "appIntent": 5,
-          "webIntent": 0,
-          "qrScan": 2,
-          "appIntentPct": "71.4",
-          "webIntentPct": "0.0",
-          "qrScanPct": "28.6"
-        },
-        {
-          "ovseId": "urn:uidai:client:sahana-system-limited:202610095399",
+          "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
           "total": 7,
           "appIntent": 7,
           "webIntent": 0,
@@ -19408,17 +19219,27 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "transaction_analysts",
-          "total": 6,
-          "appIntent": 5,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "83.3",
-          "webIntentPct": "0.0",
-          "qrScanPct": "16.7"
+          "ovseId": "digio",
+          "total": 7,
+          "appIntent": 4,
+          "webIntent": 1,
+          "qrScan": 2,
+          "appIntentPct": "57.1",
+          "webIntentPct": "14.3",
+          "qrScanPct": "28.6"
         },
         {
-          "ovseId": "202611177252",
+          "ovseId": "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+          "total": 6,
+          "appIntent": 6,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
           "total": 5,
           "appIntent": 5,
           "webIntent": 0,
@@ -19428,7 +19249,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "TESTONLY",
+          "ovseId": "baldortpl",
           "total": 5,
           "appIntent": 0,
           "webIntent": 0,
@@ -19448,68 +19269,38 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
+          "ovseId": "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
           "total": 5,
-          "appIntent": 4,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "80.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "20.0"
-        },
-        {
-          "ovseId": "apiclub",
-          "total": 5,
-          "appIntent": 2,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "40.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "60.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:payinstacard-private-limited:202610269296",
-          "total": 5,
-          "appIntent": 2,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "40.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "60.0"
-        },
-        {
-          "ovseId": "signzytech",
-          "total": 4,
-          "appIntent": 4,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:vidal-healthcare-services-private-limited:202611048980",
-          "total": 4,
           "appIntent": 0,
           "webIntent": 0,
-          "qrScan": 4,
+          "qrScan": 5,
           "appIntentPct": "0.0",
           "webIntentPct": "0.0",
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "urn:uidai:client:yanolja-cloud-solution-private-limited:202611034581",
+          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
           "total": 4,
-          "appIntent": 4,
-          "webIntent": 0,
+          "appIntent": 0,
+          "webIntent": 4,
           "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
+          "appIntentPct": "0.0",
+          "webIntentPct": "100.0",
           "qrScanPct": "0.0"
         },
         {
           "ovseId": "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
           "total": 4,
+          "appIntent": 2,
+          "webIntent": 0,
+          "qrScan": 2,
+          "appIntentPct": "50.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "50.0"
+        },
+        {
+          "ovseId": "as4",
+          "total": 4,
           "appIntent": 0,
           "webIntent": 0,
           "qrScan": 4,
@@ -19518,47 +19309,37 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "nict",
-          "total": 4,
+          "ovseId": "mantra",
+          "total": 3,
           "appIntent": 3,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
+          "total": 3,
+          "appIntent": 2,
           "webIntent": 0,
           "qrScan": 1,
-          "appIntentPct": "75.0",
+          "appIntentPct": "66.7",
           "webIntentPct": "0.0",
-          "qrScanPct": "25.0"
+          "qrScanPct": "33.3"
         },
         {
-          "ovseId": "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+          "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
           "total": 3,
-          "appIntent": 3,
+          "appIntent": 2,
           "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
+          "qrScan": 1,
+          "appIntentPct": "66.7",
           "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
+          "qrScanPct": "33.3"
         },
         {
-          "ovseId": "vidal",
-          "total": 3,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "digio",
-          "total": 3,
-          "appIntent": 3,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+          "ovseId": "digitapai",
           "total": 3,
           "appIntent": 0,
           "webIntent": 3,
@@ -19566,26 +19347,6 @@ const BUNDLED_DATA = {
           "appIntentPct": "0.0",
           "webIntentPct": "100.0",
           "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "sber",
-          "total": 3,
-          "appIntent": 1,
-          "webIntent": 0,
-          "qrScan": 2,
-          "appIntentPct": "33.3",
-          "webIntentPct": "0.0",
-          "qrScanPct": "66.7"
-        },
-        {
-          "ovseId": "urn:uidai:client:special-branch,-bihar-police:202610163901",
-          "total": 3,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 3,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
         },
         {
           "ovseId": "public",
@@ -19598,7 +19359,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "275577371119",
+          "ovseId": "ebitaus",
           "total": 2,
           "appIntent": 2,
           "webIntent": 0,
@@ -19608,7 +19369,17 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "${UIDAI_CLIENT_ID}",
+          "ovseId": "trackwizz",
+          "total": 2,
+          "appIntent": 0,
+          "webIntent": 2,
+          "qrScan": 0,
+          "appIntentPct": "0.0",
+          "webIntentPct": "100.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "pratiraksha",
           "total": 2,
           "appIntent": 0,
           "webIntent": 0,
@@ -19618,7 +19389,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "sandboxuidai",
+          "ovseId": "perfios",
           "total": 2,
           "appIntent": 2,
           "webIntent": 0,
@@ -19628,137 +19399,17 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+          "ovseId": "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
           "total": 2,
-          "appIntent": 2,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:sarmar-infotech-private-limited:202610163615",
-          "total": 2,
-          "appIntent": 2,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "urn:uidai:client:qboid-iotech-private-limited:202606172076",
-          "total": 2,
-          "appIntent": 2,
-          "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "AF70074650",
-          "total": 1,
           "appIntent": 1,
           "webIntent": 0,
-          "qrScan": 0,
-          "appIntentPct": "100.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "0.0"
-        },
-        {
-          "ovseId": "Pending",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
           "qrScan": 1,
-          "appIntentPct": "0.0",
+          "appIntentPct": "50.0",
           "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
+          "qrScanPct": "50.0"
         },
         {
-          "ovseId": "YOUR_CLIENT_ID_HERE",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "0000",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "VHC",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "VHMEDCARE",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "VIDAL",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "aadhaar_ovse_syaIxIqhxGLZdLMiFTdu",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "vhspl",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "vidal-healthcare-services-private-limited",
-          "total": 1,
-          "appIntent": 0,
-          "webIntent": 0,
-          "qrScan": 1,
-          "appIntentPct": "0.0",
-          "webIntentPct": "0.0",
-          "qrScanPct": "100.0"
-        },
-        {
-          "ovseId": "vidal-healthcare-services-private-limited:202611048980",
+          "ovseId": "urn:uidai:client:salcare-systems-private-limited:202611064150",
           "total": 1,
           "appIntent": 0,
           "webIntent": 0,
@@ -19778,7 +19429,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+          "ovseId": "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
           "total": 1,
           "appIntent": 0,
           "webIntent": 0,
@@ -19788,7 +19439,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "urn:uidai:client:inverix-innovations-private-limited:202607131364",
+          "ovseId": "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
           "total": 1,
           "appIntent": 0,
           "webIntent": 0,
@@ -19798,7 +19449,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "100.0"
         },
         {
-          "ovseId": "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+          "ovseId": "OR44850980",
           "total": 1,
           "appIntent": 1,
           "webIntent": 0,
@@ -19808,7 +19459,7 @@ const BUNDLED_DATA = {
           "qrScanPct": "0.0"
         },
         {
-          "ovseId": "urn:uidai:client:yars-enterprises-private-limited:202608051108",
+          "ovseId": "sber",
           "total": 1,
           "appIntent": 1,
           "webIntent": 0,
@@ -19826,6 +19477,76 @@ const BUNDLED_DATA = {
           "appIntentPct": "100.0",
           "webIntentPct": "0.0",
           "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "sandboxuidai",
+          "total": 1,
+          "appIntent": 1,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "decentro",
+          "total": 1,
+          "appIntent": 0,
+          "webIntent": 0,
+          "qrScan": 1,
+          "appIntentPct": "0.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "100.0"
+        },
+        {
+          "ovseId": "bel",
+          "total": 1,
+          "appIntent": 0,
+          "webIntent": 1,
+          "qrScan": 0,
+          "appIntentPct": "0.0",
+          "webIntentPct": "100.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "nict",
+          "total": 1,
+          "appIntent": 1,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:kolkata-police:202608142816",
+          "total": 1,
+          "appIntent": 1,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "signzytech",
+          "total": 1,
+          "appIntent": 1,
+          "webIntent": 0,
+          "qrScan": 0,
+          "appIntentPct": "100.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "0.0"
+        },
+        {
+          "ovseId": "urn:uidai:client:perigeon-software-private-limited:202606041974",
+          "total": 1,
+          "appIntent": 0,
+          "webIntent": 0,
+          "qrScan": 1,
+          "appIntentPct": "0.0",
+          "webIntentPct": "0.0",
+          "qrScanPct": "100.0"
         }
       ]
     },
@@ -19833,52 +19554,36 @@ const BUNDLED_DATA = {
       {
         "channel": "APP_INTENT",
         "displayName": "App-to-App (App Intent)",
-        "overallCount": 8292401,
-        "overallPct": "91.60",
-        "weeklyCount": 482478,
-        "weeklyPct": "97.58",
-        "weeklyShareOfLifetime": "5.82",
-        "pctPointDelta": "5.98"
+        "overallCount": 8711559,
+        "overallPct": "91.85",
+        "weeklyCount": 575110,
+        "weeklyPct": "97.50",
+        "weeklyShareOfLifetime": "6.60",
+        "pctPointDelta": "5.65"
       },
       {
         "channel": "QR_SCAN",
         "displayName": "Cross-Device QR (QR Scan)",
-        "overallCount": 652050,
-        "overallPct": "7.20",
-        "weeklyCount": 6323,
-        "weeklyPct": "1.28",
-        "weeklyShareOfLifetime": "0.97",
-        "pctPointDelta": "-5.92"
+        "overallCount": 656707,
+        "overallPct": "6.92",
+        "weeklyCount": 5655,
+        "weeklyPct": "0.96",
+        "weeklyShareOfLifetime": "0.86",
+        "pctPointDelta": "-5.97"
       },
       {
         "channel": "WEB_INTENT",
         "displayName": "Web-to-App (Web Intent)",
-        "overallCount": 108290,
-        "overallPct": "1.20",
-        "weeklyCount": 5643,
-        "weeklyPct": "1.14",
-        "weeklyShareOfLifetime": "5.21",
-        "pctPointDelta": "-0.05"
+        "overallCount": 115917,
+        "overallPct": "1.22",
+        "weeklyCount": 9096,
+        "weeklyPct": "1.54",
+        "weeklyShareOfLifetime": "7.85",
+        "pctPointDelta": "0.32"
       }
     ]
   },
   "dailyTrend": [
-    {
-      "date": "28/11/2026",
-      "total": 25289
-    },
-    {
-      "date": "29/11/2026",
-      "total": 21055
-    },
-    {
-      "date": "30/11/2026",
-      "total": 28320
-    },
-    {
-      "date": "1/12/2026",
-      "total": 28797
-    },
     {
       "date": "2/12/2026",
       "total": 28028
@@ -19973,15 +19678,31 @@ const BUNDLED_DATA = {
     },
     {
       "date": "25/12/2026",
-      "total": 68670
+      "total": 68671
     },
     {
       "date": "26/12/2026",
-      "total": 71869
+      "total": 72075
     },
     {
       "date": "27/12/2026",
-      "total": 17880
+      "total": 70815
+    },
+    {
+      "date": "28/12/2026",
+      "total": 80818
+    },
+    {
+      "date": "29/12/2026",
+      "total": 95970
+    },
+    {
+      "date": "30/12/2026",
+      "total": 108710
+    },
+    {
+      "date": "31/12/2026",
+      "total": 92802
     }
   ],
   "monthlyTrend": [
@@ -20216,25 +19937,25 @@ const BUNDLED_DATA = {
     {
       "monthKey": "2026-12",
       "label": "Dec 2026",
-      "totalTx": 1307850,
-      "successTx": 1223588,
-      "failureTx": 84262,
-      "errorCount": 84286,
+      "totalTx": 1739292,
+      "successTx": 1638111,
+      "failureTx": 101181,
+      "errorCount": 101207,
       "errorCategories": {
-        "Cryptographic / Security Error": 21072,
-        "User Consent Denial": 29758,
-        "Biometric Face Auth Failure": 25142,
-        "Network / Connectivity Timeout": 8161,
-        "System / Payload Processing": 129,
-        "Generic Timeout / Client Drop": 24
+        "Cryptographic / Security Error": 24619,
+        "User Consent Denial": 36917,
+        "Biometric Face Auth Failure": 30086,
+        "Network / Connectivity Timeout": 9412,
+        "System / Payload Processing": 147,
+        "Generic Timeout / Client Drop": 26
       },
-      "appIntent": 1253472,
-      "webIntent": 24687,
-      "qrScan": 29691,
-      "activeEntities": 122,
-      "successRate": 93.56,
-      "failureRate": 6.44,
-      "errorRate": 6.44
+      "appIntent": 1672630,
+      "webIntent": 32314,
+      "qrScan": 34348,
+      "activeEntities": 127,
+      "successRate": 94.18,
+      "failureRate": 5.82,
+      "errorRate": 5.82
     }
   ],
   "rawRecords": [
@@ -20245,6 +19966,30 @@ const BUNDLED_DATA = {
       "n",
       "APP_INTENT",
       159134
+    ],
+    [
+      "",
+      "SelectiveShare",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      98695
+    ],
+    [
+      "",
+      "SelectiveShare",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      87514
+    ],
+    [
+      "",
+      "SelectiveShare",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      84630
     ],
     [
       "",
@@ -20289,6 +20034,14 @@ const BUNDLED_DATA = {
     [
       "",
       "SelectiveShare",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      72664
+    ],
+    [
+      "",
+      "SelectiveShare",
       "20/12/2026",
       "y",
       "APP_INTENT",
@@ -20304,6 +20057,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "SelectiveShare",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      67746
+    ],
+    [
+      "",
       "tspolice",
       "16/9/2026",
       "y",
@@ -20316,7 +20077,7 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "y",
       "APP_INTENT",
-      66682
+      66878
     ],
     [
       "",
@@ -20332,7 +20093,7 @@ const BUNDLED_DATA = {
       "25/12/2026",
       "y",
       "APP_INTENT",
-      64662
+      64663
     ],
     [
       "SDJWT_CALLBACK_NETWORK_ERROR",
@@ -22045,14 +21806,6 @@ const BUNDLED_DATA = {
       "y",
       "APP_INTENT",
       17545
-    ],
-    [
-      "",
-      "SelectiveShare",
-      "27/12/2026",
-      "y",
-      "APP_INTENT",
-      17227
     ],
     [
       "",
@@ -24801,6 +24554,14 @@ const BUNDLED_DATA = {
     [
       "",
       "urbancompany",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1314
+    ],
+    [
+      "",
+      "urbancompany",
       "22/12/2026",
       "y",
       "APP_INTENT",
@@ -24973,6 +24734,14 @@ const BUNDLED_DATA = {
       "y",
       "APP_INTENT",
       1255
+    ],
+    [
+      "",
+      "urbancompany",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      1253
     ],
     [
       "",
@@ -25162,6 +24931,14 @@ const BUNDLED_DATA = {
       "",
       "urbancompany",
       "24/12/2026",
+      "y",
+      "APP_INTENT",
+      1142
+    ],
+    [
+      "",
+      "urbancompany",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       1142
@@ -26185,6 +25962,14 @@ const BUNDLED_DATA = {
     [
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      792
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urbancompany",
       "15/9/2026",
       "n",
       "APP_INTENT",
@@ -26360,6 +26145,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "urbancompany",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      747
+    ],
+    [
+      "",
       "protean",
       "12/10/2026",
       "y",
@@ -26442,6 +26235,14 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "tspolice",
       "6/9/2026",
+      "n",
+      "APP_INTENT",
+      721
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urbancompany",
+      "30/12/2026",
       "n",
       "APP_INTENT",
       721
@@ -26548,6 +26349,14 @@ const BUNDLED_DATA = {
       "20/8/2026",
       "n",
       "QR_SCAN",
+      697
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
       697
     ],
     [
@@ -27303,6 +27112,14 @@ const BUNDLED_DATA = {
       545
     ],
     [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      543
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
       "8/9/2026",
@@ -27572,6 +27389,14 @@ const BUNDLED_DATA = {
       "8/9/2026",
       "n",
       "QR_SCAN",
+      500
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urbancompany",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
       500
     ],
     [
@@ -28034,6 +27859,14 @@ const BUNDLED_DATA = {
       "",
       "protean",
       "15/12/2026",
+      "y",
+      "WEB_INTENT",
+      454
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       454
@@ -28679,6 +28512,14 @@ const BUNDLED_DATA = {
       401
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      401
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
       "4/9/2026",
@@ -28961,6 +28802,14 @@ const BUNDLED_DATA = {
     [
       "",
       "protean",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      381
+    ],
+    [
+      "",
+      "protean",
       "21/12/2026",
       "y",
       "WEB_INTENT",
@@ -29132,6 +28981,14 @@ const BUNDLED_DATA = {
       "14/10/2026",
       "n",
       "APP_INTENT",
+      370
+    ],
+    [
+      "",
+      "protean",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
       370
     ],
     [
@@ -29351,6 +29208,14 @@ const BUNDLED_DATA = {
       356
     ],
     [
+      "",
+      "gridlines",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      356
+    ],
+    [
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "tspolice",
       "1/9/2026",
@@ -29488,6 +29353,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "protean",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      349
+    ],
+    [
+      "",
       "urbancompany",
       "21/6/2026",
       "y",
@@ -29612,6 +29485,14 @@ const BUNDLED_DATA = {
       "6/9/2026",
       "y",
       "APP_INTENT",
+      339
+    ],
+    [
+      "",
+      "protean",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
       339
     ],
     [
@@ -29797,6 +29678,14 @@ const BUNDLED_DATA = {
       "n",
       "APP_INTENT",
       332
+    ],
+    [
+      "",
+      "novelpatterns",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      331
     ],
     [
       "SDJWT_FACEAUTH_FAILED_731",
@@ -30383,6 +30272,14 @@ const BUNDLED_DATA = {
       297
     ],
     [
+      "",
+      "protean",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
+      297
+    ],
+    [
       "0",
       "0",
       "25/5/2026",
@@ -30434,6 +30331,14 @@ const BUNDLED_DATA = {
       "SDJWT_SIGN_VALIDATION_FAILED",
       "urbancompany",
       "18/12/2026",
+      "n",
+      "APP_INTENT",
+      294
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "31/12/2026",
       "n",
       "APP_INTENT",
       294
@@ -30722,6 +30627,14 @@ const BUNDLED_DATA = {
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
       "11/10/2026",
+      "n",
+      "APP_INTENT",
+      278
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urbancompany",
+      "30/12/2026",
       "n",
       "APP_INTENT",
       278
@@ -31047,6 +30960,14 @@ const BUNDLED_DATA = {
       265
     ],
     [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      265
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
       "urbancompany",
       "1/7/2026",
@@ -31360,6 +31281,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "surepass",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      253
+    ],
+    [
+      "",
       "tnmc",
       "29/7/2026",
       "y",
@@ -31647,6 +31576,14 @@ const BUNDLED_DATA = {
       243
     ],
     [
+      "",
+      "urbancompany",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      243
+    ],
+    [
       "731",
       "urbancompany",
       "26/6/2026",
@@ -31895,6 +31832,14 @@ const BUNDLED_DATA = {
       237
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      236
+    ],
+    [
       "",
       "gridlines",
       "29/6/2026",
@@ -32087,6 +32032,14 @@ const BUNDLED_DATA = {
       231
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      231
+    ],
+    [
       "",
       "procam",
       "2/8/2026",
@@ -32199,6 +32152,14 @@ const BUNDLED_DATA = {
       229
     ],
     [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      229
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "18/11/2026",
@@ -32228,6 +32189,14 @@ const BUNDLED_DATA = {
       "3/11/2026",
       "n",
       "APP_INTENT",
+      227
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       227
     ],
     [
@@ -32466,6 +32435,14 @@ const BUNDLED_DATA = {
       "",
       "dexit",
       "8/12/2026",
+      "y",
+      "APP_INTENT",
+      220
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       220
@@ -33095,6 +33072,14 @@ const BUNDLED_DATA = {
       210
     ],
     [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      210
+    ],
+    [
       "INVALID_JWT",
       "trustt",
       "24/7/2026",
@@ -33228,6 +33213,14 @@ const BUNDLED_DATA = {
       "24/9/2026",
       "y",
       "APP_INTENT",
+      208
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
       208
     ],
     [
@@ -33439,6 +33432,14 @@ const BUNDLED_DATA = {
       204
     ],
     [
+      "",
+      "dexit",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      204
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_304",
       "procam",
       "8/9/2026",
@@ -33492,6 +33493,14 @@ const BUNDLED_DATA = {
       "23/12/2026",
       "y",
       "APP_INTENT",
+      203
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
       203
     ],
     [
@@ -33711,6 +33720,14 @@ const BUNDLED_DATA = {
       199
     ],
     [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      199
+    ],
+    [
       "731",
       "urbancompany",
       "19/6/2026",
@@ -33810,6 +33827,14 @@ const BUNDLED_DATA = {
       "SDJWT_FACEAUTH_FAILED_737",
       "tspolice",
       "25/8/2026",
+      "n",
+      "APP_INTENT",
+      196
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "30/12/2026",
       "n",
       "APP_INTENT",
       196
@@ -33975,6 +34000,14 @@ const BUNDLED_DATA = {
       194
     ],
     [
+      "",
+      "arattai",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      194
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
       "20/6/2026",
@@ -34047,11 +34080,27 @@ const BUNDLED_DATA = {
       193
     ],
     [
+      "",
+      "gridlines",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      193
+    ],
+    [
       "SDJWT_SIGN_VALIDATION_FAILED",
       "urn:uidai:client:instantpay-india-limited:202606250788",
       "19/12/2026",
       "n",
       "QR_SCAN",
+      192
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
       192
     ],
     [
@@ -34303,6 +34352,14 @@ const BUNDLED_DATA = {
       188
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      188
+    ],
+    [
       "",
       "tnmc",
       "20/8/2026",
@@ -34479,6 +34536,22 @@ const BUNDLED_DATA = {
       185
     ],
     [
+      "",
+      "surepass",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      185
+    ],
+    [
+      "",
+      "surepass",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      185
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
       "urbancompany",
       "25/11/2026",
@@ -34546,6 +34619,14 @@ const BUNDLED_DATA = {
       "",
       "dexit",
       "11/12/2026",
+      "y",
+      "APP_INTENT",
+      184
+    ],
+    [
+      "",
+      "tnmc",
+      "29/12/2026",
       "y",
       "APP_INTENT",
       184
@@ -34671,6 +34752,14 @@ const BUNDLED_DATA = {
       181
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urbancompany",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      181
+    ],
+    [
       "",
       "tnmc",
       "24/6/2026",
@@ -34690,6 +34779,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:instantpay-india-limited:202606250788",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      181
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      181
+    ],
+    [
+      "",
+      "tnmc",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       181
@@ -34722,6 +34827,14 @@ const BUNDLED_DATA = {
       "",
       "arattai",
       "15/12/2026",
+      "y",
+      "APP_INTENT",
+      180
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
       "y",
       "APP_INTENT",
       180
@@ -34831,6 +34944,14 @@ const BUNDLED_DATA = {
       179
     ],
     [
+      "",
+      "dexit",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      179
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urbancompany",
       "16/6/2026",
@@ -34927,6 +35048,22 @@ const BUNDLED_DATA = {
       177
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      177
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      177
+    ],
+    [
       "",
       "procam",
       "27/7/2026",
@@ -35018,6 +35155,14 @@ const BUNDLED_DATA = {
       "",
       "arattai",
       "16/12/2026",
+      "y",
+      "APP_INTENT",
+      176
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
       "y",
       "APP_INTENT",
       176
@@ -35247,6 +35392,22 @@ const BUNDLED_DATA = {
       172
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      172
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urbancompany",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      172
+    ],
+    [
       "",
       "gridlines",
       "2/7/2026",
@@ -35322,6 +35483,14 @@ const BUNDLED_DATA = {
       "",
       "gridlines",
       "16/12/2026",
+      "y",
+      "APP_INTENT",
+      172
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       172
@@ -35575,6 +35744,14 @@ const BUNDLED_DATA = {
       169
     ],
     [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      169
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_737",
       "tspolice",
       "4/9/2026",
@@ -35719,9 +35896,25 @@ const BUNDLED_DATA = {
       167
     ],
     [
+      "",
+      "surepass",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      167
+    ],
+    [
       "SDJWT_SIGN_VALIDATION_FAILED",
       "urbancompany",
       "11/12/2026",
+      "n",
+      "APP_INTENT",
+      166
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
       "n",
       "APP_INTENT",
       166
@@ -35770,6 +35963,14 @@ const BUNDLED_DATA = {
       "",
       "gridlines",
       "24/12/2026",
+      "y",
+      "APP_INTENT",
+      166
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
       "y",
       "APP_INTENT",
       166
@@ -35871,6 +36072,14 @@ const BUNDLED_DATA = {
       164
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      164
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "14/6/2026",
@@ -35914,6 +36123,14 @@ const BUNDLED_DATA = {
       "",
       "dexit",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      164
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       164
@@ -36084,6 +36301,14 @@ const BUNDLED_DATA = {
       "21/12/2026",
       "y",
       "WEB_INTENT",
+      162
+    ],
+    [
+      "",
+      "dexit",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
       162
     ],
     [
@@ -36391,6 +36616,14 @@ const BUNDLED_DATA = {
       158
     ],
     [
+      "",
+      "novelpatterns",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      158
+    ],
+    [
       "731",
       "0",
       "14/6/2026",
@@ -36452,6 +36685,14 @@ const BUNDLED_DATA = {
       "15/12/2026",
       "y",
       "APP_INTENT",
+      157
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
       157
     ],
     [
@@ -36682,6 +36923,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "22/12/2026",
+      "y",
+      "WEB_INTENT",
+      154
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      154
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
       "y",
       "WEB_INTENT",
       154
@@ -37063,6 +37320,14 @@ const BUNDLED_DATA = {
       151
     ],
     [
+      "",
+      "arattai",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      151
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_737",
       "tspolice",
       "27/8/2026",
@@ -37082,6 +37347,14 @@ const BUNDLED_DATA = {
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "1/12/2026",
+      "n",
+      "APP_INTENT",
+      150
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
       "n",
       "APP_INTENT",
       150
@@ -37439,6 +37712,14 @@ const BUNDLED_DATA = {
       147
     ],
     [
+      "",
+      "dexit",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      147
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "9/12/2026",
@@ -37604,6 +37885,14 @@ const BUNDLED_DATA = {
       "20/12/2026",
       "y",
       "APP_INTENT",
+      145
+    ],
+    [
+      "",
+      "novelpatterns",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
       145
     ],
     [
@@ -38007,6 +38296,14 @@ const BUNDLED_DATA = {
       141
     ],
     [
+      "",
+      "vsign",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      141
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "0",
       "3/6/2026",
@@ -38044,6 +38341,14 @@ const BUNDLED_DATA = {
       "20/12/2026",
       "n",
       "QR_SCAN",
+      140
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       140
     ],
     [
@@ -38114,6 +38419,22 @@ const BUNDLED_DATA = {
       "",
       "gridlines",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      140
+    ],
+    [
+      "",
+      "dexit",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      140
+    ],
+    [
+      "",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       140
@@ -38223,11 +38544,27 @@ const BUNDLED_DATA = {
       139
     ],
     [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      139
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "16/12/2026",
       "n",
       "WEB_INTENT",
+      138
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
       138
     ],
     [
@@ -38466,6 +38803,14 @@ const BUNDLED_DATA = {
       "",
       "gridlines",
       "22/12/2026",
+      "y",
+      "WEB_INTENT",
+      137
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "y",
       "WEB_INTENT",
       137
@@ -39167,6 +39512,14 @@ const BUNDLED_DATA = {
       130
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      130
+    ],
+    [
       "0",
       "tnmc",
       "18/5/2026",
@@ -39375,6 +39728,14 @@ const BUNDLED_DATA = {
       128
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      128
+    ],
+    [
       "0",
       "tnmc",
       "11/5/2026",
@@ -39487,6 +39848,14 @@ const BUNDLED_DATA = {
       127
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urbancompany",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      127
+    ],
+    [
       "0",
       "tnmc",
       "1/6/2026",
@@ -39538,6 +39907,14 @@ const BUNDLED_DATA = {
       "",
       "tnmc",
       "3/11/2026",
+      "y",
+      "APP_INTENT",
+      127
+    ],
+    [
+      "",
+      "tnmc",
+      "28/12/2026",
       "y",
       "APP_INTENT",
       127
@@ -39604,6 +39981,22 @@ const BUNDLED_DATA = {
       "30/11/2026",
       "y",
       "APP_INTENT",
+      126
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      126
+    ],
+    [
+      "",
+      "novelpatterns",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
       126
     ],
     [
@@ -39852,6 +40245,14 @@ const BUNDLED_DATA = {
       "23/12/2026",
       "y",
       "QR_SCAN",
+      124
+    ],
+    [
+      "",
+      "gridlines",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
       124
     ],
     [
@@ -40415,6 +40816,14 @@ const BUNDLED_DATA = {
       120
     ],
     [
+      "",
+      "arattai",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      120
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "0",
       "19/5/2026",
@@ -40490,6 +40899,30 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:instantpay-india-limited:202606250788",
       "1/12/2026",
+      "y",
+      "APP_INTENT",
+      119
+    ],
+    [
+      "",
+      "vsign",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      119
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      119
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       119
@@ -40634,6 +41067,22 @@ const BUNDLED_DATA = {
       "",
       "dexit",
       "29/11/2026",
+      "y",
+      "APP_INTENT",
+      118
+    ],
+    [
+      "",
+      "arattai",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      118
+    ],
+    [
+      "",
+      "tnmc",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       118
@@ -41199,14 +41648,6 @@ const BUNDLED_DATA = {
       113
     ],
     [
-      "",
-      "urbancompany",
-      "27/12/2026",
-      "y",
-      "APP_INTENT",
-      113
-    ],
-    [
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "(Blank / Unknown)",
       "3/6/2026",
@@ -41300,6 +41741,14 @@ const BUNDLED_DATA = {
       "18/12/2026",
       "n",
       "WEB_INTENT",
+      112
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
       112
     ],
     [
@@ -41415,6 +41864,14 @@ const BUNDLED_DATA = {
       112
     ],
     [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      112
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
       "urbancompany",
       "9/8/2026",
@@ -41516,6 +41973,14 @@ const BUNDLED_DATA = {
       "11/12/2026",
       "y",
       "QR_SCAN",
+      111
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
       111
     ],
     [
@@ -41876,6 +42341,14 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "y",
       "WEB_INTENT",
+      109
+    ],
+    [
+      "",
+      "arattai",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       109
     ],
     [
@@ -42247,6 +42720,14 @@ const BUNDLED_DATA = {
       105
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      105
+    ],
+    [
       "0",
       "tnmc",
       "13/5/2026",
@@ -42316,6 +42797,14 @@ const BUNDLED_DATA = {
       "27/11/2026",
       "n",
       "APP_INTENT",
+      104
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       104
     ],
     [
@@ -42583,6 +43072,14 @@ const BUNDLED_DATA = {
       102
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      102
+    ],
+    [
       "",
       "tnmc",
       "25/6/2026",
@@ -42735,6 +43232,22 @@ const BUNDLED_DATA = {
       102
     ],
     [
+      "",
+      "vsign",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      102
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
+      102
+    ],
+    [
       "731",
       "(Blank / Unknown)",
       "12/5/2026",
@@ -42804,6 +43317,14 @@ const BUNDLED_DATA = {
       "2/12/2026",
       "n",
       "APP_INTENT",
+      101
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
       101
     ],
     [
@@ -42908,6 +43429,14 @@ const BUNDLED_DATA = {
       "23/12/2026",
       "y",
       "QR_SCAN",
+      101
+    ],
+    [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       101
     ],
     [
@@ -43239,6 +43768,14 @@ const BUNDLED_DATA = {
       99
     ],
     [
+      "",
+      "gridlines",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      99
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED",
       "tnmc",
       "11/6/2026",
@@ -43356,6 +43893,14 @@ const BUNDLED_DATA = {
       "2/12/2026",
       "n",
       "APP_INTENT",
+      97
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
       97
     ],
     [
@@ -44119,6 +44664,14 @@ const BUNDLED_DATA = {
       93
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      93
+    ],
+    [
       "",
       "tnmc",
       "7/9/2026",
@@ -44170,6 +44723,14 @@ const BUNDLED_DATA = {
       "",
       "tnmc",
       "25/11/2026",
+      "y",
+      "QR_SCAN",
+      93
+    ],
+    [
+      "",
+      "tnmc",
+      "29/12/2026",
       "y",
       "QR_SCAN",
       93
@@ -44711,6 +45272,14 @@ const BUNDLED_DATA = {
       90
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      90
+    ],
+    [
       "",
       "gridlines",
       "28/7/2026",
@@ -45223,6 +45792,22 @@ const BUNDLED_DATA = {
       88
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      88
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      88
+    ],
+    [
       "",
       "tnmc",
       "12/6/2026",
@@ -45364,6 +45949,14 @@ const BUNDLED_DATA = {
       "21/12/2026",
       "n",
       "WEB_INTENT",
+      87
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
       87
     ],
     [
@@ -45516,6 +46109,14 @@ const BUNDLED_DATA = {
       "13/12/2026",
       "y",
       "APP_INTENT",
+      87
+    ],
+    [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
       87
     ],
     [
@@ -45935,6 +46536,14 @@ const BUNDLED_DATA = {
       84
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      84
+    ],
+    [
       "0",
       "0",
       "24/5/2026",
@@ -46231,6 +46840,14 @@ const BUNDLED_DATA = {
       83
     ],
     [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      83
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "0",
       "28/5/2026",
@@ -46506,6 +47123,14 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "gridlines",
       "21/12/2026",
+      "n",
+      "APP_INTENT",
+      81
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
       "n",
       "APP_INTENT",
       81
@@ -46967,6 +47592,14 @@ const BUNDLED_DATA = {
       80
     ],
     [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      80
+    ],
+    [
       "731",
       "gridlines",
       "29/6/2026",
@@ -47164,6 +47797,14 @@ const BUNDLED_DATA = {
       "16/12/2026",
       "y",
       "WEB_INTENT",
+      79
+    ],
+    [
+      "",
+      "trustt",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       79
     ],
     [
@@ -47791,6 +48432,14 @@ const BUNDLED_DATA = {
       76
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      76
+    ],
+    [
       "",
       "tnmc",
       "7/8/2026",
@@ -47927,6 +48576,14 @@ const BUNDLED_DATA = {
       76
     ],
     [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      76
+    ],
+    [
       "731",
       "(Blank / Unknown)",
       "6/5/2026",
@@ -47994,6 +48651,22 @@ const BUNDLED_DATA = {
       "SDJWT_FACEAUTH_FAILED_731",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "15/12/2026",
+      "n",
+      "WEB_INTENT",
+      75
+    ],
+    [
+      "INVALID_JWT",
+      "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      75
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "n",
       "WEB_INTENT",
       75
@@ -48124,6 +48797,14 @@ const BUNDLED_DATA = {
       "25/12/2026",
       "y",
       "WEB_INTENT",
+      75
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
       75
     ],
     [
@@ -48879,6 +49560,14 @@ const BUNDLED_DATA = {
       72
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urbancompany",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      72
+    ],
+    [
       "",
       "urn:uidai:client:inferalgo-private-limited:202607177737",
       "26/8/2026",
@@ -49191,6 +49880,14 @@ const BUNDLED_DATA = {
       71
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      71
+    ],
+    [
       "0",
       "0",
       "5/5/2026",
@@ -49308,6 +50005,22 @@ const BUNDLED_DATA = {
       "9/12/2026",
       "y",
       "QR_SCAN",
+      71
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      71
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
       71
     ],
     [
@@ -49567,6 +50280,14 @@ const BUNDLED_DATA = {
       70
     ],
     [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      70
+    ],
+    [
       "731",
       "0",
       "5/5/2026",
@@ -49708,6 +50429,14 @@ const BUNDLED_DATA = {
       "4/12/2026",
       "n",
       "QR_SCAN",
+      69
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
       69
     ],
     [
@@ -50055,6 +50784,14 @@ const BUNDLED_DATA = {
       68
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      68
+    ],
+    [
       "",
       "tnmc",
       "1/8/2026",
@@ -50162,6 +50899,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "24/12/2026",
+      "y",
+      "QR_SCAN",
+      68
+    ],
+    [
+      "",
+      "tnmc",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      68
+    ],
+    [
+      "",
+      "tnmc",
+      "30/12/2026",
       "y",
       "QR_SCAN",
       68
@@ -50380,6 +51133,14 @@ const BUNDLED_DATA = {
       "12/12/2026",
       "y",
       "APP_INTENT",
+      67
+    ],
+    [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
       67
     ],
     [
@@ -51159,6 +51920,14 @@ const BUNDLED_DATA = {
       64
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      64
+    ],
+    [
       "0",
       "0",
       "28/4/2026",
@@ -51276,6 +52045,22 @@ const BUNDLED_DATA = {
       "22/12/2026",
       "y",
       "QR_SCAN",
+      64
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      64
+    ],
+    [
+      "",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
       64
     ],
     [
@@ -51847,6 +52632,14 @@ const BUNDLED_DATA = {
       62
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      62
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "14/5/2026",
@@ -52170,6 +52963,14 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
       "23/12/2026",
+      "n",
+      "APP_INTENT",
+      61
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "arattai",
+      "27/12/2026",
       "n",
       "APP_INTENT",
       61
@@ -52543,6 +53344,22 @@ const BUNDLED_DATA = {
       60
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      60
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      60
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "17/5/2026",
@@ -52716,6 +53533,14 @@ const BUNDLED_DATA = {
       "24/12/2026",
       "y",
       "QR_SCAN",
+      60
+    ],
+    [
+      "",
+      "dreamcast",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
       60
     ],
     [
@@ -53343,6 +54168,30 @@ const BUNDLED_DATA = {
       58
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      58
+    ],
+    [
+      "INVALID_JWT",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      58
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      58
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "19/5/2026",
@@ -53738,6 +54587,30 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "tnmc",
       "22/12/2026",
+      "n",
+      "APP_INTENT",
+      57
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      57
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      57
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
       "n",
       "APP_INTENT",
       57
@@ -54279,6 +55152,22 @@ const BUNDLED_DATA = {
       56
     ],
     [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      56
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      56
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED",
       "tnmc",
       "5/5/2026",
@@ -54444,6 +55333,14 @@ const BUNDLED_DATA = {
       "24/12/2026",
       "n",
       "APP_INTENT",
+      55
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "(Blank / Unknown)",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
       55
     ],
     [
@@ -54620,6 +55517,14 @@ const BUNDLED_DATA = {
       "9/12/2026",
       "y",
       "WEB_INTENT",
+      55
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
       55
     ],
     [
@@ -54896,8 +55801,32 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "urbancompany",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
       "27/12/2026",
+      "n",
+      "APP_INTENT",
+      54
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      54
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      54
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "29/12/2026",
       "n",
       "APP_INTENT",
       54
@@ -55351,6 +56280,30 @@ const BUNDLED_DATA = {
       53
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      53
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      53
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      53
+    ],
+    [
       "",
       "gridlines",
       "30/7/2026",
@@ -55482,6 +56435,14 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "20/12/2026",
+      "y",
+      "APP_INTENT",
+      53
+    ],
+    [
+      "",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "29/12/2026",
       "y",
       "APP_INTENT",
       53
@@ -55890,6 +56851,54 @@ const BUNDLED_DATA = {
       "SDJWT_FACEAUTH_FAILED_731",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "25/12/2026",
+      "n",
+      "APP_INTENT",
+      52
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      52
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      52
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      52
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      52
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      52
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
       "n",
       "APP_INTENT",
       52
@@ -56354,6 +57363,14 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "23/12/2026",
+      "n",
+      "APP_INTENT",
+      51
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "29/12/2026",
       "n",
       "APP_INTENT",
       51
@@ -56898,6 +57915,22 @@ const BUNDLED_DATA = {
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:instantpay-india-limited:202606250788",
       "23/12/2026",
+      "n",
+      "APP_INTENT",
+      50
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      50
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "n",
       "APP_INTENT",
       50
@@ -57495,6 +58528,14 @@ const BUNDLED_DATA = {
       49
     ],
     [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      49
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "(Blank / Unknown)",
       "8/5/2026",
@@ -57911,6 +58952,38 @@ const BUNDLED_DATA = {
       48
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "tnmc",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      48
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      48
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      48
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      48
+    ],
+    [
       "",
       "tnmc",
       "20/6/2026",
@@ -58106,6 +59179,14 @@ const BUNDLED_DATA = {
       "",
       "novelpatterns",
       "19/12/2026",
+      "y",
+      "WEB_INTENT",
+      48
+    ],
+    [
+      "",
+      "gridlines",
+      "30/12/2026",
       "y",
       "WEB_INTENT",
       48
@@ -58583,6 +59664,14 @@ const BUNDLED_DATA = {
       47
     ],
     [
+      "",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      47
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "(Blank / Unknown)",
       "18/5/2026",
@@ -58844,6 +59933,30 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "n",
       "QR_SCAN",
+      46
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      46
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      46
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
       46
     ],
     [
@@ -59223,6 +60336,30 @@ const BUNDLED_DATA = {
       45
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      45
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      45
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      45
+    ],
+    [
       "",
       "trustt",
       "8/8/2026",
@@ -59348,6 +60485,14 @@ const BUNDLED_DATA = {
       "19/12/2026",
       "y",
       "APP_INTENT",
+      45
+    ],
+    [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
       45
     ],
     [
@@ -59727,6 +60872,38 @@ const BUNDLED_DATA = {
       44
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "arattai",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      44
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      44
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      44
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      44
+    ],
+    [
       "",
       "tnmc",
       "12/7/2026",
@@ -59884,6 +61061,22 @@ const BUNDLED_DATA = {
       "22/12/2026",
       "y",
       "APP_INTENT",
+      44
+    ],
+    [
+      "",
+      "trustt",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      44
+    ],
+    [
+      "",
+      "gridlines",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
       44
     ],
     [
@@ -60183,6 +61376,22 @@ const BUNDLED_DATA = {
       43
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      43
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      43
+    ],
+    [
       "",
       "entityiq",
       "30/6/2026",
@@ -60344,8 +61553,16 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "arattai",
-      "27/12/2026",
+      "trustt",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      43
+    ],
+    [
+      "",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       43
@@ -60751,6 +61968,14 @@ const BUNDLED_DATA = {
       42
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      42
+    ],
+    [
       "0",
       "0",
       "6/5/2026",
@@ -60880,10 +62105,18 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "protean",
+      "tnmc",
       "27/12/2026",
       "y",
-      "WEB_INTENT",
+      "APP_INTENT",
+      42
+    ],
+    [
+      "",
+      "cisf",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
       42
     ],
     [
@@ -61175,6 +62408,30 @@ const BUNDLED_DATA = {
       41
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      41
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      41
+    ],
+    [
+      "INVALID_JWT",
+      "urbancompany",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      41
+    ],
+    [
       "",
       "procam",
       "26/7/2026",
@@ -61376,10 +62633,26 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "dexit",
-      "27/12/2026",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
       "y",
       "APP_INTENT",
+      41
+    ],
+    [
+      "",
+      "surepass",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      41
+    ],
+    [
+      "",
+      "gridlines",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
       41
     ],
     [
@@ -61972,6 +63245,30 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "n",
       "QR_SCAN",
+      40
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      40
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      40
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
       40
     ],
     [
@@ -62575,6 +63872,22 @@ const BUNDLED_DATA = {
       39
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      39
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      39
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "23/5/2026",
@@ -62738,6 +64051,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "20/12/2026",
+      "y",
+      "WEB_INTENT",
+      39
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "26/12/2026",
+      "y",
+      "QR_SCAN",
+      39
+    ],
+    [
+      "",
+      "dreamcast",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       39
@@ -63319,6 +64648,30 @@ const BUNDLED_DATA = {
       38
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "arattai",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      38
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      38
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      38
+    ],
+    [
       "0",
       "0",
       "12/5/2026",
@@ -63500,6 +64853,14 @@ const BUNDLED_DATA = {
       "22/12/2026",
       "y",
       "APP_INTENT",
+      38
+    ],
+    [
+      "",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
       38
     ],
     [
@@ -63903,6 +65264,30 @@ const BUNDLED_DATA = {
       37
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      37
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      37
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      37
+    ],
+    [
       "",
       "trustt",
       "29/7/2026",
@@ -64056,18 +65441,26 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-      "26/12/2026",
-      "y",
-      "QR_SCAN",
-      37
-    ],
-    [
-      "",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "26/12/2026",
       "y",
       "WEB_INTENT",
+      37
+    ],
+    [
+      "",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      37
+    ],
+    [
+      "",
+      "tnmc",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
       37
     ],
     [
@@ -64743,9 +66136,57 @@ const BUNDLED_DATA = {
       36
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
-      "urbancompany",
-      "27/12/2026",
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      36
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      36
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      36
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      36
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      36
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "arattai",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      36
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
       "n",
       "APP_INTENT",
       36
@@ -64996,6 +66437,14 @@ const BUNDLED_DATA = {
       "24/12/2026",
       "y",
       "APP_INTENT",
+      36
+    ],
+    [
+      "",
+      "gridlines",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
       36
     ],
     [
@@ -65519,6 +66968,46 @@ const BUNDLED_DATA = {
       35
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "cisf",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      35
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      35
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      35
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      35
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      35
+    ],
+    [
       "0",
       "0",
       "15/4/2026",
@@ -65746,6 +67235,14 @@ const BUNDLED_DATA = {
       "",
       "tnmc",
       "25/12/2026",
+      "y",
+      "QR_SCAN",
+      35
+    ],
+    [
+      "",
+      "surepass",
+      "30/12/2026",
       "y",
       "QR_SCAN",
       35
@@ -66343,6 +67840,38 @@ const BUNDLED_DATA = {
       34
     ],
     [
+      "INVALID_JWT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      34
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      34
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      34
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      34
+    ],
+    [
       "0",
       "ayanworks",
       "8/4/2026",
@@ -66618,6 +68147,30 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:hindon-mercantile-limited:202608105382",
       "17/12/2026",
+      "y",
+      "APP_INTENT",
+      34
+    ],
+    [
+      "",
+      "surepass",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      34
+    ],
+    [
+      "",
+      "trustt",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      34
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       34
@@ -67111,6 +68664,38 @@ const BUNDLED_DATA = {
       33
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      33
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      33
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "arattai",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      33
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      33
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "8/5/2026",
@@ -67324,6 +68909,30 @@ const BUNDLED_DATA = {
       "24/12/2026",
       "y",
       "QR_SCAN",
+      33
+    ],
+    [
+      "",
+      "tnmc",
+      "26/12/2026",
+      "y",
+      "QR_SCAN",
+      33
+    ],
+    [
+      "",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      33
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       33
     ],
     [
@@ -68116,6 +69725,54 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "n",
       "QR_SCAN",
+      32
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      32
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      32
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      32
+    ],
+    [
+      "INVALID_JWT",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      32
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      32
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
       32
     ],
     [
@@ -68935,6 +70592,14 @@ const BUNDLED_DATA = {
       31
     ],
     [
+      "INVALID_JWT",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      31
+    ],
+    [
       "0",
       "0",
       "18/4/2026",
@@ -69186,6 +70851,22 @@ const BUNDLED_DATA = {
       "",
       "surepass",
       "22/12/2026",
+      "y",
+      "QR_SCAN",
+      31
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      31
+    ],
+    [
+      "",
+      "vsign",
+      "29/12/2026",
       "y",
       "QR_SCAN",
       31
@@ -69951,6 +71632,70 @@ const BUNDLED_DATA = {
       30
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      30
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      30
+    ],
+    [
+      "INVALID_JWT",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      30
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      30
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      30
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      30
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      30
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urbancompany",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      30
+    ],
+    [
       "0",
       "ayanworks",
       "6/4/2026",
@@ -70236,6 +71981,14 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "y",
       "APP_INTENT",
+      30
+    ],
+    [
+      "",
+      "vsign",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
       30
     ],
     [
@@ -70887,6 +72640,22 @@ const BUNDLED_DATA = {
       29
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      29
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      29
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "27/4/2026",
@@ -71153,7 +72922,7 @@ const BUNDLED_DATA = {
     [
       "",
       "tnmc",
-      "26/12/2026",
+      "27/12/2026",
       "y",
       "QR_SCAN",
       29
@@ -72111,6 +73880,62 @@ const BUNDLED_DATA = {
       28
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      28
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      28
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      28
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      28
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dexit",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      28
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "(Blank / Unknown)",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      28
+    ],
+    [
+      "INVALID_JWT",
+      "dexit",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      28
+    ],
+    [
       "0",
       "0",
       "14/4/2026",
@@ -72392,8 +74217,8 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:instantpay-india-limited:202606250788",
-      "27/12/2026",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       28
@@ -73127,6 +74952,30 @@ const BUNDLED_DATA = {
       27
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      27
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      27
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      27
+    ],
+    [
       "0",
       "ooru_digital",
       "20/5/2026",
@@ -73420,6 +75269,22 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "y",
       "QR_SCAN",
+      27
+    ],
+    [
+      "",
+      "novelpatterns",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      27
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
       27
     ],
     [
@@ -74399,6 +76264,54 @@ const BUNDLED_DATA = {
       26
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      26
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      26
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      26
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      26
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      26
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      26
+    ],
+    [
       "0",
       "0",
       "14/5/2026",
@@ -74746,6 +76659,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:punjab-school-educationboard:202608274954",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      26
+    ],
+    [
+      "",
+      "dreamcast",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      26
+    ],
+    [
+      "",
+      "vsign",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       26
@@ -75543,6 +77472,38 @@ const BUNDLED_DATA = {
       25
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      25
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      25
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      25
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      25
+    ],
+    [
       "0",
       "ayanworks",
       "10/4/2026",
@@ -75900,6 +77861,14 @@ const BUNDLED_DATA = {
       "21/12/2026",
       "y",
       "APP_INTENT",
+      25
+    ],
+    [
+      "",
+      "gridlines",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
       25
     ],
     [
@@ -76903,6 +78872,54 @@ const BUNDLED_DATA = {
       24
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      24
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      24
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      24
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      24
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dexit",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      24
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      24
+    ],
+    [
       "0",
       "0",
       "19/4/2026",
@@ -77306,6 +79323,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      24
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      24
+    ],
+    [
+      "",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "29/12/2026",
       "y",
       "APP_INTENT",
       24
@@ -78055,6 +80088,70 @@ const BUNDLED_DATA = {
       23
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "INVALID_JWT",
+      "dexit",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      23
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "arattai",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "arattai",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      23
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      23
+    ],
+    [
       "0",
       "diovse",
       "10/4/2026",
@@ -78394,6 +80491,22 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
       "25/12/2026",
+      "y",
+      "QR_SCAN",
+      23
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      23
+    ],
+    [
+      "",
+      "gridlines",
+      "28/12/2026",
       "y",
       "QR_SCAN",
       23
@@ -79698,6 +81811,62 @@ const BUNDLED_DATA = {
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "24/12/2026",
+      "n",
+      "APP_INTENT",
+      22
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      22
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      22
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      22
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      22
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      22
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      22
+    ],
+    [
+      "INVALID_JWT",
+      "urbancompany",
+      "31/12/2026",
       "n",
       "APP_INTENT",
       22
@@ -81279,6 +83448,70 @@ const BUNDLED_DATA = {
       21
     ],
     [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urbancompany",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      21
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dexit",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      21
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      21
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      21
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      21
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "(Blank / Unknown)",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      21
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      21
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      21
+    ],
+    [
       "0",
       "mantra",
       "17/4/2026",
@@ -81760,8 +83993,16 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
-      "27/12/2026",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      21
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       21
@@ -83311,6 +85552,54 @@ const BUNDLED_DATA = {
       20
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dexit",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      20
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      20
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      20
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      20
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "arattai",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      20
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      20
+    ],
+    [
       "0",
       "ayanworks",
       "9/4/2026",
@@ -83682,6 +85971,14 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      20
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
       "y",
       "APP_INTENT",
       20
@@ -84791,6 +87088,54 @@ const BUNDLED_DATA = {
       19
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dexit",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      19
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tnmc",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      19
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      19
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      19
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tnmc",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      19
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "(Blank / Unknown)",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      19
+    ],
+    [
       "",
       "(Blank / Unknown)",
       "2/5/2026",
@@ -85244,6 +87589,14 @@ const BUNDLED_DATA = {
       "25/12/2026",
       "y",
       "APP_INTENT",
+      19
+    ],
+    [
+      "",
+      "surepass",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
       19
     ],
     [
@@ -86943,6 +89296,54 @@ const BUNDLED_DATA = {
       18
     ],
     [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      18
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      18
+    ],
+    [
+      "INVALID_JWT",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      18
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      18
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      18
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      18
+    ],
+    [
       "0",
       "0",
       "1/5/2026",
@@ -87490,6 +89891,30 @@ const BUNDLED_DATA = {
       "",
       "surepass",
       "26/12/2026",
+      "y",
+      "QR_SCAN",
+      18
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      18
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      18
+    ],
+    [
+      "",
+      "surepass",
+      "29/12/2026",
       "y",
       "QR_SCAN",
       18
@@ -88959,6 +91384,70 @@ const BUNDLED_DATA = {
       17
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      17
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "INVALID_JWT",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      17
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      17
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      17
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      17
+    ],
+    [
       "0",
       "tnmc",
       "17/4/2026",
@@ -89466,6 +91955,38 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "26/12/2026",
+      "y",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "",
+      "gridlines",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      17
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      17
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "28/12/2026",
       "y",
       "APP_INTENT",
       17
@@ -91416,8 +93937,80 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "27/12/2026",
+      "n",
+      "APP_INTENT",
+      16
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      16
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "(Blank / Unknown)",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      16
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      16
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "protean",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      16
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      16
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urbancompany",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      16
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      16
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      16
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "31/12/2026",
       "n",
       "APP_INTENT",
       16
@@ -92060,6 +94653,22 @@ const BUNDLED_DATA = {
       "25/12/2026",
       "y",
       "QR_SCAN",
+      16
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      16
+    ],
+    [
+      "",
+      "cisf",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       16
     ],
     [
@@ -93743,6 +96352,70 @@ const BUNDLED_DATA = {
       15
     ],
     [
+      "INVALID_JWT",
+      "urbancompany",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      15
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      15
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      15
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      15
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      15
+    ],
+    [
+      "SDJWT_ZIP_CREATION_FAILED",
+      "SelectiveShare",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      15
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "(Blank / Unknown)",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      15
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      15
+    ],
+    [
       "0",
       "tnmc",
       "21/4/2026",
@@ -94466,6 +97139,30 @@ const BUNDLED_DATA = {
       "",
       "entityiq",
       "25/12/2026",
+      "y",
+      "QR_SCAN",
+      15
+    ],
+    [
+      "",
+      "dreamcast",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      15
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      15
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "y",
       "QR_SCAN",
       15
@@ -96744,6 +99441,14 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
+      "(Blank / Unknown)",
+      "26/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
       "protean",
       "26/12/2026",
       "n",
@@ -96754,6 +99459,134 @@ const BUNDLED_DATA = {
       "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "26/12/2026",
+      "n",
+      "WEB_INTENT",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:hp-marketing-board:202611045503",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "protean",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      14
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       14
@@ -97482,6 +100315,46 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:instantpay-india-limited:202606250788",
       "25/12/2026",
+      "y",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "",
+      "000",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "",
+      "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      14
+    ],
+    [
+      "",
+      "vsign",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      14
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
       "y",
       "QR_SCAN",
       14
@@ -99463,9 +102336,81 @@ const BUNDLED_DATA = {
       13
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      13
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "(Blank / Unknown)",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      13
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      13
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      13
+    ],
+    [
       "SDJWT_USER_DENIED_CONSENT",
       "(Blank / Unknown)",
-      "26/12/2026",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      13
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      13
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      13
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "000",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      13
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      13
+    ],
+    [
+      "INVALID_JWT",
+      "novelpatterns",
+      "31/12/2026",
       "n",
       "QR_SCAN",
       13
@@ -100328,8 +103273,32 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "tnmc",
-      "27/12/2026",
+      "isolve",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      13
+    ],
+    [
+      "",
+      "novelpatterns",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      13
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      13
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "31/12/2026",
       "y",
       "APP_INTENT",
       13
@@ -103367,6 +106336,118 @@ const BUNDLED_DATA = {
       12
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "protean",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      12
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "(Blank / Unknown)",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      12
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      12
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dexit",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      12
+    ],
+    [
       "0",
       "ayanworks",
       "5/4/2026",
@@ -104472,10 +107553,50 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "27/12/2026",
       "y",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "",
+      "truscholar",
+      "28/12/2026",
+      "y",
       "APP_INTENT",
+      12
+    ],
+    [
+      "",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      12
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      12
+    ],
+    [
+      "",
+      "novelpatterns",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      12
+    ],
+    [
+      "",
+      "vsign",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
       12
     ],
     [
@@ -106856,10 +109977,186 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_SIGN_VALIDATION_FAILED",
-      "dexit",
+      "arattai",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
       "27/12/2026",
       "n",
       "QR_SCAN",
+      11
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "vsign",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      11
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "navadhan",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "procam",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "INVALID_JWT",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       11
     ],
     [
@@ -108136,10 +111433,50 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "surepass",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "27/12/2026",
       "y",
       "APP_INTENT",
+      11
+    ],
+    [
+      "",
+      "dexit",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "",
+      "gridlines",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      11
+    ],
+    [
+      "",
+      "procam",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      11
+    ],
+    [
+      "",
+      "gridlines",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
       11
     ],
     [
@@ -111575,9 +114912,113 @@ const BUNDLED_DATA = {
       10
     ],
     [
-      "INVALID_JWT",
-      "dexit",
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
       "27/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "trustt",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "novelpatterns",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "INVALID_JWT",
+      "vsign",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      10
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      10
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "(Blank / Unknown)",
+      "31/12/2026",
       "n",
       "QR_SCAN",
       10
@@ -112960,10 +116401,66 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
       "27/12/2026",
       "y",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      10
+    ],
+    [
+      "",
+      "000",
+      "29/12/2026",
+      "y",
       "APP_INTENT",
+      10
+    ],
+    [
+      "",
+      "dexit",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      10
+    ],
+    [
+      "",
+      "dreamcast",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
       10
     ],
     [
@@ -116119,19 +119616,107 @@ const BUNDLED_DATA = {
       9
     ],
     [
-      "SDJWT_USER_DENIED_CONSENT",
-      "arattai",
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
       "27/12/2026",
       "n",
       "APP_INTENT",
       9
     ],
     [
-      "INVALID_JWT",
-      "urbancompany",
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
       "27/12/2026",
       "n",
+      "WEB_INTENT",
+      9
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
       "APP_INTENT",
+      9
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "INVALID_JWT",
+      "vsign",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "INVALID_JWT",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
       9
     ],
     [
@@ -117760,10 +121345,74 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "gridlines",
-      "27/12/2026",
+      "ooru_digital",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "",
+      "isolve",
+      "28/12/2026",
       "y",
       "WEB_INTENT",
+      9
+    ],
+    [
+      "",
+      "procam",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "",
+      "dreamcast",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      9
+    ],
+    [
+      "",
+      "dexit",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      9
+    ],
+    [
+      "",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       9
     ],
     [
@@ -122487,8 +126136,16 @@ const BUNDLED_DATA = {
       8
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
-      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "gridlines",
       "27/12/2026",
       "n",
       "APP_INTENT",
@@ -122496,8 +126153,160 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "surepass",
       "27/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "protean",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "arattai",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urbancompany",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urbancompany",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:verismart:202612218516",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       8
@@ -124280,6 +128089,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "26/12/2026",
+      "y",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "",
       "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "26/12/2026",
       "y",
@@ -124290,6 +128107,86 @@ const BUNDLED_DATA = {
       "",
       "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "26/12/2026",
+      "y",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "",
+      "novelpatterns",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "",
+      "secureedge",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "",
+      "truscholar",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      8
+    ],
+    [
+      "",
+      "rjil",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "",
+      "dreamcast",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      8
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
+      8
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       8
@@ -128783,11 +132680,195 @@ const BUNDLED_DATA = {
       7
     ],
     [
-      "SDJWT_CALLBACK_NETWORK_ERROR",
-      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "27/12/2026",
       "n",
       "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "INVALID_JWT",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urbancompany",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "000",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "INVALID_JWT",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      7
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "000",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "INVALID_JWT",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "trustt",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "INVALID_JWT",
+      "vsign",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "(Blank / Unknown)",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "pathikgp",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      7
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      7
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       7
     ],
     [
@@ -131056,7 +135137,7 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
       "26/12/2026",
       "y",
       "QR_SCAN",
@@ -131064,34 +135145,82 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:punjab-school-educationboard:202608274954",
-      "26/12/2026",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      7
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "",
+      "dreamcast",
+      "29/12/2026",
       "y",
       "QR_SCAN",
+      7
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      7
+    ],
+    [
+      "",
+      "isolve",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "",
+      "transaction_analysts",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "",
+      "truscholar",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      7
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       7
     ],
     [
       "",
       "gridlines",
-      "27/12/2026",
+      "31/12/2026",
       "y",
-      "APP_INTENT",
+      "QR_SCAN",
       7
     ],
     [
       "",
-      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-      "27/12/2026",
+      "trustt",
+      "31/12/2026",
       "y",
-      "APP_INTENT",
-      7
-    ],
-    [
-      "",
-      "urn:uidai:client:punjab-school-educationboard:202608274954",
-      "27/12/2026",
-      "y",
-      "APP_INTENT",
+      "QR_SCAN",
       7
     ],
     [
@@ -137967,15 +142096,7 @@ const BUNDLED_DATA = {
       6
     ],
     [
-      "SDJWT_CALLBACK_NETWORK_ERROR",
-      "dexit",
-      "27/12/2026",
-      "n",
-      "APP_INTENT",
-      6
-    ],
-    [
-      "SDJWT_USER_DENIED_CONSENT",
+      "SDJWT_FACEAUTH_FAILED_731",
       "surepass",
       "27/12/2026",
       "n",
@@ -137984,7 +142105,7 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_SIGN_VALIDATION_FAILED",
-      "urbancompany",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
       "27/12/2026",
       "n",
       "APP_INTENT",
@@ -137992,10 +142113,242 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "(Blank / Unknown)",
       "27/12/2026",
       "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "cisf",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "protean",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tspolice",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "29/12/2026",
+      "n",
       "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "arattai",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "navadhan",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "vsign",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urbancompany",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "INVALID_JWT",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:jharkhand-police:202611264416",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
       6
     ],
     [
@@ -140840,10 +145193,90 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "truscholar",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      6
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
       "27/12/2026",
       "y",
       "WEB_INTENT",
+      6
+    ],
+    [
+      "",
+      "dreamcast",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "isolve",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "transaction_analysts",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      6
+    ],
+    [
+      "",
+      "entityiq",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "procam",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      6
+    ],
+    [
+      "",
+      "truscholar",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
       6
     ],
     [
@@ -148119,19 +152552,203 @@ const BUNDLED_DATA = {
       5
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
-      "dexit",
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "27/12/2026",
       "n",
       "APP_INTENT",
       5
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
-      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "SDJWT_FACEAUTH_FAILED_304",
+      "(Blank / Unknown)",
       "27/12/2026",
       "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "cisf",
+      "28/12/2026",
+      "n",
       "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "navadhan",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "(Blank / Unknown)",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      5
+    ],
+    [
+      "INVALID_JWT",
+      "000",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "INVALID_JWT",
+      "arattai",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:jharkhand-police:202611264416",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      5
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "000",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urbancompany",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "protean",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
       5
     ],
     [
@@ -151292,6 +155909,110 @@ const BUNDLED_DATA = {
       "26/12/2026",
       "y",
       "WEB_INTENT",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "dreamcast",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "novelpatterns",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:intuitive-data-solutions-private-limited:202607237962",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "",
+      "ooru_digital",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "",
+      "baldortpl",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "procam",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:paynearby:08092026",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      5
+    ],
+    [
+      "",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
       5
     ],
     [
@@ -162527,7 +167248,7 @@ const BUNDLED_DATA = {
       4
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
+      "INVALID_JWT",
       "arattai",
       "27/12/2026",
       "n",
@@ -162535,14 +167256,6 @@ const BUNDLED_DATA = {
       4
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
-      "gridlines",
-      "27/12/2026",
-      "n",
-      "APP_INTENT",
-      4
-    ],
-    [
       "SDJWT_USER_DENIED_CONSENT",
       "gridlines",
       "27/12/2026",
@@ -162551,19 +167264,27 @@ const BUNDLED_DATA = {
       4
     ],
     [
-      "SDJWT_FACEAUTH_FAILED_731",
-      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "SDJWT_USER_DENIED_CONSENT",
+      "truscholar",
       "27/12/2026",
       "n",
       "APP_INTENT",
       4
     ],
     [
-      "SDJWT_USER_DENIED_CONSENT",
-      "gridlines",
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
       "27/12/2026",
       "n",
-      "WEB_INTENT",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
       4
     ],
     [
@@ -162575,9 +167296,337 @@ const BUNDLED_DATA = {
       4
     ],
     [
-      "SDJWT_USER_DENIED_CONSENT",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "protean",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:hp-marketing-board:202611045503",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "procam",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "(Blank / Unknown)",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "truscholar",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "vsign",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "navadhan",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "vsign",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "INVALID_JWT",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "trustt",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "vsign",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "dreamcast",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      4
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       4
@@ -167184,8 +172233,136 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "ooru_digital",
       "27/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "surepass",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "novelpatterns",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "000",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "ooru_digital",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "dreamcast",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "digio",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "pathikgp",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      4
+    ],
+    [
+      "",
+      "dexit",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "procam",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      4
+    ],
+    [
+      "",
+      "trustt",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       4
@@ -180863,6 +186040,14 @@ const BUNDLED_DATA = {
       3
     ],
     [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "tnmc",
+      "26/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
       "SDJWT_SIGN_VALIDATION_FAILED",
       "urn:uidai:client:dc-office-tawang:202606230797",
       "26/12/2026",
@@ -180896,16 +186081,416 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_CALLBACK_NETWORK_ERROR",
-      "gridlines",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
       "27/12/2026",
       "n",
       "APP_INTENT",
       3
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "(Blank / Unknown)",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "protean",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
       "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "arattai",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "trustt",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dreamcast",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "novelpatterns",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "trustt",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dreamcast",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "trustt",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "SDJWT_ZIP_CREATION_FAILED",
+      "SelectiveShare",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "entityiq",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:directorate-of-land-records:202607304388",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "dreamcast",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "INVALID_JWT",
+      "vsign",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       3
@@ -187312,7 +192897,7 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "novelpatterns",
       "27/12/2026",
       "y",
       "APP_INTENT",
@@ -187320,7 +192905,47 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "ooru_digital",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "procam",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:paynearby:08092026",
+      "27/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "dexit",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "procam",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "dreamcast",
       "27/12/2026",
       "y",
       "WEB_INTENT",
@@ -187328,8 +192953,208 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-      "27/12/2026",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "",
+      "navadhan",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "000",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "novelpatterns",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "procam",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "trustt",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "",
+      "ooru_digital",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      3
+    ],
+    [
+      "",
+      "000",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "rjil",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:directorate-of-land-records:202607304388",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      3
+    ],
+    [
+      "",
+      "dreamcast",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      3
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       3
@@ -212711,14 +218536,6 @@ const BUNDLED_DATA = {
       2
     ],
     [
-      "SDJWT_CALLBACK_NETWORK_ERROR",
-      "tnmc",
-      "26/12/2026",
-      "n",
-      "QR_SCAN",
-      2
-    ],
-    [
       "SDJWT_SIGN_VALIDATION_FAILED",
       "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
       "26/12/2026",
@@ -212783,8 +218600,16 @@ const BUNDLED_DATA = {
       2
     ],
     [
-      "SDJWT_USER_DENIED_CONSENT",
-      "dexit",
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
       "27/12/2026",
       "n",
       "APP_INTENT",
@@ -212792,10 +218617,82 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "truscholar",
+      "tnmc",
       "27/12/2026",
       "n",
       "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "trustt",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "protean",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "tnmc",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
       2
     ],
     [
@@ -212808,7 +218705,7 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
-      "protean",
+      "novelpatterns",
       "27/12/2026",
       "n",
       "WEB_INTENT",
@@ -212816,16 +218713,832 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_USER_DENIED_CONSENT",
+      "cisf",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "transaction_analysts",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "transaction_analysts",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:centre-for-good-governance:202609037683",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:centre-for-good-governance:202609037683",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "vsign",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "cisf",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "entityiq",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
-      "27/12/2026",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "protean",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "procam",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "procam",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:centre-for-good-governance:202609037683",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "vsign",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "000",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "000",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "isolve",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "procam",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "protean",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "protean",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "novelpatterns",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "procam",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "procam",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "rjil",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "trustt",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "bioenable",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "digio",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "procam",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "protean",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:mdindia-health-insurance-tpa-private-limited:202608143596",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:technowell-services-pvt.-ltd.:202612107537",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
       "n",
       "WEB_INTENT",
       2
     ],
     [
       "SDJWT_FACEAUTH_FAILED_731",
+      "cisf",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "cisf",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "entityiq",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "entityiq",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "pathikgp",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "procam",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "trustt",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:directorate-of-land-records:202607304388",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:paynearby:08092026",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:rocketry-box-private-limited:202612227832",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "000",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "public",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "protean",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
       "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-      "27/12/2026",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       2
@@ -223752,6 +230465,14 @@ const BUNDLED_DATA = {
     ],
     [
       "",
+      "procam",
+      "26/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
       "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
       "26/12/2026",
       "y",
@@ -223760,7 +230481,7 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "novelpatterns",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
       "27/12/2026",
       "y",
       "APP_INTENT",
@@ -223768,16 +230489,64 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "urn:uidai:client:paynearby:08092026",
+      "as4",
       "27/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "trustt",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:hp-marketing-board:202611045503",
+      "27/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "bioenable",
+      "28/12/2026",
       "y",
       "APP_INTENT",
       2
     ],
     [
       "",
-      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
-      "27/12/2026",
+      "mantra",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+      "28/12/2026",
       "y",
       "APP_INTENT",
       2
@@ -223785,7 +230554,223 @@ const BUNDLED_DATA = {
     [
       "",
       "trustt",
-      "27/12/2026",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:hp-marketing-board:202611045503",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "trustt",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "ebitaus",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "transaction_analysts",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:mumbai-metropolitan-region-development-authority:202606096774",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:special-branch,-bihar-police:202610163901",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "isolve",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "trackwizz",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      2
+    ],
+    [
+      "",
+      "apiclub",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "secureedge",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:chhattisgarh-infotech-and-biotech-promotion-soc:202610079204",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:paynearby:08092026",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:verismart:202612218516",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "transaction_analysts",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      2
+    ],
+    [
+      "",
+      "novelpatterns",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "pratiraksha",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      2
+    ],
+    [
+      "",
+      "surepass",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       2
@@ -267079,14 +274064,6 @@ const BUNDLED_DATA = {
       1
     ],
     [
-      "INVALID_JWT",
-      "arattai",
-      "27/12/2026",
-      "n",
-      "APP_INTENT",
-      1
-    ],
-    [
       "SDJWT_FACEAUTH_FAILED_304",
       "urbancompany",
       "27/12/2026",
@@ -267095,7 +274072,39 @@ const BUNDLED_DATA = {
       1
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urbancompany",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
       "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "27/12/2026",
       "n",
@@ -267104,15 +274113,119 @@ const BUNDLED_DATA = {
     ],
     [
       "SDJWT_FACEAUTH_FAILED_731",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
       "27/12/2026",
       "n",
       "APP_INTENT",
       1
     ],
     [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "(Blank / Unknown)",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "dexit",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "ooru_digital",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
       "INVALID_JWT",
       "surepass",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "tnmc",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:dhanrise-finance-private-limited:202609176227",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "27/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
       "27/12/2026",
       "n",
       "QR_SCAN",
@@ -267127,32 +274240,24 @@ const BUNDLED_DATA = {
       1
     ],
     [
-      "INVALID_JWT",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
-      "27/12/2026",
-      "n",
-      "QR_SCAN",
-      1
-    ],
-    [
       "SDJWT_SIGN_VALIDATION_FAILED",
-      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
       "27/12/2026",
       "n",
       "QR_SCAN",
       1
     ],
     [
-      "SDJWT_CALLBACK_NETWORK_ERROR",
-      "gridlines",
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
       "27/12/2026",
       "n",
-      "WEB_INTENT",
+      "QR_SCAN",
       1
     ],
     [
       "SDJWT_FACEAUTH_FAILED_731",
-      "gridlines",
+      "urn:uidai:client:hp-marketing-board:202611045503",
       "27/12/2026",
       "n",
       "WEB_INTENT",
@@ -267162,6 +274267,1150 @@ const BUNDLED_DATA = {
       "SDJWT_CALLBACK_NETWORK_ERROR",
       "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
       "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "27/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "000",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "000",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "000",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "isolve",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "novelpatterns",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "trustt",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:hindon-mercantile-limited:202608105382",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "28/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "bioenable",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "dexit",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "protean",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "tspolice",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:beatroot-finserv-private-limited:202606095661",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:dc-office-tawang:202606230797",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "novelpatterns",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "28/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "000",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "arattai",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "cisf",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "cisf",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "truscholar",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:moneyview-limited:202611261357",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "vsign",
+      "29/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "(Blank / Unknown)",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dexit",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "novelpatterns",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "surepass",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:medi-assist-insurance-tpa-private-limited:202605292107",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "protean",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "29/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "000",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "000",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "OR44850980",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "cisf",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "dexit",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "rjil",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "trustt",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:kreon-finnancial-services-ltd:202611177252",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "vsign",
+      "30/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "(Blank / Unknown)",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "bioenable",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "bioenable",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "gridlines",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "isolve",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "isolve",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "novelpatterns",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "procam",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "protean",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "tnmc",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "transaction_analysts",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:verismart:202612218516",
+      "30/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "urn:uidai:client:foxbase-technologies-private-limited:202612215011",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "30/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "arattai",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "cisf",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "gridlines",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "31/12/2026",
+      "n",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "(Blank / Unknown)",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "000",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_USER_DENIED_CONSENT",
+      "dreamcast",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "protean",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "tnmc",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_731",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:department-of-registration-and-stamps,-government-of-maharashtra:202609036112",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "INVALID_JWT",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:nec-corporation-india-private-limited:202612029863",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_SIGN_VALIDATION_FAILED",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
+      "n",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "dreamcast",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "novelpatterns",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_737",
+      "urn:uidai:client:life-insurance-corporation-of-india:202606036260",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_FACEAUTH_FAILED_304",
+      "urn:uidai:client:m.p.state-electronics----development-corporation--ltd:202606182023",
+      "31/12/2026",
+      "n",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "SDJWT_CALLBACK_NETWORK_ERROR",
+      "urn:uidai:client:ummeed-housing-finance-private-limited:202609177828",
+      "31/12/2026",
       "n",
       "WEB_INTENT",
       1
@@ -285992,14 +294241,6 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "procam",
-      "26/12/2026",
-      "y",
-      "QR_SCAN",
-      1
-    ],
-    [
-      "",
       "trustt",
       "26/12/2026",
       "y",
@@ -286048,7 +294289,7 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "truscholar",
+      "trustt",
       "27/12/2026",
       "y",
       "APP_INTENT",
@@ -286056,12 +294297,580 @@ const BUNDLED_DATA = {
     ],
     [
       "",
-      "dreamcast",
+      "gridlines",
       "27/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "novelpatterns",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:instantpay-india-limited:202606250788",
+      "27/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "000",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "procam",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "sandboxuidai",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:aparampaar-finance-private-limited:202605134450",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:kendriya-vidyalaya-sangathan:202611171026",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:paynearby:08092026",
+      "28/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "apiclub",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "cisf",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "decentro",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "procam",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "tspolice",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:iffco-tokio-general-insurance-company-ltd.:202610146888",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "28/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "bel",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "digitapai",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:hp-marketing-board:202611045503",
+      "28/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "entityiq",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:centre-for-good-governance:202609037683",
+      "29/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "arattai",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "bioenable",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "entityiq",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "isolve",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "trustt",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "tspolice",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:special-branch,-bihar-police:202610163901",
+      "29/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "digitapai",
+      "29/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "0",
+      "000",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "mantra",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "nict",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:centre-for-good-governance:202609037683",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:finanalyz-technologies-private-limited:202606306133",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:kolkata-police:202608142816",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:oryggi-technologies-private-limited:202607288031",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:verismart:202612218516",
+      "30/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "000",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "as4",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "entityiq",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "ooru_digital",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "transaction_analysts",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "trustt",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:bses-rajdhani-power-limited:202609164125",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:sahana-system-limited:202610095399",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "30/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:quagga-tech-private-limited:202609242445",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:verismart:202612218516",
+      "30/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "0",
+      "000",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "apiclub",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "perfios",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "signzytech",
+      "31/12/2026",
+      "y",
+      "APP_INTENT",
+      1
+    ],
+    [
+      "",
+      "000",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "as4",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "ooru_digital",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "pathikgp",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:alynn-technologies-private-limited:202610262068",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:conmmissioner-state-common-entrance-test-cell,-mumbai:202612071584",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:greenpark-hotels-and-resorts-limited:202606248233",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:perigeon-software-private-limited:202606041974",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:punjab-school-educationboard:202608274954",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "urn:uidai:client:sai-roshni-capital-private-limited:202610275530",
+      "31/12/2026",
+      "y",
+      "QR_SCAN",
+      1
+    ],
+    [
+      "",
+      "digio",
+      "31/12/2026",
+      "y",
+      "WEB_INTENT",
+      1
+    ],
+    [
+      "",
+      "digitapai",
+      "31/12/2026",
       "y",
       "WEB_INTENT",
       1
     ]
   ],
-  "lastUpdatedLocal": "2026-12-27T02:38:58.577Z"
+  "lastUpdatedLocal": "2026-12-31T10:53:21.756Z"
 };
